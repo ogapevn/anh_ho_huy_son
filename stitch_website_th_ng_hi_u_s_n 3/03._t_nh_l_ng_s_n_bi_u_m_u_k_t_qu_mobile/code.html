@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tính lượng sơn — MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Frame Container (390px centered on larger screens, full width on mobile) -->
+<div class="w-full max-w-[390px] mx-auto min-h-screen flex flex-col bg-surface">
+<!-- TopNavBar (Compact Mobile Header) -->
+<header class="bg-surface dark:bg-inverse-surface sticky top-0 z-40">
+<div class="flex justify-between items-center w-full px-space-sm py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">MINOLUX</a>
+<div class="flex items-center gap-3">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">
+            Hệ thống chi nhánh
+          </a>
+<button aria-label="Mở menu" class="p-1 text-on-surface hover:text-secondary transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-space-sm pt-space-md pb-space-lg">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-space-sm">
+<ol class="flex items-center flex-wrap gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline-variant">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li aria-hidden="true" class="text-outline-variant">/</li>
+<li aria-current="page" class="text-primary font-medium">Tính lượng sơn</li>
+</ol>
+</nav>
+<!-- Editorial Title & Description -->
+<section class="mb-space-md">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-space-xs">
+          Tính lượng sơn cho không gian của bạn.
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Ước tính lượng vật tư cần thiết dựa trên diện tích, kết cấu công trình và tiêu chuẩn thi công bề mặt của MINOLUX.
+        </p>
+</section>
+<!-- 3 Compact Tabs (Horizontal Scroll) -->
+<div class="border-b border-outline-variant mb-space-md -mx-space-sm px-space-sm">
+<div class="flex items-center gap-6 overflow-x-auto no-scrollbar">
+<a class="whitespace-nowrap pb-2.5 font-label-lg text-label-lg text-primary border-b-2 border-primary" href="#">
+            Tính lượng sơn
+          </a>
+<a class="whitespace-nowrap pb-2.5 font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">
+            Bảng màu
+          </a>
+<a class="whitespace-nowrap pb-2.5 font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">
+            Mẫu nhà phối màu
+          </a>
+</div>
+</div>
+<!-- Phần 1: Biểu mẫu thông tin công trình -->
+<section class="mb-space-lg" id="calculator-form-section">
+<div class="flex items-baseline justify-between border-b border-outline-variant pb-2 mb-space-md">
+<span class="font-label-sm text-label-sm text-outline">01 / THÔNG TIN CÔNG TRÌNH</span>
+</div>
+<form class="space-y-5" id="paint-calculator-form">
+<!-- Loại nhà -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="house-type">
+              Loại nhà
+            </label>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary rounded-none" id="house-type" name="houseType">
+<option value="nha-pho">Nhà phố</option>
+<option value="biet-thu">Biệt thự</option>
+<option value="can-ho">Căn hộ chung cư</option>
+<option value="thuong-mai">Công trình thương mại</option>
+</select>
+</div>
+</div>
+<!-- Số tầng & Diện tích sàn -->
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="floors">
+                Số tầng
+              </label>
+<input class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary rounded-none" id="floors" max="20" min="1" name="floors" type="number" value="2"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5" for="floor-area">
+                Diện tích sàn (m²)
+              </label>
+<input class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary rounded-none" id="floor-area" max="5000" min="10" name="floorArea" type="number" value="80"/>
+</div>
+</div>
+<!-- Tùy chọn Nhập tổng diện tích sàn -->
+<div class="pt-1">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-0.5 h-4 w-4 rounded-none border border-on-surface text-primary-container focus:ring-0 bg-transparent" id="total-area-toggle" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-on-surface transition-colors">
+                Nhập tổng diện tích sàn (đã bao gồm các tầng)
+              </span>
+</label>
+</div>
+<!-- Lựa chọn vật tư -->
+<div class="pt-2">
+<span class="block font-label-lg text-label-lg text-on-surface mb-3">
+              Lựa chọn vật tư
+            </span>
+<div class="grid grid-cols-1 gap-3 bg-surface-container-low p-space-sm border border-outline-variant">
+<label class="flex items-center justify-between cursor-pointer">
+<span class="flex items-center gap-3">
+<input checked="" class="h-4 w-4 rounded-none border border-on-surface text-primary-container focus:ring-0 bg-transparent" name="materials" type="checkbox" value="putty"/>
+<span class="font-body-sm text-body-sm text-on-surface">Bột bả / Matit</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline">2 lớp</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer border-t border-outline-variant pt-2.5">
+<span class="flex items-center gap-3">
+<input checked="" class="h-4 w-4 rounded-none border border-on-surface text-primary-container focus:ring-0 bg-transparent" name="materials" type="checkbox" value="primer"/>
+<span class="font-body-sm text-body-sm text-on-surface">Sơn lót kháng kiềm</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline">1 lớp</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer border-t border-outline-variant pt-2.5">
+<span class="flex items-center gap-3">
+<input checked="" class="h-4 w-4 rounded-none border border-on-surface text-primary-container focus:ring-0 bg-transparent" name="materials" type="checkbox" value="ceiling"/>
+<span class="font-body-sm text-body-sm text-on-surface">Sơn trắng trần</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline">2 lớp</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer border-t border-outline-variant pt-2.5">
+<span class="flex items-center gap-3">
+<input checked="" class="h-4 w-4 rounded-none border border-on-surface text-primary-container focus:ring-0 bg-transparent" name="materials" type="checkbox" value="topcoat"/>
+<span class="font-body-sm text-body-sm text-on-surface">Sơn phủ màu</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline">2 lớp</span>
+</label>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-3 pt-2">
+<button class="flex-1 bg-primary text-on-primary py-3 px-4 font-label-lg text-label-lg rounded-none hover:bg-primary-container transition-colors duration-200" type="submit">
+              Tính lượng sơn
+            </button>
+<button class="py-3 px-5 border border-outline text-on-surface font-label-lg text-label-lg rounded-none hover:bg-surface-container-high transition-colors duration-200" id="reset-btn" type="button">
+              Đặt lại
+            </button>
+</div>
+</form>
+</section>
+<!-- Phần 2: Kết quả "Lượng vật tư dự kiến" -->
+<section class="mb-space-lg bg-surface-container-low border border-outline-variant p-space-sm" id="result-section">
+<div class="flex items-baseline justify-between border-b border-outline-variant pb-2 mb-space-sm">
+<span class="font-label-sm text-label-sm text-outline">02 / KẾT QUẢ DỰ KIẾN</span>
+<span class="font-label-sm text-label-sm text-secondary">Tiêu chuẩn MINOLUX</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-3">
+          Lượng vật tư dự kiến
+        </h2>
+<!-- Tóm tắt dữ liệu -->
+<div class="bg-surface p-3 border border-outline-variant mb-4">
+<div class="grid grid-cols-2 gap-y-2 gap-x-4 font-body-sm text-body-sm">
+<div>
+<span class="text-on-surface-variant block font-label-sm text-label-sm">Loại hình</span>
+<span class="text-on-surface font-medium" id="summary-type">Nhà phố (2 tầng)</span>
+</div>
+<div>
+<span class="text-on-surface-variant block font-label-sm text-label-sm">Diện tích sơn ước tính</span>
+<span class="text-on-surface font-medium" id="summary-area">480 m² tường &amp; trần</span>
+</div>
+</div>
+</div>
+<!-- Danh sách vật tư -->
+<div class="divide-y divide-outline-variant mb-5">
+<div class="py-3 flex items-center justify-between" id="row-putty">
+<div>
+<p class="font-body-md text-body-md text-on-surface">Bột bả / Matit</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Định mức ~1.2 kg/m² (2 lớp)</p>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary" id="val-putty">480</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">kg</span>
+</div>
+</div>
+<div class="py-3 flex items-center justify-between" id="row-primer">
+<div>
+<p class="font-body-md text-body-md text-on-surface">Sơn lót kháng kiềm</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Định mức ~10 m²/lít (1 lớp)</p>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary" id="val-primer">48</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">lít</span>
+</div>
+</div>
+<div class="py-3 flex items-center justify-between" id="row-ceiling">
+<div>
+<p class="font-body-md text-body-md text-on-surface">Sơn trắng trần</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Định mức ~12 m²/lít (2 lớp)</p>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary" id="val-ceiling">27</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">lít</span>
+</div>
+</div>
+<div class="py-3 flex items-center justify-between" id="row-topcoat">
+<div>
+<p class="font-body-md text-body-md text-on-surface">Sơn phủ màu</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Định mức ~12 m²/lít (2 lớp)</p>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary" id="val-topcoat">54</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-1">lít</span>
+</div>
+</div>
+</div>
+<!-- Result Actions -->
+<div class="flex items-center gap-3 mb-4">
+<button class="flex-1 bg-on-surface text-surface py-2.5 px-4 font-label-lg text-label-lg rounded-none hover:bg-primary transition-colors duration-200 flex items-center justify-center gap-2" id="save-result-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Lưu kết quả</span>
+</button>
+<button class="py-2.5 px-5 border border-outline text-on-surface font-label-lg text-label-lg rounded-none hover:bg-surface-container-high transition-colors duration-200" id="recalculate-btn" type="button">
+            Tính lại
+          </button>
+</div>
+<!-- Ghi chú tham khảo -->
+<p class="font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant pt-3">
+<strong class="font-medium text-on-surface">Ghi chú:</strong> Số liệu mang tính chất tham khảo theo điều kiện bề mặt tiêu chuẩn. Lượng sơn thực tế có thể thay đổi tùy thuộc vào độ hút ẩm của tường và tay nghề thi công.
+        </p>
+</section>
+<!-- Cuối trang: Nội dung liên quan -->
+<section class="pt-space-sm border-t border-outline-variant">
+<span class="block font-label-sm text-label-sm text-outline mb-space-sm">KHÁM PHÁ THÊM</span>
+<div class="space-y-6">
+<a class="block group" href="#">
+<div class="w-full h-44 bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" data-alt="Minimalist Vietnamese architectural interior featuring warm limewashed walls in soft cream and moss green tones, natural timber bench, and diffused morning sunlight casting gentle shadows. Editorial photography style, quiet luxury, tactile matte plaster texture, serene atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCljSsH5KexL5Z08VELHywtWq4Zmdpc1FgRtKY6ryXqWlDMtBWfra-E7OXDVxb6R8qrCDTRp5rm9JCfZtWFSPOZvdGSmuk0tBBBjGLrDw7gFBBHX-WjzvIOhLt1qfVIxjBIUuMA-D70rK9ANpCpJZkAc8l8Mt_X5JEX080Z14bhMWbNVHMIsJwneDpcJfTP38HV_OfIJieMJtPdCX__8mD9c8HzpcC-Nxn76nz-HVAb"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+              Bảng màu vùng miền 2025
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tìm kiếm sắc độ phù hợp với ánh sáng và khí hậu nơi bạn sống.
+            </p>
+</a>
+<a class="block group" href="#">
+<div class="w-full h-44 bg-surface-container overflow-hidden mb-2">
+<img class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500" data-alt="Close-up architectural detail of raw terracotta tiles meeting a smooth matte olive-grey painted wall in a contemporary Vietnamese courtyard house. Soft natural daylight, editorial minimalism, warm earth and cream color palette, honest materiality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrq6aD3nPDluGd_4vSgPAGQvdxx_8yZ-N1QCQS2nf1dlX3Yve2OoqYH12H-fpJZOHnte46pZa0KQcDmPs-oWNCgqxygOF3JjHweoTRIT4GrCiUC4OBfHUSQYDPax5a2fSjaVPbLEEZFAwhR378Ws8bGKoDKt3QVrPgYICQta2W6C2iuTQp6HcWImM4GGeFJvdMKsqjjO4JcwRKTJ4d7Ld9FyELW6RLK_HQDRWnB2d1"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+              Khám phá chất liệu sơn MINOLUX
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tìm hiểu độ bền, khả năng chống kiềm và bề mặt hoàn thiện mờ lì.
+            </p>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer MINOLUX -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-auto">
+<div class="w-full px-space-sm py-space-lg">
+<div class="mb-space-md">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase block mb-2" href="#">MINOLUX</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+          </p>
+</div>
+<ul class="grid grid-cols-2 gap-y-3 gap-x-4 pt-space-sm border-t border-outline-variant">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a></li>
+<li><a class="font-label-sm text-label-sm text-primary font-medium hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Hệ thống chi nhánh</a></li>
+</ul>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      const form = document.getElementById('paint-calculator-form');
+      const resetBtn = document.getElementById('reset-btn');
+      const recalculateBtn = document.getElementById('recalculate-btn');
+      const saveBtn = document.getElementById('save-result-btn');
+      const resultSection = document.getElementById('result-section');
+
+      const houseTypeLabels = {
+        'nha-pho': 'Nhà phố',
+        'biet-thu': 'Biệt thự',
+        'can-ho': 'Căn hộ chung cư',
+        'thuong-mai': 'Công trình thương mại'
+      };
+
+      function calculatePaint() {
+        const houseType = document.getElementById('house-type').value;
+        const floors = Math.max(1, parseInt(document.getElementById('floors').value, 10) || 1);
+        const floorArea = Math.max(10, parseFloat(document.getElementById('floor-area').value) || 80);
+        const isTotalArea = document.getElementById('total-area-toggle').checked;
+
+        const totalFloorArea = isTotalArea ? floorArea : floorArea * floors;
+        // Hệ số tường & trần ước tính: tường ~ 2.5x diện tích sàn, trần ~ 1x diện tích sàn
+        const wallArea = Math.round(totalFloorArea * 2.5);
+        const ceilingArea = Math.round(totalFloorArea);
+        const totalPaintArea = wallArea + ceilingArea;
+
+        document.getElementById('summary-type').textContent = `${houseTypeLabels[houseType]} (${floors} tầng)`;
+        document.getElementById('summary-area').textContent = `${totalPaintArea.toLocaleString('vi-VN')} m² tường & trần`;
+
+        const selectedMaterials = Array.from(document.querySelectorAll('input[name="materials"]:checked')).map(el => el.value);
+
+        const toggleRow = (id, show) => {
+          document.getElementById(id).style.display = show ? 'flex' : 'none';
+        };
+
+        toggleRow('row-putty', selectedMaterials.includes('putty'));
+        toggleRow('row-primer', selectedMaterials.includes('primer'));
+        toggleRow('row-ceiling', selectedMaterials.includes('ceiling'));
+        toggleRow('row-topcoat', selectedMaterials.includes('topcoat'));
+
+        // Định mức ước tính
+        document.getElementById('val-putty').textContent = Math.ceil(totalPaintArea * 1.0);
+        document.getElementById('val-primer').textContent = Math.ceil(totalPaintArea / 10);
+        document.getElementById('val-ceiling').textContent = Math.ceil((ceilingArea * 2) / 12);
+        document.getElementById('val-topcoat').textContent = Math.ceil((wallArea * 2) / 12);
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        calculatePaint();
+        resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        calculatePaint();
+      });
+
+      recalculateBtn.addEventListener('click', function () {
+        document.getElementById('calculator-form-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      saveBtn.addEventListener('click', function () {
+        const originalHTML = saveBtn.innerHTML;
+        saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span><span>Đã lưu kết quả</span>';
+        setTimeout(() => {
+          saveBtn.innerHTML = originalHTML;
+        }, 2000);
+      });
+
+      // Initial calculation
+      calculatePaint();
+    })();
+  </script>
+</body></html>

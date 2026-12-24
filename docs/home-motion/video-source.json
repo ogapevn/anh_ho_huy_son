@@ -1,0 +1,11 @@
+{
+  "source": "https://kovapaint.com.vn/wp-content/themes/CanhCamTheme/img/video-bg.mp4",
+  "path": "/media/home-background.mp4",
+  "method": "MP4 metadata + video-only byte ranges; audio payload never requested",
+  "videoSamples": 302,
+  "videoChunks": 302,
+  "videoPayloadSha256": "431986a2cc5527529f1b4315cbc8434e3c486bf8d9fadf01d58e5ee77093f5c4",
+  "audioTracks": 0,
+  "reencoded": false,
+  "bytes": 6159384
+}

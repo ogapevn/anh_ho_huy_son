@@ -1,0 +1,57 @@
+{
+  "capturedAt": "2026-12-24T08:27:45.072Z",
+  "width": 1440,
+  "height": 900,
+  "measurements": [
+    {
+      "selector": ".global-header",
+      "width": 1440,
+      "height": 83.984375,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.4px",
+      "color": "rgb(25, 25, 25)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".container",
+      "width": 1296,
+      "height": 411.75,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.4px",
+      "color": "rgb(25, 25, 25)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".heading-1",
+      "width": 618,
+      "height": 168,
+      "font": "\"Beautique Display\", sans-serif",
+      "fontSize": "36px",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".btn",
+      "width": 136.828125,
+      "height": 47.984375,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "15px",
+      "color": "rgb(152, 23, 26)",
+      "background": "rgba(0, 0, 0, 0) linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127)) repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "720px"
+    },
+    {
+      "selector": "body",
+      "width": 1440,
+      "height": 5494.171875,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.4px",
+      "color": "rgb(25, 25, 25)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    }
+  ]
+}

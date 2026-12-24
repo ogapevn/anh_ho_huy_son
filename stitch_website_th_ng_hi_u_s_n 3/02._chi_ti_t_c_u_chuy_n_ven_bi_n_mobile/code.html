@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MINOLUX — Giữ sắc màu trước gió biển</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#eae7e7",
+            "secondary-fixed": "#ffdad6",
+            "secondary-container": "#fd564f",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "surface": "#fcf9f8",
+            "outline": "#926f6b",
+            "secondary": "#b72223",
+            "tertiary": "#00588f",
+            "surface-container-lowest": "#ffffff",
+            "divider-light": "#E8E8E8",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#e7f0ff",
+            "tertiary-fixed": "#d0e4ff",
+            "inverse-on-surface": "#f3f0ef",
+            "on-primary-fixed": "#410002",
+            "inverse-surface": "#303030",
+            "on-primary-container": "#ffece9",
+            "surface-container-highest": "#e4e2e1",
+            "on-secondary-fixed": "#410003",
+            "tertiary-container": "#0071b6",
+            "surface-pure": "#FFFFFF",
+            "secondary-fixed-dim": "#ffb3ac",
+            "background": "#fcf9f8",
+            "inverse-primary": "#ffb4ab",
+            "surface-variant": "#e4e2e1",
+            "on-secondary-fixed-variant": "#93000f",
+            "on-background": "#1b1c1c",
+            "on-tertiary-fixed": "#001d34",
+            "primary-fixed": "#ffdad6",
+            "tertiary-fixed-dim": "#9acbff",
+            "on-secondary": "#ffffff",
+            "surface-dim": "#dcd9d9",
+            "on-surface-variant": "#5d3f3c",
+            "on-primary": "#ffffff",
+            "text-secondary": "#595959",
+            "on-secondary-container": "#5c0006",
+            "primary": "#ae0011",
+            "on-primary-fixed-variant": "#93000d",
+            "on-surface": "#1b1c1c",
+            "surface-container-low": "#f6f3f2",
+            "on-error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#004a79",
+            "surface-tint": "#c00014",
+            "on-error": "#ffffff",
+            "surface-container": "#f0eded",
+            "primary-fixed-dim": "#ffb4ab",
+            "surface-bright": "#fcf9f8",
+            "outline-variant": "#e6bdb8",
+            "primary-container": "#d71920"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-lg": ["Playfair Display"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "body-lg": ["Be Vietnam Pro"],
+            "headline-xl": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "label-md": ["Inter"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-pure text-on-surface antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- TopNavBar -->
+<header class="w-full bg-surface-pure dark:bg-inverse-surface border-b border-primary-container dark:border-inverse-primary sticky top-0 z-50">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 py-4">
+<a class="font-headline-md text-headline-md font-semibold tracking-tight text-primary-container dark:text-inverse-primary" href="#">MINOLUX</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6">
+<a class="border-b-2 border-primary-container dark:border-inverse-primary text-primary-container dark:text-inverse-primary pb-1 font-label-lg text-label-lg" href="#">Câu chuyện vùng miền</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Sắc màu &amp; không gian</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Khám phá chất liệu</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Tiện ích</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Về MINOLUX</a>
+</nav>
+<div class="hidden md:flex items-center">
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container transition-colors duration-150" href="#">Hệ thống chi nhánh</a>
+</div>
+<!-- Mobile Menu Trigger -->
+<button aria-label="Mở menu" class="md:hidden flex items-center justify-center p-1 text-on-surface hover:text-primary-container transition-colors duration-150" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-pure border-t border-divider-light px-4 py-6" id="mobile-menu">
+<nav aria-label="Mobile Navigation" class="flex flex-col space-y-4">
+<a class="font-label-lg text-label-lg text-primary-container border-l-2 border-primary-container pl-3" href="#">Câu chuyện vùng miền</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container pl-3 transition-colors duration-150" href="#">Sắc màu &amp; không gian</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container pl-3 transition-colors duration-150" href="#">Khám phá chất liệu</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container pl-3 transition-colors duration-150" href="#">Tiện ích</a>
+<a class="font-label-lg text-label-lg text-on-surface hover:text-primary-container pl-3 transition-colors duration-150" href="#">Về MINOLUX</a>
+<div class="pt-4 border-t border-divider-light">
+<a class="font-label-lg text-label-lg text-primary-container pl-3" href="#">Hệ thống chi nhánh</a>
+</div>
+</nav>
+</div>
+</header>
+<main class="w-full max-w-md md:max-w-3xl mx-auto px-4 md:px-8">
+<!-- 1. Mở đầu -->
+<section class="pt-8 pb-12 border-b border-divider-light">
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-px bg-primary-container inline-block"></span>
+<span class="font-label-md text-label-md text-primary-container">CÂU CHUYỆN VÙNG MIỀN · VEN BIỂN</span>
+</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface mb-6">
+        Giữ sắc màu trước gió biển.
+      </h1>
+<div class="w-full aspect-[4/5] bg-surface-container-low border border-divider-light overflow-hidden mb-8">
+<img class="w-full h-full object-cover" data-alt="An editorial architectural photograph of a serene coastal shoreline in bright natural morning sunlight. Golden sunlight reflects off fine warm sand, meeting deep offshore ocean blue water and crisp white seafoam waves. The composition is minimalist, balanced, and calm, captured in a high-key flat editorial style with crisp natural textures and a refined palette of sand, deep sea blue, and pure white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFBDbQX0jiuj4ekny1UppuVcIQL3MvS3TgwQmops2HfUVzXclybabhhWzFIcgqPjzHzAMUVq6R7MlMpb3rPK5UVUUiANoGvJ7JUaWHqWolShSQ7a2yFD8uBMqzu-nvSKkuBQ677IJPZZQZhpjNA0vKgFeXj4PtSIiiNJoP7zOCg87oaAcSuFMqGESMhXtP1xu4UkFGbvA_Z1Let7Pd1WJWRBWfME5HaiukN1gTX-p"/>
+</div>
+<!-- 3 Coastal Color Swatches (No commercial paint codes) -->
+<div class="mb-2">
+<p class="font-label-md text-label-md text-text-secondary mb-4">BẢNG MÀU CẢM HỨNG TỪ BIỂN</p>
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col border border-divider-light bg-surface-pure">
+<div class="w-full aspect-square border-b border-divider-light" style="background-color: #E5D5C0;"></div>
+<div class="p-3">
+<p class="font-body-sm text-body-sm font-medium text-on-surface">Nắng trên cát</p>
+</div>
+</div>
+<div class="flex flex-col border border-divider-light bg-surface-pure">
+<div class="w-full aspect-square border-b border-divider-light" style="background-color: #1D4E6B;"></div>
+<div class="p-3">
+<p class="font-body-sm text-body-sm font-medium text-on-surface">Xanh ngoài khơi</p>
+</div>
+</div>
+<div class="flex flex-col border border-divider-light bg-surface-pure">
+<div class="w-full aspect-square border-b border-divider-light" style="background-color: #F4F5F3;"></div>
+<div class="p-3">
+<p class="font-body-sm text-body-sm font-medium text-on-surface">Trắng đầu sóng</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Kiến trúc -->
+<section class="py-12 border-b border-divider-light">
+<div class="flex items-center gap-3 mb-4">
+<span class="font-label-md text-label-md text-text-secondary">02 · KIẾN TRÚC</span>
+</div>
+<div class="w-full aspect-[4/3] bg-surface-container-low border border-divider-light overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A minimalist contemporary coastal villa overlooking the sea, featuring clean white plaster walls, sharp architectural lines, and warm timber accents. Bright daylight illuminates the facade against a clear pale sky and distant blue horizon. Captured in a flat editorial architectural magazine style with crisp focus, high-key lighting, and a pure white and deep ocean palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqxlyHWBQzhLxM8gogKv34t3E-dDLcp2Hkl9wXnY5MAh1tfRpDh5bHOD1JueYEUmTjFXZ6k62grBbFVF1ftzFEcdj7ThK5hP9im0Z4tF4RbdJGThoYAnkg1685szdFq8unnAQVxOZxDFVvrZRrhLg2lvFgHO9TBdi8WFzYr1x7WHNkQVtg5UUv-spW2mV5fBhABJcfvN7CPAEr2ex9CJY0bCGkOy_ZtHE7xrP1s694"/>
+</div>
+<blockquote class="border-l-2 border-primary-container pl-4 py-1">
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          "Những sắc màu khiến ta muốn ở lại, cũng cần một bề mặt phù hợp để đi qua những mùa gió."
+        </p>
+</blockquote>
+</section>
+<!-- 3. Vấn đề -->
+<section class="py-12 border-b border-divider-light">
+<div class="flex items-center gap-3 mb-6">
+<span class="font-label-md text-label-md text-text-secondary">03 · THÁCH THỨC KHÍ HẬU</span>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<!-- Image 1: Coastal building exposed to sea wind -->
+<figure class="border border-divider-light bg-surface-pure">
+<div class="w-full aspect-[16/10] bg-surface-container-low overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="A wide editorial architectural view of a coastal concrete and painted building facade facing strong ocean winds and sea spray. Overcast bright daylight highlights the exposure of the exterior walls to the harsh marine environment. Clean minimalist framing, realistic textures, muted coastal tones with crisp architectural geometry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjvT7Pe21F58y6O3atvpMyDOywdC1CrQh8ImPlUKHG6sFDZvQP6vVSM4V3rsH8gMbNI7AOAxtvH2WMMByiU8sAGkRDFT4vxyEYOO56VxyDfUAroKyOdwCW4Gt0LpbY2RwsXyiM68m0bSzNeaYjcGpx-loUz-gyQxEdaAJbNjZLcFdquEY3Qe5WbYSNQceYZZYwKe_RB1_6DhnK4qaC-WqsA1Z-yAqwvJicK0GkD3qy"/>
+</div>
+<figcaption class="p-4">
+<p class="font-label-md text-label-md text-primary-container mb-1">HIỆN TRẠNG CÔNG TRÌNH</p>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Mặt đứng công trình ven biển thường xuyên tiếp xúc trực tiếp với gió mang theo hơi muối và độ ẩm cao quanh năm.
+            </p>
+</figcaption>
+</figure>
+<!-- Image 2: Close-up of salt-affected surface -->
+<figure class="border border-divider-light bg-surface-pure">
+<div class="w-full aspect-[16/10] bg-surface-container-low overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="A sharp macro close-up photograph of an exterior painted wall surface damaged by coastal sea salt and humidity. Fine chalking, subtle salt crystallization, and micro-peeling are visible on the matte off-white plaster texture. Lit by crisp, even natural daylight in a minimalist architectural documentation style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-aXkUVsUhlne0I5JreT8uNV1IhBM0Xypl2pRmSaZlyNprLdP2Kepm08Sgj_KeSWzvl3RkIs95R6nvqPQ8llPnVbxAdHjeea3zIgIxdndYs6-Rdo4Gd2u57N1DS1Of0061tJwXbd43-7FwnAc9JqZtZRF5QycPpr4c5Nug7gjbt4sQvZQ-QyJVxEm3-9rMj5DESqIghvchDLVf7nz7d9G5gI7T18vYC4Lh3TIobcOd"/>
+</div>
+<figcaption class="p-4">
+<p class="font-label-md text-label-md text-primary-container mb-1">CẬN BỀ MẶT BỊ ẢNH HƯỞNG</p>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Hơi muối biển xâm thực lâu ngày gây hiện tượng phấn hóa, ố mờ và bong tróc màng sơn thông thường.
+            </p>
+</figcaption>
+</figure>
+</div>
+</section>
+<!-- 4. Giải pháp MINOLUX -->
+<section class="py-12">
+<div class="flex items-center gap-3 mb-4">
+<span class="w-6 h-px bg-primary-container inline-block"></span>
+<span class="font-label-md text-label-md text-primary-container">04 · GIẢI PHÁP MINOLUX</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6">
+        Để vẻ đẹp ven biển có thể ở lại lâu hơn.
+      </h2>
+<!-- Finished Surface Image -->
+<div class="w-full aspect-[4/3] bg-surface-container-low border border-divider-light overflow-hidden mb-8">
+<img class="w-full h-full object-cover" data-alt="A refined close-up architectural photograph of a finished MINOLUX exterior wall surface in a coastal setting. The matte mineral-like coating shows an even, resilient, smooth-yet-tactile finish in warm off-white, illuminated by soft natural sunlight. Clean editorial composition emphasizing durability, purity, and architectural precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsddxStaJ4SzA_fECVWXo1l7u0SNSizr75JtFmZ1F-az4UxaNmhNt1jj-YKAvWxeqTIgKe3dSL6DTnEihRof4eqhvR22tfWw_-KmjySo8eJ7PacZaVe9SZuOC607LlSjOQ3ohLMFUyCZKwGm1TAmOia_I24sR6MTH-LLt-oA4nsw4oW9wSzFX_T_iXk_fecSYEndNDX34GdGr7NybeqGNUPEd30CN6-7IgPd7cHzVQ"/>
+</div>
+<!-- Technical Specification List (2-column hairline table) -->
+<div class="border-t border-divider-light mb-8">
+<div class="grid grid-cols-12 py-4 border-b border-divider-light gap-2">
+<div class="col-span-5 font-body-sm text-body-sm text-text-secondary">Tên giải pháp</div>
+<div class="col-span-7 font-body-sm text-body-sm font-medium text-on-surface">Hệ sơn ngoại thất kháng muối biển MINOLUX</div>
+</div>
+<div class="grid grid-cols-12 py-4 border-b border-divider-light gap-2">
+<div class="col-span-5 font-body-sm text-body-sm text-text-secondary">Bề mặt áp dụng</div>
+<div class="col-span-7 font-body-sm text-body-sm font-medium text-on-surface">Tường vữa xi măng, bê tông ngoại thất công trình ven biển</div>
+</div>
+<div class="grid grid-cols-12 py-4 border-b border-divider-light gap-2">
+<div class="col-span-5 font-body-sm text-body-sm text-text-secondary">Tính năng liên quan</div>
+<div class="col-span-7">
+<p class="font-body-sm text-body-sm font-medium text-on-surface">Kháng kiềm, chống thấm hơi muối, bền màu tia UV</p>
+<p class="font-label-sm text-label-sm text-primary-container mt-1">* Ghi chú: Đang chờ xác nhận kỹ thuật</p>
+</div>
+</div>
+</div>
+<!-- CTA Link -->
+<div class="flex items-center justify-between pt-2">
+<a class="inline-flex items-center gap-3 px-6 py-4 bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-150" href="#">
+<span>Tìm hiểu chất liệu</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-pure dark:bg-inverse-surface border-t border-primary-container dark:border-inverse-primary mt-8">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-8 py-12">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-8 border-b border-divider-light">
+<a class="font-headline-md text-headline-md font-semibold text-primary-container dark:text-inverse-primary" href="#">MINOLUX</a>
+<nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-6 gap-y-3">
+<a class="text-primary-container dark:text-inverse-primary font-label-md text-label-md hover:text-primary-container transition-colors duration-150" href="#">Câu chuyện vùng miền</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Sắc màu &amp; không gian</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Khám phá chất liệu</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Tiện ích</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Về MINOLUX</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-6">
+<p class="font-body-sm text-body-sm text-text-secondary">© MINOLUX Architectural Coatings. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>

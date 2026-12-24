@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hệ thống chi nhánh &amp; Bảo hành — MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#c4c8c0",
+            "background": "#fcf9f3",
+            "on-primary-fixed-variant": "#404a36",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#ebe8e2",
+            "on-secondary-fixed": "#351003",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "on-tertiary-fixed-variant": "#444842",
+            "surface-tint": "#58624d",
+            "error-container": "#ffdad6",
+            "secondary-container": "#ffb9a0",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container": "#f0eee8",
+            "inverse-surface": "#31312d",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#ffdbcf",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e5e2dc",
+            "secondary": "#86513d",
+            "outline": "#76786f",
+            "surface-container-low": "#f6f3ed",
+            "tertiary-container": "#5d615b",
+            "secondary-fixed-dim": "#fcb69d",
+            "primary-fixed-dim": "#c0cab1",
+            "on-background": "#1c1c18",
+            "surface-bright": "#fcf9f3",
+            "primary": "#414b38",
+            "primary-container": "#59634e",
+            "on-surface": "#1c1c18",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#454840",
+            "tertiary": "#454944",
+            "surface-dim": "#dcdad4",
+            "primary-fixed": "#dce6cc",
+            "outline-variant": "#c6c7bd",
+            "surface-variant": "#e5e2dc",
+            "on-secondary-container": "#7a4733",
+            "inverse-primary": "#c0cab1",
+            "on-tertiary-container": "#d9dcd4",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#151e0e",
+            "inverse-on-surface": "#f3f0ea",
+            "on-primary-container": "#d4dfc4",
+            "surface": "#fcf9f3",
+            "on-tertiary-fixed": "#191d18",
+            "on-tertiary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xl": "5rem",
+            "space-md": "1.5rem",
+            "space-lg": "3rem",
+            "space-sm": "1rem",
+            "space-xs": "0.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Be Vietnam Pro"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-md": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar (Mobile Compact 390px) -->
+<header class="bg-surface sticky top-0 z-40 w-full">
+<div class="flex justify-between items-center w-full max-w-md mx-auto px-4 py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface tracking-widest uppercase" href="/">MINOLUX</a>
+<div class="flex items-center gap-4">
+<a class="text-label-lg font-label-lg text-primary border-b border-primary pb-1 transition-colors duration-200" href="/chi-nhanh-cong-ty">
+          Hệ thống chi nhánh
+        </a>
+<button aria-label="Mở menu" class="p-1 text-on-surface hover:text-secondary transition-colors duration-200" id="menu-toggle" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Drawer Menu -->
+<div class="fixed inset-0 z-50 hidden bg-surface" id="mobile-drawer">
+<div class="flex flex-col h-full max-w-md mx-auto px-4 py-space-sm">
+<div class="flex justify-between items-center pb-space-md border-b border-outline-variant">
+<span class="text-headline-md font-headline-md text-on-surface tracking-widest uppercase">MINOLUX</span>
+<button aria-label="Đóng menu" class="p-1 text-on-surface hover:text-secondary transition-colors duration-200" id="menu-close" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<nav class="flex flex-col py-space-lg gap-5">
+<a class="text-headline-sm font-headline-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-headline-sm font-headline-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-headline-sm font-headline-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-headline-sm font-headline-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-headline-sm font-headline-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-headline-sm font-headline-sm text-primary border-b border-primary pb-2 w-fit" href="/chi-nhanh-cong-ty">Hệ thống chi nhánh</a>
+</nav>
+</div>
+</div>
+<!-- Main Content (390px Single Column) -->
+<main class="w-full max-w-md mx-auto px-4 pb-space-xl">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="pt-4 pb-space-sm">
+<ol class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="/">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li class="text-on-surface">Hệ thống chi nhánh</li>
+</ol>
+</nav>
+<!-- Editorial Title & Intro -->
+<section class="pt-2 pb-space-md">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-space-xs">
+        MINOLUX tại nơi bạn sống.
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Tìm kiếm showroom, đại lý chính hãng và trung tâm pha màu chuẩn kiến trúc, hoặc tra cứu thông tin bảo hành điện tử theo số điện thoại.
+      </p>
+</section>
+<!-- Anchor Quick Links -->
+<nav aria-label="Điều hướng nhanh" class="flex items-center gap-6 border-y border-outline-variant py-3 mb-space-lg">
+<a class="text-label-lg font-label-lg text-primary border-b border-primary pb-0.5 transition-colors duration-200" href="#tim-chi-nhanh">
+        Tìm chi nhánh
+      </a>
+<a class="text-label-lg font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#tra-cuu-bao-hanh">
+        Tra cứu bảo hành
+      </a>
+</nav>
+<!-- Khối 1: Tìm chi nhánh -->
+<section class="bg-surface-container-low p-5 border border-outline-variant mb-space-lg" id="tim-chi-nhanh">
+<div class="flex items-baseline justify-between mb-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">01</span>
+<span class="font-label-sm text-label-sm text-secondary">MẠNG LƯỚI TOÀN QUỐC</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-5">
+        Tìm chi nhánh
+      </h2>
+<form class="flex flex-col gap-5" id="branch-search-form">
+<!-- Ô tìm kiếm -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1" for="search-keyword">
+            Từ khóa địa chỉ hoặc tên đơn vị
+          </label>
+<div class="relative flex items-center border-b border-outline focus-within:border-on-surface transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-2">search</span>
+<input class="w-full bg-transparent border-0 px-0 py-2 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:ring-0" id="search-keyword" placeholder="Ví dụ: Quận 2, Thảo Điền, Hoàn Kiếm..." type="text"/>
+</div>
+</div>
+<!-- Bộ lọc Tỉnh/thành -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1" for="filter-province">
+            Tỉnh / Thành phố
+          </label>
+<select class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-sm text-body-sm text-on-surface focus:border-on-surface focus:ring-0 rounded-none" id="filter-province">
+<option value="all">Tất cả tỉnh / thành</option>
+<option value="hcm">TP. Hồ Chí Minh</option>
+<option value="hn">Hà Nội</option>
+<option value="dn">Đà Nẵng</option>
+<option value="dl">Lâm Đồng (Đà Lạt)</option>
+</select>
+</div>
+<!-- Bộ lọc Loại đơn vị -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1" for="filter-type">
+            Loại đơn vị
+          </label>
+<select class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-sm text-body-sm text-on-surface focus:border-on-surface focus:ring-0 rounded-none" id="filter-type">
+<option value="all">Tất cả loại đơn vị</option>
+<option value="showroom">Showroom Kiến trúc</option>
+<option value="studio">Studio Pha màu</option>
+<option value="dealer">Đại lý Chính hãng</option>
+</select>
+</div>
+<!-- Nút Tìm chi nhánh -->
+<button class="w-full mt-2 py-3 px-4 bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors duration-200 rounded-none text-center" type="submit">
+          Tìm chi nhánh
+        </button>
+</form>
+</section>
+<!-- Khối 2: Tra cứu bảo hành điện tử -->
+<section class="bg-surface-container p-5 border border-outline-variant mb-space-lg" id="tra-cuu-bao-hanh">
+<div class="flex items-baseline justify-between mb-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">02</span>
+<span class="font-label-sm text-label-sm text-primary">BẢO HÀNH ĐIỆN TỬ</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">
+        Tra cứu bảo hành điện tử
+      </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-5">
+        Nhập số điện thoại đã đăng ký khi thi công để kiểm tra thời hạn bảo hành và thông số mã màu công trình.
+      </p>
+<form class="flex flex-col gap-5" id="warranty-form">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1" for="warranty-phone">
+            Số điện thoại khách hàng
+          </label>
+<input class="w-full bg-transparent border-0 border-b border-outline px-0 py-2 font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:border-on-surface focus:ring-0 rounded-none" id="warranty-phone" inputmode="numeric" placeholder="090 123 4567" type="tel"/>
+</div>
+<button class="w-full py-3 px-4 border border-on-surface text-on-surface font-label-lg text-label-lg hover:bg-on-surface hover:text-surface transition-colors duration-200 rounded-none text-center" type="submit">
+          Tiếp tục tra cứu
+        </button>
+</form>
+<!-- Inline Warranty Result (Hidden by default) -->
+<div class="hidden mt-5 pt-4 border-t border-outline-variant" id="warranty-result">
+<p class="font-label-sm text-label-sm text-primary mb-1">TRẠNG THÁI HỢP LỆ</p>
+<p class="font-body-sm text-body-sm text-on-surface">
+          Công trình: <span class="font-medium">Nhà phố Thảo Điền</span> — Bảo hành đến <span class="font-medium">12/2030</span>.
+        </p>
+</div>
+</section>
+<!-- Khối 3: Danh sách kết quả "Chi nhánh phù hợp" -->
+<section class="pt-2" id="ket-qua-chi-nhanh">
+<div class="flex items-center justify-between border-b border-outline-variant pb-3 mb-5">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">
+            Chi nhánh phù hợp
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="result-count">
+            Hiển thị 3 đơn vị
+          </p>
+</div>
+<!-- Nút chuyển Danh sách / Bản đồ -->
+<div aria-label="Chế độ hiển thị" class="flex border border-outline-variant" role="group">
+<button class="px-3 py-1.5 font-label-sm text-label-sm bg-primary text-on-primary transition-colors duration-200" id="view-list-btn" type="button">
+            Danh sách
+          </button>
+<button class="px-3 py-1.5 font-label-sm text-label-sm bg-transparent text-on-surface-variant hover:text-on-surface transition-colors duration-200" id="view-map-btn" type="button">
+            Bản đồ
+          </button>
+</div>
+</div>
+<!-- Chế độ Danh sách (1 cột) -->
+<div class="flex flex-col gap-6" id="list-view">
+<!-- Thẻ chi nhánh 1 -->
+<article class="bg-surface-container-low border border-outline-variant p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary">SHOWROOM KIẾN TRÚC</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TP. HỒ CHÍ MINH</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            MINOLUX Atelier Thảo Điền
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            42 Xuân Thủy, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh
+          </p>
+<div class="flex items-center gap-4 text-body-sm font-body-sm text-on-surface-variant pt-1">
+<span>08:30 – 19:00</span>
+<span aria-hidden="true" class="text-outline">·</span>
+<span>028 3898 1122</span>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-3 border-t border-outline-variant mt-1">
+<a class="py-2.5 px-3 border border-on-surface text-on-surface font-label-sm text-label-sm text-center hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Xem chi nhánh
+            </a>
+<a class="py-2.5 px-3 bg-surface-container-high text-on-surface font-label-sm text-label-sm text-center hover:bg-primary hover:text-on-primary transition-colors duration-200 flex items-center justify-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">directions</span>
+              Chỉ đường
+            </a>
+</div>
+</article>
+<!-- Thẻ chi nhánh 2 -->
+<article class="bg-surface-container-low border border-outline-variant p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary">STUDIO PHA MÀU</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">HÀ NỘI</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            MINOLUX Studio Tràng Tiền
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            18 Ngô Quyền, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội
+          </p>
+<div class="flex items-center gap-4 text-body-sm font-body-sm text-on-surface-variant pt-1">
+<span>08:00 – 18:30</span>
+<span aria-hidden="true" class="text-outline">·</span>
+<span>024 3936 5588</span>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-3 border-t border-outline-variant mt-1">
+<a class="py-2.5 px-3 border border-on-surface text-on-surface font-label-sm text-label-sm text-center hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Xem chi nhánh
+            </a>
+<a class="py-2.5 px-3 bg-surface-container-high text-on-surface font-label-sm text-label-sm text-center hover:bg-primary hover:text-on-primary transition-colors duration-200 flex items-center justify-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">directions</span>
+              Chỉ đường
+            </a>
+</div>
+</article>
+<!-- Thẻ chi nhánh 3 -->
+<article class="bg-surface-container-low border border-outline-variant p-5 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary">ĐẠI LÝ CHÍNH HÃNG</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ĐÀ NẴNG</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            MINOLUX Sơn Trà
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            115 Trần Hưng Đạo, Phường An Hải Tây, Quận Sơn Trà, Đà Nẵng
+          </p>
+<div class="flex items-center gap-4 text-body-sm font-body-sm text-on-surface-variant pt-1">
+<span>08:00 – 18:00</span>
+<span aria-hidden="true" class="text-outline">·</span>
+<span>0236 394 7799</span>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-3 border-t border-outline-variant mt-1">
+<a class="py-2.5 px-3 border border-on-surface text-on-surface font-label-sm text-label-sm text-center hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Xem chi nhánh
+            </a>
+<a class="py-2.5 px-3 bg-surface-container-high text-on-surface font-label-sm text-label-sm text-center hover:bg-primary hover:text-on-primary transition-colors duration-200 flex items-center justify-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[16px]">directions</span>
+              Chỉ đường
+            </a>
+</div>
+</article>
+</div>
+<!-- Chế độ Bản đồ (Hidden by default) -->
+<div class="hidden flex-col gap-4" id="map-view">
+<div class="w-full h-80 border border-outline-variant overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Minimalist editorial architectural map of Vietnam showing MINOLUX regional paint studios and showrooms in Hanoi, Da Nang, and Ho Chi Minh City, rendered in warm cream, muted olive green, and terracotta tones with fine hairline cartographic lines and serene daylight aesthetic." data-location="Vietnam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYADtFvkZRcS6F1ZUrwwTfWPv7oUqEUdyuMlq-e2ArCCDgjARZ_ZMx9KRUloytj-5H8890PrKBvLIpxQXctEwD3SRZtppPIGm2-sSyZM2YIGu3Ftj0OMG24SJtx4lhhIXVVR-G7t_5TorRiC1cGQtAlgA2Qk48n8WeZkb_9vPQ6EZrXMzXElGtozA0NusW_OtopGCZyld6DSmO2yDkQNF3S-HUBpVUu2aFZ6HOoZGZ"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Chạm vào từng điểm đánh dấu trên bản đồ để xem giờ mở cửa và chỉ đường trực tiếp.
+        </p>
+</div>
+</section>
+<!-- Liên kết nhỏ "Dành cho chi nhánh" -->
+<div class="mt-space-lg pt-space-md border-t border-outline-variant flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bạn là đối tác phân phối?</span>
+<a class="font-label-lg text-label-lg text-on-surface border-b border-on-surface pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">
+        Dành cho chi nhánh
+      </a>
+</div>
+</main>
+<!-- Footer MINOLUX -->
+<footer class="bg-surface-container-low border-t border-outline-variant w-full">
+<div class="w-full max-w-md mx-auto px-4 py-space-lg flex flex-col gap-6">
+<div class="text-headline-md font-headline-md text-on-surface tracking-widest uppercase">
+        MINOLUX
+      </div>
+<nav aria-label="Liên kết chân trang" class="grid grid-cols-2 gap-y-3 gap-x-4">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-label-sm font-label-sm text-primary" href="/chi-nhanh-cong-ty">Hệ thống chi nhánh</a>
+</nav>
+<p class="text-body-sm font-body-sm text-on-surface-variant pt-4 border-t border-outline-variant">
+        © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+      </p>
+</div>
+</footer>
+<script>
+    // Mobile drawer toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const menuClose = document.getElementById('menu-close');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+
+    menuToggle.addEventListener('click', () => {
+      mobileDrawer.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    });
+
+    menuClose.addEventListener('click', () => {
+      mobileDrawer.classList.add('hidden');
+      document.body.style.overflow = '';
+    });
+
+    // List / Map view toggle
+    const viewListBtn = document.getElementById('view-list-btn');
+    const viewMapBtn = document.getElementById('view-map-btn');
+    const listView = document.getElementById('list-view');
+    const mapView = document.getElementById('map-view');
+
+    viewListBtn.addEventListener('click', () => {
+      listView.classList.remove('hidden');
+      mapView.classList.add('hidden');
+      mapView.classList.remove('flex');
+      viewListBtn.classList.add('bg-primary', 'text-on-primary');
+      viewListBtn.classList.remove('bg-transparent', 'text-on-surface-variant');
+      viewMapBtn.classList.remove('bg-primary', 'text-on-primary');
+      viewMapBtn.classList.add('bg-transparent', 'text-on-surface-variant');
+    });
+
+    viewMapBtn.addEventListener('click', () => {
+      mapView.classList.remove('hidden');
+      mapView.classList.add('flex');
+      listView.classList.add('hidden');
+      viewMapBtn.classList.add('bg-primary', 'text-on-primary');
+      viewMapBtn.classList.remove('bg-transparent', 'text-on-surface-variant');
+      viewListBtn.classList.remove('bg-primary', 'text-on-primary');
+      viewListBtn.classList.add('bg-transparent', 'text-on-surface-variant');
+    });
+
+    // Warranty lookup demo interaction
+    const warrantyForm = document.getElementById('warranty-form');
+    const warrantyResult = document.getElementById('warranty-result');
+    warrantyForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      warrantyResult.classList.remove('hidden');
+    });
+  </script>
+</body></html>

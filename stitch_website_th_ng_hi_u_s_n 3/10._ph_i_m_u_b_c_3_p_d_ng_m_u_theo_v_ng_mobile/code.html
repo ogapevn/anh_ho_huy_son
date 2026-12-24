@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MINOLUX — Phối màu: Bước 3</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="max-w-[390px] mx-auto min-h-screen flex flex-col bg-surface">
+<!-- Compact TopNavBar (Mobile) -->
+<header class="bg-surface dark:bg-inverse-surface sticky top-0 z-30">
+<div class="flex justify-between items-center w-full px-space-sm py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">
+          MINOLUX
+        </a>
+<div class="flex items-center gap-3">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">
+            Hệ thống chi nhánh
+          </a>
+<button aria-label="Menu" class="p-1 text-on-surface hover:text-secondary transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-[22px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-space-sm pb-space-lg">
+<!-- Compact Breadcrumb & 3-Step Progress -->
+<section class="pt-space-xs pb-space-md border-b border-outline-variant">
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant mb-3">
+<a class="hover:text-secondary transition-colors" href="#">Tiện ích</a>
+<span>/</span>
+<span class="text-on-surface">Phối màu</span>
+</nav>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-4">
+          Áp dụng màu theo vùng
+        </h1>
+<!-- 3-Step Progress Bar: [1] — [2] — [3. Thử phối màu (active)] -->
+<div class="flex items-center justify-between gap-1.5">
+<div class="flex items-center gap-1.5">
+<span class="w-5 h-5 flex items-center justify-center border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">1</span>
+</div>
+<div class="flex-1 h-px bg-outline-variant"></div>
+<div class="flex items-center gap-1.5">
+<span class="w-5 h-5 flex items-center justify-center border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">2</span>
+</div>
+<div class="flex-1 h-px bg-primary"></div>
+<div class="flex items-center gap-1.5">
+<span class="w-5 h-5 flex items-center justify-center bg-primary text-on-primary font-label-sm text-label-sm">3</span>
+<span class="font-label-sm text-label-sm text-primary">Thử phối màu</span>
+</div>
+</div>
+</section>
+<!-- Architectural Perspective Preview (Top) -->
+<section class="pt-space-md">
+<!-- Controls Bar Above Image (Never Obscuring Image) -->
+<div class="flex items-center justify-between pb-space-xs">
+<!-- Before / After Toggle -->
+<div aria-label="Chuyển đổi Trước và Sau" class="inline-flex border border-outline-variant bg-surface-container-low" role="group">
+<button class="px-2.5 py-1 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" id="btn-before" type="button">
+              Trước
+            </button>
+<button class="px-2.5 py-1 font-label-sm text-label-sm bg-primary text-on-primary transition-colors" id="btn-after" type="button">
+              Sau
+            </button>
+</div>
+<!-- Undo / Redo / Zoom -->
+<div class="flex items-center gap-1">
+<button aria-label="Hoàn tác" class="w-8 h-8 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-on-surface disabled:opacity-40 transition-colors" disabled="" id="btn-undo" title="Hoàn tác" type="button">
+<span class="material-symbols-outlined text-[18px]">undo</span>
+</button>
+<button aria-label="Làm lại" class="w-8 h-8 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-on-surface disabled:opacity-40 transition-colors" disabled="" id="btn-redo" title="Làm lại" type="button">
+<span class="material-symbols-outlined text-[18px]">redo</span>
+</button>
+<button aria-label="Phóng to" class="w-8 h-8 flex items-center justify-center border border-outline-variant text-on-surface-variant hover:text-on-surface hover:border-on-surface transition-colors" id="btn-zoom" title="Phóng to" type="button">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+</div>
+</div>
+<!-- Architectural Image Frame -->
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover transition-transform duration-300" data-alt="A serene contemporary Vietnamese villa exterior featuring sun-drenched limewashed main walls, a recessed terracotta accent wall, and clean architectural columns and cornices. Warm late-afternoon natural light casts soft shadows across the minimalist courtyard, framed by tropical foliage. Editorial architectural photography on a warm cream surface aesthetic with muted olive-grey and terracotta tones." id="preview-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_PIMrmDXZQrxFrGGF7_Tu1D2J9WUeZoRmXse7lQBfxVsyOSPullTQM6ae2Ko22KeQsyCWaMmbxk24LCQHlLa5pK-TIAoYLcCkjE1BEMgXKELo88Y6CCISLOxM3VALn9FGJDvjAEoOMeBFU_cy6bJI2PC996rK8QtDGcBCQpoYZZtDLwzYnuOewtfODxA6RXrpSbvMj34dnxLhvT5n_EtDLGsM8Kb7rF2Jny2TmIEU"/>
+<!-- Subtle interactive tint indicator overlay for "Sau" state -->
+<div class="absolute inset-0 pointer-events-none mix-blend-multiply opacity-20 transition-colors duration-300 bg-primary-fixed" id="preview-tint-overlay"></div>
+</div>
+<p class="mt-space-xs font-body-sm text-body-sm text-on-surface-variant" id="preview-caption">
+          Phối cảnh biệt thự nhiệt đới — Đang hiển thị phương án phối màu.
+        </p>
+</section>
+<!-- Zone Selection & Color Strip (Bottom) -->
+<section class="pt-space-md mt-space-md border-t border-outline-variant">
+<div class="flex items-center justify-between mb-3">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Chọn vùng sơn</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 vùng</span>
+</div>
+<!-- Zone Tabs -->
+<div aria-label="Vùng sơn" class="grid grid-cols-3 gap-2 mb-space-md" role="tablist">
+<button class="zone-tab py-2 px-2 border border-primary bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center transition-colors" data-zone="main" type="button">
+            Tường chính
+          </button>
+<button class="zone-tab py-2 px-2 border border-outline-variant bg-surface text-on-surface-variant hover:border-on-surface font-label-sm text-label-sm text-center transition-colors" data-zone="accent" type="button">
+            Mảng nhấn
+          </button>
+<button class="zone-tab py-2 px-2 border border-outline-variant bg-surface text-on-surface-variant hover:border-on-surface font-label-sm text-label-sm text-center transition-colors" data-zone="trim" type="button">
+            Cột và phào
+          </button>
+</div>
+<!-- Assigned Color Display for Active Zone -->
+<div class="p-3 bg-surface-container-low border border-outline-variant mb-space-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 border border-outline-variant bg-surface-container-high shrink-0" id="assigned-swatch"></div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant" id="assigned-zone-label">
+                Vùng: Tường chính
+              </p>
+<p class="font-body-sm text-body-sm text-on-surface font-medium" id="assigned-color-name">
+                Vôi Cổ Phố Hội — MLX-042
+              </p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[18px]">check</span>
+</div>
+<!-- Selected Color Strip -->
+<div class="mb-space-md">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2.5">
+            Dải màu đã chọn — Chạm để áp dụng
+          </p>
+<div class="grid grid-cols-5 gap-2" id="swatch-strip">
+<button class="swatch-btn flex flex-col items-start text-left group" data-bg="bg-surface-container-high" data-code="MLX-042" data-name="Vôi Cổ Phố Hội" type="button">
+<span class="w-full aspect-square bg-surface-container-high border-2 border-primary block mb-1 transition-all"></span>
+<span class="font-label-sm text-label-sm text-on-surface truncate w-full">042</span>
+</button>
+<button class="swatch-btn flex flex-col items-start text-left group" data-bg="bg-secondary" data-code="MLX-118" data-name="Đất Nung Champa" type="button">
+<span class="w-full aspect-square bg-secondary border border-outline-variant block mb-1 transition-all"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">118</span>
+</button>
+<button class="swatch-btn flex flex-col items-start text-left group" data-bg="bg-primary" data-code="MLX-205" data-name="Xanh Rêu Trầm" type="button">
+<span class="w-full aspect-square bg-primary border border-outline-variant block mb-1 transition-all"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">205</span>
+</button>
+<button class="swatch-btn flex flex-col items-start text-left group" data-bg="bg-secondary-fixed-dim" data-code="MLX-089" data-name="Cát Sông Hồng" type="button">
+<span class="w-full aspect-square bg-secondary-fixed-dim border border-outline-variant block mb-1 transition-all"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">089</span>
+</button>
+<button class="swatch-btn flex flex-col items-start text-left group" data-bg="bg-tertiary" data-code="MLX-312" data-name="Đá Xám Ninh Bình" type="button">
+<span class="w-full aspect-square bg-tertiary border border-outline-variant block mb-1 transition-all"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate w-full">312</span>
+</button>
+</div>
+</div>
+<!-- Summary of All Zones -->
+<div class="border-t border-outline-variant pt-3 mb-space-md space-y-1.5">
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Tường chính</span>
+<span class="text-on-surface" id="summary-main">Vôi Cổ Phố Hội (MLX-042)</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Mảng nhấn</span>
+<span class="text-on-surface" id="summary-accent">Đất Nung Champa (MLX-118)</span>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Cột và phào</span>
+<span class="text-on-surface" id="summary-trim">Đá Xám Ninh Bình (MLX-312)</span>
+</div>
+</div>
+<!-- Primary Action Buttons -->
+<div class="grid grid-cols-2 gap-3 mb-space-md">
+<button class="w-full py-3 px-4 bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors flex items-center justify-center gap-2" id="btn-save" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark_add</span>
+<span>Lưu phương án</span>
+</button>
+<button class="w-full py-3 px-4 border border-on-surface text-on-surface font-label-lg text-label-lg hover:bg-on-surface hover:text-surface transition-colors flex items-center justify-center gap-2" id="btn-download" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Tải ảnh</span>
+</button>
+</div>
+<!-- Disclaimer Note -->
+<p class="font-body-sm text-body-sm text-on-surface-variant border-l-2 border-outline-variant pl-3">
+          Phối màu mang tính minh họa. Màu và hiệu ứng thực tế phụ thuộc ánh sáng, bề mặt và vật liệu hoàn thiện.
+        </p>
+</section>
+</main>
+<!-- Footer MINOLUX -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full px-space-sm py-space-lg">
+<div class="mb-space-md">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">
+            MINOLUX
+          </a>
+</div>
+<ul class="grid grid-cols-2 gap-y-2.5 gap-x-4 mb-space-md">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a></li>
+<li><a class="font-label-sm text-label-sm text-primary font-medium hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Hệ thống chi nhánh</a></li>
+</ul>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-space-sm border-t border-outline-variant">
+          © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+        </p>
+</div>
+</footer>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 font-body-sm text-body-sm opacity-0 pointer-events-none transition-opacity duration-300 z-50 border border-outline" id="toast">
+    Đã lưu phương án phối màu.
+  </div>
+<script>
+    (function () {
+      const zoneLabels = {
+        main: 'Tường chính',
+        accent: 'Mảng nhấn',
+        trim: 'Cột và phào'
+      };
+
+      const state = {
+        activeZone: 'main',
+        isAfter: true,
+        isZoomed: false,
+        zones: {
+          main: { code: 'MLX-042', name: 'Vôi Cổ Phố Hội', bg: 'bg-surface-container-high' },
+          accent: { code: 'MLX-118', name: 'Đất Nung Champa', bg: 'bg-secondary' },
+          trim: { code: 'MLX-312', name: 'Đá Xám Ninh Bình', bg: 'bg-tertiary' }
+        },
+        history: [],
+        historyIndex: -1
+      };
+
+      function saveHistory() {
+        const snapshot = JSON.parse(JSON.stringify(state.zones));
+        state.history = state.history.slice(0, state.historyIndex + 1);
+        state.history.push(snapshot);
+        state.historyIndex = state.history.length - 1;
+        updateUndoRedoButtons();
+      }
+
+      function updateUndoRedoButtons() {
+        document.getElementById('btn-undo').disabled = state.historyIndex <= 0;
+        document.getElementById('btn-redo').disabled = state.historyIndex >= state.history.length - 1;
+      }
+
+      function renderUI() {
+        const current = state.zones[state.activeZone];
+
+        // Update zone tabs
+        document.querySelectorAll('.zone-tab').forEach(tab => {
+          const isSelected = tab.dataset.zone === state.activeZone;
+          tab.className = isSelected
+            ? 'zone-tab py-2 px-2 border border-primary bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center transition-colors'
+            : 'zone-tab py-2 px-2 border border-outline-variant bg-surface text-on-surface-variant hover:border-on-surface font-label-sm text-label-sm text-center transition-colors';
+        });
+
+        // Update assigned color box
+        document.getElementById('assigned-zone-label').textContent = 'Vùng: ' + zoneLabels[state.activeZone];
+        document.getElementById('assigned-color-name').textContent = current.name + ' — ' + current.code;
+        document.getElementById('assigned-swatch').className = 'w-9 h-9 border border-outline-variant shrink-0 ' + current.bg;
+
+        // Update swatch strip active border
+        document.querySelectorAll('.swatch-btn').forEach(btn => {
+          const box = btn.querySelector('span:first-child');
+          const label = btn.querySelector('span:last-child');
+          const isMatch = btn.dataset.code === current.code;
+          box.className = 'w-full aspect-square block mb-1 transition-all ' + btn.dataset.bg + (isMatch ? ' border-2 border-primary' : ' border border-outline-variant');
+          label.className = 'font-label-sm text-label-sm truncate w-full ' + (isMatch ? 'text-on-surface font-medium' : 'text-on-surface-variant');
+        });
+
+        // Update summary rows
+        document.getElementById('summary-main').textContent = state.zones.main.name + ' (' + state.zones.main.code + ')';
+        document.getElementById('summary-accent').textContent = state.zones.accent.name + ' (' + state.zones.accent.code + ')';
+        document.getElementById('summary-trim').textContent = state.zones.trim.name + ' (' + state.zones.trim.code + ')';
+
+        // Update preview tint overlay
+        const overlay = document.getElementById('preview-tint-overlay');
+        overlay.className = 'absolute inset-0 pointer-events-none mix-blend-multiply transition-colors duration-300 ' +
+          (state.isAfter ? 'opacity-20 ' + current.bg : 'opacity-0');
+      }
+
+      // Initialize history
+      saveHistory();
+      renderUI();
+
+      // Zone tab clicks
+      document.querySelectorAll('.zone-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          state.activeZone = tab.dataset.zone;
+          renderUI();
+        });
+      });
+
+      // Swatch clicks
+      document.querySelectorAll('.swatch-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.zones[state.activeZone] = {
+            code: btn.dataset.code,
+            name: btn.dataset.name,
+            bg: btn.dataset.bg
+          };
+          saveHistory();
+          renderUI();
+        });
+      });
+
+      // Undo / Redo
+      document.getElementById('btn-undo').addEventListener('click', () => {
+        if (state.historyIndex > 0) {
+          state.historyIndex--;
+          state.zones = JSON.parse(JSON.stringify(state.history[state.historyIndex]));
+          updateUndoRedoButtons();
+          renderUI();
+        }
+      });
+
+      document.getElementById('btn-redo').addEventListener('click', () => {
+        if (state.historyIndex < state.history.length - 1) {
+          state.historyIndex++;
+          state.zones = JSON.parse(JSON.stringify(state.history[state.historyIndex]));
+          updateUndoRedoButtons();
+          renderUI();
+        }
+      });
+
+      // Before / After toggle
+      const btnBefore = document.getElementById('btn-before');
+      const btnAfter = document.getElementById('btn-after');
+      const caption = document.getElementById('preview-caption');
+
+      btnBefore.addEventListener('click', () => {
+        state.isAfter = false;
+        btnBefore.className = 'px-2.5 py-1 font-label-sm text-label-sm bg-primary text-on-primary transition-colors';
+        btnAfter.className = 'px-2.5 py-1 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors';
+        caption.textContent = 'Phối cảnh biệt thự nhiệt đới — Ảnh gốc ban đầu.';
+        renderUI();
+      });
+
+      btnAfter.addEventListener('click', () => {
+        state.isAfter = true;
+        btnAfter.className = 'px-2.5 py-1 font-label-sm text-label-sm bg-primary text-on-primary transition-colors';
+        btnBefore.className = 'px-2.5 py-1 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors';
+        caption.textContent = 'Phối cảnh biệt thự nhiệt đới — Đang hiển thị phương án phối màu.';
+        renderUI();
+      });
+
+      // Zoom toggle
+      document.getElementById('btn-zoom').addEventListener('click', () => {
+        state.isZoomed = !state.isZoomed;
+        const img = document.getElementById('preview-image');
+        img.classList.toggle('scale-125', state.isZoomed);
+      });
+
+      // Toast helper
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.remove('opacity-0');
+        setTimeout(() => toast.classList.add('opacity-0'), 2200);
+      }
+
+      document.getElementById('btn-save').addEventListener('click', () => {
+        showToast('Đã lưu phương án phối màu.');
+      });
+
+      document.getElementById('btn-download').addEventListener('click', () => {
+        showToast('Đang tải xuống ảnh phối cảnh...');
+      });
+    })();
+  </script>
+</body></html>

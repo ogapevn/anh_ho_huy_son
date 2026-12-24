@@ -1,0 +1,118 @@
+.home-motion {
+  overflow: clip;
+}
+.home-hero-swiper.swiper {
+  overflow: visible;
+  clip-path: inset(-100vw -100vw -100vw 0);
+}
+.home-hero-swiper .swiper-slide {
+  width: calc((100% - 24px) / 2);
+}
+.home-hero-swiper .home-banner-item {
+  position: relative;
+  transform: scale(0.85) translateX(-28%);
+  transform-origin: top center;
+  transition: all 0.3s ease-in-out;
+}
+.home-hero-swiper .swiper-slide-next .home-banner-item {
+  transform: scale(0.85) translateX(-9%);
+}
+.home-hero-swiper .swiper-slide-active .home-banner-item,
+.home-hero-swiper:not(.swiper-initialized) .swiper-slide:first-child .home-banner-item {
+  transform: scale(1) translate(0);
+}
+.home-card-carousel {
+  --home-columns: 2;
+  --home-gap: 32px;
+  min-width: 0;
+  position: relative;
+}
+.home-card-carousel-stories {
+  --home-columns: 3;
+}
+.home-card-carousel .swiper-slide {
+  height: auto;
+}
+.home-card-carousel .swiper-slide {
+  width: calc((100% - (var(--home-columns) - 1) * var(--home-gap)) / var(--home-columns));
+  margin-right: var(--home-gap);
+}
+.home-carousel-controls button:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+.home-carousel-card {
+  height: 100%;
+}
+.home-carousel-card > a,
+.home-carousel-card > article {
+  display: block;
+  height: 100%;
+}
+.home-carousel-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+.home-carousel-controls .icon-button {
+  border: 1px solid var(--primary);
+  border-radius: calc(var(--reference-unit) * 0.41667);
+  background: #fff;
+  color: var(--primary);
+  transition: all 0.3s ease-in-out;
+}
+.home-carousel-controls .icon-button:hover {
+  background: linear-gradient(90deg, #98171a, #e11c21 50%, #98171a);
+  color: white;
+  border-color: var(--gold);
+}
+.home-card-carousel .swiper-pagination-progressbar {
+  position: relative;
+  height: 4px;
+  margin-top: calc(var(--reference-unit) * 2.5);
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e5e5e5;
+}
+.home-card-carousel .swiper-pagination-progressbar-fill {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background: var(--primary);
+  transform-origin: left top;
+}
+.home-motion .story-card h3,
+.home-motion .story-card img {
+  transition: all 0.3s ease-in-out;
+}
+.home-motion .story-card:hover h3 {
+  color: var(--primary);
+}
+@media (max-width: 1024px) {
+  .home-hero-swiper .swiper-slide {
+    width: calc((100% - 3px) / 1.25);
+  }
+  .home-card-carousel {
+    --home-gap: 24px;
+  }
+  .home-card-carousel-stories {
+    --home-columns: 2;
+  }
+}
+@media (max-width: 576px) {
+  .home-card-carousel {
+    --home-columns: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-motion [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .home-motion .swiper-wrapper,
+  .home-motion .home-banner-item {
+    transition-duration: 0ms !important;
+  }
+}

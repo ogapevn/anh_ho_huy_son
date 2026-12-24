@@ -1,0 +1,1950 @@
+{
+  "capturedAt": "2026-12-24T09:15:08.249Z",
+  "url": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "cards": {
+        "products": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 3000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "spaces": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "stories": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        }
+      },
+      "configuration": {
+        "slidesPerView": "auto",
+        "spaceBetween": 24,
+        "speed": 1500,
+        "loop": true,
+        "autoplay": {
+          "enabled": true,
+          "delay": 5000,
+          "waitForTransition": true,
+          "disableOnInteraction": false,
+          "stopOnLastSlide": false,
+          "reverseDirection": false,
+          "pauseOnMouseEnter": false
+        },
+        "touchRatio": 1,
+        "threshold": 5,
+        "longSwipesRatio": 0.5,
+        "wrapperEasing": "ease",
+        "backgroundTransition": "background-color 0.6s",
+        "activeItem": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "169.164px 0px",
+          "opacity": "1"
+        },
+        "nextItem": {
+          "transform": "matrix(0.85, 0, 0, 0.85, -25.8821, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "169.164px 0px",
+          "opacity": "1"
+        }
+      },
+      "reveal": {
+        "duration": "1300",
+        "easing": "ease-in-out",
+        "inventory": [
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 100
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          }
+        ]
+      },
+      "captionVisible": null,
+      "banner": {
+        "timings": [
+          {
+            "name": "track",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1500,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "background",
+            "property": "background-color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 600,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "track": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -25.8821,
+              "normalizedX": -0.07650002364569294,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(249, 243, 226)"
+            }
+          },
+          {
+            "time": 75,
+            "track": {
+              "x": -11.9393,
+              "normalizedX": -0.017039784663865545,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -11.9987,
+              "normalizedX": -0.035464696980445014,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -23.0529,
+              "normalizedX": -0.06813772433851174,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(226, 226, 205)"
+            }
+          },
+          {
+            "time": 150,
+            "track": {
+              "x": -34.3474,
+              "normalizedX": -0.04902065445743515,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -43.8135,
+              "normalizedX": -0.12950007093707883,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -14.0829,
+              "normalizedX": -0.04162499113286515,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(179, 191, 163)"
+            }
+          },
+          {
+            "time": 225,
+            "track": {
+              "x": -67.1961,
+              "normalizedX": -0.0959023623036171,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -71.72,
+              "normalizedX": -0.2119836371804876,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -3.85672,
+              "normalizedX": -0.011399352108013527,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(139, 161, 127)"
+            }
+          },
+          {
+            "time": 300,
+            "track": {
+              "x": -106.975,
+              "normalizedX": -0.1526748607051516,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(112, 141, 103)"
+            }
+          },
+          {
+            "time": 450,
+            "track": {
+              "x": -185.988,
+              "normalizedX": -0.2654423182316405,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(85, 121, 79)"
+            }
+          },
+          {
+            "time": 600,
+            "track": {
+              "x": -247.304,
+              "normalizedX": -0.3529525940811107,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 750,
+            "track": {
+              "x": -290.733,
+              "normalizedX": -0.4149345200036536,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1125,
+            "track": {
+              "x": -348.001,
+              "normalizedX": -0.49666748492875407,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1500,
+            "track": {
+              "x": -362.328,
+              "normalizedX": -0.5171149981731823,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -80.5221,
+              "normalizedX": -0.23800010640561822,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          }
+        ]
+      },
+      "scrollTrigger": {
+        "offset": 120,
+        "states": [
+          {
+            "delta": -3,
+            "visible": false
+          },
+          {
+            "delta": 3,
+            "visible": true
+          },
+          {
+            "delta": -3,
+            "visible": false
+          }
+        ]
+      },
+      "revealCurve": {
+        "timings": [
+          {
+            "property": "opacity",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "y": 100,
+            "opacity": 0
+          },
+          {
+            "fraction": 0.25,
+            "y": 87.0838,
+            "opacity": 0.129162
+          },
+          {
+            "fraction": 0.5,
+            "y": 50,
+            "opacity": 0.5
+          },
+          {
+            "fraction": 0.75,
+            "y": 12.9162,
+            "opacity": 0.870838
+          },
+          {
+            "fraction": 1,
+            "y": 0,
+            "opacity": 1
+          }
+        ]
+      },
+      "productHover": {
+        "timings": [
+          {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "scale": 1
+          },
+          {
+            "fraction": 0.25,
+            "scale": 1.00646
+          },
+          {
+            "fraction": 0.5,
+            "scale": 1.025
+          },
+          {
+            "fraction": 0.75,
+            "scale": 1.04354
+          },
+          {
+            "fraction": 1,
+            "scale": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "cards": {
+        "products": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 3000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "spaces": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "stories": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        }
+      },
+      "configuration": {
+        "slidesPerView": 1.25,
+        "spaceBetween": 12,
+        "speed": 1500,
+        "loop": true,
+        "autoplay": {
+          "enabled": true,
+          "delay": 5000,
+          "waitForTransition": true,
+          "disableOnInteraction": false,
+          "stopOnLastSlide": false,
+          "reverseDirection": false,
+          "pauseOnMouseEnter": false
+        },
+        "touchRatio": 1,
+        "threshold": 5,
+        "longSwipesRatio": 0.5,
+        "wrapperEasing": "ease",
+        "backgroundTransition": "background-color 0.6s",
+        "activeItem": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "148.398px 0px",
+          "opacity": "1"
+        },
+        "nextItem": {
+          "transform": "matrix(0.85, 0, 0, 0.85, -22.705, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "148.398px 0px",
+          "opacity": "1"
+        }
+      },
+      "reveal": {
+        "duration": "1300",
+        "easing": "ease-in-out",
+        "inventory": [
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 100
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          }
+        ]
+      },
+      "captionVisible": null,
+      "banner": {
+        "timings": [
+          {
+            "name": "track",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1500,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "background",
+            "property": "background-color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 600,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "track": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -22.705,
+              "normalizedX": -0.07650009939453564,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(249, 243, 226)"
+            }
+          },
+          {
+            "time": 75,
+            "track": {
+              "x": -10.1754,
+              "normalizedX": -0.027172876793539653,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -10.5258,
+              "normalizedX": -0.03546464418440887,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -20.223,
+              "normalizedX": -0.06813748117400108,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(226, 226, 205)"
+            }
+          },
+          {
+            "time": 150,
+            "track": {
+              "x": -29.2731,
+              "normalizedX": -0.07817229196542304,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -38.4352,
+              "normalizedX": -0.1294999612529776,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -12.3542,
+              "normalizedX": -0.04162508381149405,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(179, 191, 163)"
+            }
+          },
+          {
+            "time": 225,
+            "track": {
+              "x": -57.269,
+              "normalizedX": -0.15293388771834251,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -62.9161,
+              "normalizedX": -0.21198361169418828,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -3.38329,
+              "normalizedX": -0.011399340289827727,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(139, 161, 127)"
+            }
+          },
+          {
+            "time": 300,
+            "track": {
+              "x": -91.1714,
+              "normalizedX": -0.24346848470767943,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(112, 141, 103)"
+            }
+          },
+          {
+            "time": 450,
+            "track": {
+              "x": -158.512,
+              "normalizedX": -0.42329805671497506,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(85, 121, 79)"
+            }
+          },
+          {
+            "time": 600,
+            "track": {
+              "x": -210.768,
+              "normalizedX": -0.5628449885037213,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 750,
+            "track": {
+              "x": -247.782,
+              "normalizedX": -0.6616889515554025,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1125,
+            "track": {
+              "x": -296.59,
+              "normalizedX": -0.7920281785675182,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1500,
+            "track": {
+              "x": -308.8,
+              "normalizedX": -0.8246343489047158,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -70.6377,
+              "normalizedX": -0.23800004717028808,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          }
+        ]
+      },
+      "scrollTrigger": {
+        "offset": 120,
+        "states": [
+          {
+            "delta": -3,
+            "visible": false
+          },
+          {
+            "delta": 3,
+            "visible": true
+          },
+          {
+            "delta": -3,
+            "visible": false
+          }
+        ]
+      },
+      "revealCurve": {
+        "timings": [
+          {
+            "property": "opacity",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "y": 100,
+            "opacity": 0
+          },
+          {
+            "fraction": 0.25,
+            "y": 87.0838,
+            "opacity": 0.129162
+          },
+          {
+            "fraction": 0.5,
+            "y": 50,
+            "opacity": 0.5
+          },
+          {
+            "fraction": 0.75,
+            "y": 12.9162,
+            "opacity": 0.870838
+          },
+          {
+            "fraction": 1,
+            "y": 0,
+            "opacity": 1
+          }
+        ]
+      },
+      "productHover": {
+        "timings": [
+          {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "scale": 1
+          },
+          {
+            "fraction": 0.25,
+            "scale": 1.00646
+          },
+          {
+            "fraction": 0.5,
+            "scale": 1.025
+          },
+          {
+            "fraction": 0.75,
+            "scale": 1.04354
+          },
+          {
+            "fraction": 1,
+            "scale": 1.05
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "height": 844,
+      "cards": {
+        "products": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 3000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "spaces": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        },
+        "stories": {
+          "slidesPerView": "auto",
+          "speed": 1000,
+          "spaceBetween": 0,
+          "loop": false,
+          "watchOverflow": true,
+          "delay": 4000,
+          "disableOnInteraction": true,
+          "waitForTransition": true
+        }
+      },
+      "configuration": {
+        "slidesPerView": 1.25,
+        "spaceBetween": 12,
+        "speed": 1500,
+        "loop": true,
+        "autoplay": {
+          "enabled": true,
+          "delay": 5000,
+          "waitForTransition": true,
+          "disableOnInteraction": false,
+          "stopOnLastSlide": false,
+          "reverseDirection": false,
+          "pauseOnMouseEnter": false
+        },
+        "touchRatio": 1,
+        "threshold": 5,
+        "longSwipesRatio": 0.5,
+        "wrapperEasing": "ease",
+        "backgroundTransition": "background-color 0.6s",
+        "activeItem": {
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "139.195px 0px",
+          "opacity": "1"
+        },
+        "nextItem": {
+          "transform": "matrix(0.85, 0, 0, 0.85, -21.2969, 0)",
+          "duration": "0.3s",
+          "easing": "ease-in-out",
+          "origin": "139.195px 0px",
+          "opacity": "1"
+        }
+      },
+      "reveal": {
+        "duration": "1300",
+        "easing": "ease-in-out",
+        "inventory": [
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 100
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-right",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 200
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-left",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          },
+          {
+            "type": "fade-up",
+            "delay": 0
+          }
+        ]
+      },
+      "captionVisible": null,
+      "banner": {
+        "timings": [
+          {
+            "name": "track",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1500,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "outgoing",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "incoming",
+            "property": "color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "name": "background",
+            "property": "background-color",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 600,
+            "easing": "ease",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "track": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -21.2969,
+              "normalizedX": -0.07649995869119332,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(249, 243, 226)"
+            }
+          },
+          {
+            "time": 75,
+            "track": {
+              "x": -9.56913,
+              "normalizedX": -0.02726247863247863,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -9.87303,
+              "normalizedX": -0.03546461631302736,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -18.9689,
+              "normalizedX": -0.06813761939143148,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(226, 226, 205)"
+            }
+          },
+          {
+            "time": 150,
+            "track": {
+              "x": -27.5288,
+              "normalizedX": -0.07842962962962963,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -36.0516,
+              "normalizedX": -0.12949987607357996,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -11.588,
+              "normalizedX": -0.04162490885122004,
+              "scale": 0.925,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(179, 191, 163)"
+            }
+          },
+          {
+            "time": 225,
+            "track": {
+              "x": -53.8566,
+              "normalizedX": -0.15343760683760685,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -59.0142,
+              "normalizedX": -0.2119831460068752,
+              "scale": 0.869374,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": -3.17347,
+              "normalizedX": -0.01139932684605465,
+              "scale": 0.980626,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(139, 161, 127)"
+            }
+          },
+          {
+            "time": 300,
+            "track": {
+              "x": -85.739,
+              "normalizedX": -0.24427065527065528,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(112, 141, 103)"
+            }
+          },
+          {
+            "time": 450,
+            "track": {
+              "x": -149.067,
+              "normalizedX": -0.4246923076923077,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(85, 121, 79)"
+            }
+          },
+          {
+            "time": 600,
+            "track": {
+              "x": -198.21,
+              "normalizedX": -0.5647008547008547,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 750,
+            "track": {
+              "x": -233.018,
+              "normalizedX": -0.6638689458689458,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1125,
+            "track": {
+              "x": -278.917,
+              "normalizedX": -0.7946353276353275,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          },
+          {
+            "time": 1500,
+            "track": {
+              "x": -290.4,
+              "normalizedX": -0.8273504273504273,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "outgoing": {
+              "x": -66.257,
+              "normalizedX": -0.23799979165993154,
+              "scale": 0.85,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "incoming": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            "background": {
+              "x": 0,
+              "normalizedX": 0,
+              "scale": 1,
+              "opacity": 1,
+              "background": "rgb(78, 116, 73)"
+            }
+          }
+        ]
+      },
+      "scrollTrigger": {
+        "offset": 120,
+        "states": [
+          {
+            "delta": -3,
+            "visible": false
+          },
+          {
+            "delta": 3,
+            "visible": true
+          },
+          {
+            "delta": -3,
+            "visible": false
+          }
+        ]
+      },
+      "revealCurve": {
+        "timings": [
+          {
+            "property": "opacity",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          {
+            "property": "transform",
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "y": 100,
+            "opacity": 0
+          },
+          {
+            "fraction": 0.25,
+            "y": 87.0838,
+            "opacity": 0.129162
+          },
+          {
+            "fraction": 0.5,
+            "y": 50,
+            "opacity": 0.5
+          },
+          {
+            "fraction": 0.75,
+            "y": 12.9162,
+            "opacity": 0.870838
+          },
+          {
+            "fraction": 1,
+            "y": 0,
+            "opacity": 1
+          }
+        ]
+      },
+      "productHover": {
+        "timings": [
+          {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 300,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "backwards",
+            "iterationStart": 0,
+            "iterations": 1
+          }
+        ],
+        "frames": [
+          {
+            "fraction": 0,
+            "scale": 1
+          },
+          {
+            "fraction": 0.25,
+            "scale": 1.00646
+          },
+          {
+            "fraction": 0.5,
+            "scale": 1.025
+          },
+          {
+            "fraction": 0.75,
+            "scale": 1.04354
+          },
+          {
+            "fraction": 1,
+            "scale": 1.05
+          }
+        ]
+      }
+    }
+  ]
+}

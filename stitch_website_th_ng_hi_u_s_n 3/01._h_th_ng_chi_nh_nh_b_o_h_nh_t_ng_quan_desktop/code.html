@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hệ thống chi nhánh &amp; Bảo hành — MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#c4c8c0",
+            "background": "#fcf9f3",
+            "on-primary-fixed-variant": "#404a36",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#ebe8e2",
+            "on-secondary-fixed": "#351003",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "on-tertiary-fixed-variant": "#444842",
+            "surface-tint": "#58624d",
+            "error-container": "#ffdad6",
+            "secondary-container": "#ffb9a0",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container": "#f0eee8",
+            "inverse-surface": "#31312d",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#ffdbcf",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#e5e2dc",
+            "secondary": "#86513d",
+            "outline": "#76786f",
+            "surface-container-low": "#f6f3ed",
+            "tertiary-container": "#5d615b",
+            "secondary-fixed-dim": "#fcb69d",
+            "primary-fixed-dim": "#c0cab1",
+            "on-background": "#1c1c18",
+            "surface-bright": "#fcf9f3",
+            "primary": "#414b38",
+            "primary-container": "#59634e",
+            "on-surface": "#1c1c18",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#454840",
+            "tertiary": "#454944",
+            "surface-dim": "#dcdad4",
+            "primary-fixed": "#dce6cc",
+            "outline-variant": "#c6c7bd",
+            "surface-variant": "#e5e2dc",
+            "on-secondary-container": "#7a4733",
+            "inverse-primary": "#c0cab1",
+            "on-tertiary-container": "#d9dcd4",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#151e0e",
+            "inverse-on-surface": "#f3f0ea",
+            "on-primary-container": "#d4dfc4",
+            "surface": "#fcf9f3",
+            "on-tertiary-fixed": "#191d18",
+            "on-tertiary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xl": "5rem",
+            "space-md": "1.5rem",
+            "space-lg": "3rem",
+            "space-sm": "1rem",
+            "space-xs": "0.5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "body-lg": [
+              "Be Vietnam Pro"
+            ],
+            "label-lg": [
+              "Be Vietnam Pro"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ],
+            "label-sm": [
+              "Be Vietnam Pro"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "body-md": [
+              "Be Vietnam Pro"
+            ],
+            "body-sm": [
+              "Be Vietnam Pro"
+            ],
+            "headline-md": [
+              "Playfair Display"
+            ]
+          },
+          "fontSize": {
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-lg": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-sm": [
+              "22px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "0em",
+                "fontWeight": "500"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.1em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "letterSpacing": "0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline w-full sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="/">MINOLUX</a>
+<nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-8">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="/chi-nhanh-cong-ty">Hệ thống chi nhánh</a>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-margin pb-space-xl">
+<!-- Breadcrumb & Hero Intro -->
+<section class="pt-space-lg pb-space-lg border-b border-outline-variant">
+<nav aria-label="Breadcrumb" class="mb-space-md">
+<ol class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="/">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li aria-current="page" class="text-on-surface">Hệ thống chi nhánh</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<div class="lg:col-span-8">
+<h1 class="hidden md:block text-display-lg font-display-lg text-on-surface">MINOLUX tại nơi bạn sống.</h1>
+<h1 class="md:hidden text-display-lg-mobile font-display-lg-mobile text-on-surface">MINOLUX tại nơi bạn sống.</h1>
+</div>
+<div class="lg:col-span-4">
+<p class="text-body-lg font-body-lg text-on-surface-variant">
+            Tìm điểm kết nối MINOLUX trong khu vực và tra cứu thông tin bảo hành cho công trình của bạn.
+          </p>
+</div>
+</div>
+</section>
+<!-- Two-Column Balanced Section: Search Branch & Warranty Lookup -->
+<section class="py-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- CỘT TRÁI: Tìm chi nhánh -->
+<div class="lg:col-span-6 bg-surface-container-low border border-outline-variant p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between border-b border-outline-variant pb-4 mb-6">
+<div>
+<span class="text-label-sm font-label-sm text-secondary block mb-1">01 — ĐIỂM KẾT NỐI</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">Tìm chi nhánh</h2>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="storefront">storefront</span>
+</div>
+<form class="space-y-6" id="branch-search-form" onsubmit="event.preventDefault();">
+<!-- Search Input with Dropdown Suggestions -->
+<div class="relative">
+<label class="block text-label-lg font-label-lg text-on-surface mb-2" for="branch-query">Từ khóa tìm kiếm</label>
+<div class="relative">
+<input autocomplete="off" class="w-full bg-transparent border-0 border-b border-outline focus:border-on-surface focus:ring-0 px-0 py-2.5 text-body-md font-body-md text-on-surface placeholder:text-outline transition-colors duration-200" id="branch-query" placeholder="Nhập tên chi nhánh, tỉnh/thành hoặc phường/xã" type="text"/>
+<button aria-label="Xóa từ khóa" class="hidden absolute right-0 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface" id="clear-search-btn" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+</div>
+<!-- Dropdown Suggestions -->
+<div class="hidden absolute left-0 right-0 top-full mt-1 bg-surface border border-outline-variant z-20" id="search-suggestions">
+<div class="px-4 py-2 border-b border-outline-variant bg-surface-container-low">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Gợi ý địa điểm</span>
+</div>
+<ul class="divide-y divide-outline-variant">
+<li>
+<button class="suggestion-item w-full text-left px-4 py-2.5 text-body-sm font-body-sm text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-between" data-value="Sầm Sơn, Thanh Hóa" type="button">
+<span>Sầm Sơn, Thanh Hóa</span>
+<span class="text-label-sm font-label-sm text-outline">Chi nhánh Phương Nam</span>
+</button>
+</li>
+<li>
+<button class="suggestion-item w-full text-left px-4 py-2.5 text-body-sm font-body-sm text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-between" data-value="Hoàn Kiếm, Hà Nội" type="button">
+<span>Hoàn Kiếm, Hà Nội</span>
+<span class="text-label-sm font-label-sm text-outline">Chi nhánh Tràng An</span>
+</button>
+</li>
+<li>
+<button class="suggestion-item w-full text-left px-4 py-2.5 text-body-sm font-body-sm text-on-surface hover:bg-surface-container-low transition-colors flex items-center justify-between" data-value="Quận 3, TP. Hồ Chí Minh" type="button">
+<span>Quận 3, TP. Hồ Chí Minh</span>
+<span class="text-label-sm font-label-sm text-outline">Chi nhánh Sài Gòn</span>
+</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Extended Filters -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1.5" for="filter-province">Tỉnh/thành phố</label>
+<select class="w-full bg-transparent border-0 border-b border-outline focus:border-on-surface focus:ring-0 px-0 py-2 text-body-sm font-body-sm text-on-surface" id="filter-province">
+<option value="">Tất cả tỉnh/thành</option>
+<option value="Thanh Hóa">Thanh Hóa</option>
+<option value="Hà Nội">Hà Nội</option>
+<option value="Đà Nẵng">Đà Nẵng</option>
+<option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+</select>
+</div>
+<div>
+<label class="block text-label-sm font-label-sm text-on-surface-variant mb-1.5" for="filter-ward">Phường/xã</label>
+<select class="w-full bg-transparent border-0 border-b border-outline focus:border-on-surface focus:ring-0 px-0 py-2 text-body-sm font-body-sm text-on-surface" id="filter-ward">
+<option value="">Tất cả phường/xã</option>
+<option value="Phường Bắc Sơn">Phường Bắc Sơn</option>
+<option value="Phường Tràng Tiền">Phường Tràng Tiền</option>
+<option value="Phường Hải Châu I">Phường Hải Châu I</option>
+<option value="Phường Võ Thị Sáu">Phường Võ Thị Sáu</option>
+</select>
+</div>
+</div>
+<div>
+<span class="block text-label-sm font-label-sm text-on-surface-variant mb-2.5">Loại đơn vị</span>
+<div class="flex flex-wrap gap-3">
+<label class="cursor-pointer inline-flex items-center gap-2 border border-outline-variant px-3 py-1.5 text-body-sm font-body-sm text-on-surface hover:border-on-surface transition-colors">
+<input checked="" class="text-primary focus:ring-primary border-outline rounded-none" name="unit_type" type="radio" value="all"/>
+<span>Tất cả</span>
+</label>
+<label class="cursor-pointer inline-flex items-center gap-2 border border-outline-variant px-3 py-1.5 text-body-sm font-body-sm text-on-surface hover:border-on-surface transition-colors">
+<input class="text-primary focus:ring-primary border-outline rounded-none" name="unit_type" type="radio" value="Chi nhánh công ty"/>
+<span>Chi nhánh công ty</span>
+</label>
+<label class="cursor-pointer inline-flex items-center gap-2 border border-outline-variant px-3 py-1.5 text-body-sm font-body-sm text-on-surface hover:border-on-surface transition-colors">
+<input class="text-primary focus:ring-primary border-outline rounded-none" name="unit_type" type="radio" value="Đại lý phân phối"/>
+<span>Đại lý phân phối</span>
+</label>
+</div>
+</div>
+<div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+<button class="bg-primary text-on-primary hover:bg-primary-container px-6 py-3 text-label-lg font-label-lg transition-colors duration-200" type="submit">
+                  Tìm chi nhánh
+                </button>
+<div class="flex items-center gap-5">
+<button class="inline-flex items-center gap-1.5 text-body-sm font-body-sm text-on-surface hover:text-secondary transition-colors duration-200" id="use-location-btn" type="button">
+<span class="material-symbols-outlined text-base" data-icon="my_location">my_location</span>
+<span>Dùng vị trí của tôi</span>
+</button>
+<a class="text-body-sm font-body-sm text-on-surface border-b border-on-surface pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#ket-qua-chi-nhanh">
+                    Xem toàn bộ hệ thống
+                  </a>
+</div>
+</div>
+</form>
+</div>
+</div>
+<!-- CỘT PHẢI: Tra cứu bảo hành điện tử -->
+<div class="lg:col-span-6 bg-surface-container-low border border-outline-variant p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between border-b border-outline-variant pb-4 mb-6">
+<div>
+<span class="text-label-sm font-label-sm text-secondary block mb-1">02 — HẬU MÃI CÔNG TRÌNH</span>
+<h2 class="text-headline-md font-headline-md text-on-surface">Tra cứu bảo hành điện tử</h2>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span>
+</div>
+<form class="space-y-6" onsubmit="event.preventDefault(); document.getElementById('warranty-feedback').classList.remove('hidden');">
+<p class="text-body-md font-body-md text-on-surface-variant">
+                Kiểm tra thời hạn bảo hành bề mặt, mã màu đã thi công và chứng nhận vật liệu chính hãng cho công trình của bạn.
+              </p>
+<div>
+<label class="block text-label-lg font-label-lg text-on-surface mb-2" for="warranty-phone">Số điện thoại đã đăng ký bảo hành</label>
+<input class="w-full bg-transparent border-0 border-b border-outline focus:border-on-surface focus:ring-0 px-0 py-2.5 text-body-md font-body-md text-on-surface placeholder:text-outline transition-colors duration-200" id="warranty-phone" placeholder="Nhập số điện thoại (hỗ trợ +84 hoặc 09...)" type="tel"/>
+</div>
+<div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+<button class="bg-primary text-on-primary hover:bg-primary-container px-6 py-3 text-label-lg font-label-lg transition-colors duration-200" type="submit">
+                  Tiếp tục tra cứu
+                </button>
+<a class="text-body-sm font-body-sm text-on-surface border-b border-on-surface pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">
+                  Tôi cần hỗ trợ tra cứu
+                </a>
+</div>
+<div class="hidden border border-outline-variant bg-surface p-4 text-body-sm font-body-sm text-on-surface" id="warranty-feedback">
+                Mã xác thực OTP đang được chuẩn bị gửi tới số điện thoại của bạn. Vui lòng kiểm tra tin nhắn trong giây lát.
+              </div>
+</form>
+</div>
+<!-- Security OTP Note -->
+<div class="mt-8 pt-4 border-t border-outline-variant flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-lg mt-0.5" data-icon="lock">lock</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Bảo mật thông tin công trình: Hệ thống yêu cầu xác thực mã OTP gửi về số điện thoại đã đăng ký trước khi hiển thị chi tiết hồ sơ bảo hành.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Full-Width Results Section: Chi nhánh phù hợp -->
+<section class="pt-space-md pb-space-lg" id="ket-qua-chi-nhanh">
+<!-- Results Header Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline-variant pb-4 mb-space-md">
+<div class="flex items-baseline gap-4">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Chi nhánh phù hợp</h2>
+<span class="text-label-lg font-label-lg text-secondary" id="results-count">04 kết quả</span>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<button class="text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface border-b border-outline-variant hover:border-on-surface pb-0.5 transition-colors" id="reset-filters-btn" type="button">
+            Xóa bộ lọc
+          </button>
+<!-- View Mode Toggle: Danh sách / Bản đồ -->
+<div aria-label="Chế độ xem" class="inline-flex border border-outline-variant bg-surface-container-low" role="group">
+<button class="px-4 py-2 text-label-lg font-label-lg bg-primary text-on-primary transition-colors flex items-center gap-1.5" id="view-list-btn" type="button">
+<span class="material-symbols-outlined text-base" data-icon="view_agenda">view_agenda</span>
+<span>Danh sách</span>
+</button>
+<button class="px-4 py-2 text-label-lg font-label-lg text-on-surface hover:bg-surface-container transition-colors flex items-center gap-1.5" id="view-map-btn" type="button">
+<span class="material-symbols-outlined text-base" data-icon="map">map</span>
+<span>Bản đồ</span>
+</button>
+</div>
+</div>
+</div>
+<!-- List View -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter" id="branch-list-view">
+<!-- Card 1 -->
+<article class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A serene Vietnamese architectural paint showroom facade featuring warm cream limewashed walls, raw timber louver accents, and terracotta floor tiles under soft morning sunlight. Minimalist editorial photography style with muted olive-green foliage and a quiet, refined atmosphere matching a contemporary architecture magazine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6PozLpuV1akcDHD9ZG_rwsa-Ptz8gRWoUTHAqyjoomBCvKvvgZb0tPDtQ-u49QoHptgm4Ev9HCgKT1W18LDqhSK6EiPBphQ6qFb1V83sClNE6UTLKWLKSsvuQ1jghG6PbGbGa-8MXij1GleMsjbMIqtrOWnwJ5kkGClLo9uLDLV0e97e6jBBNh-7f9Pm_xGZ-oZCFOSI-tDLcCVU5I0toGch6pJSa_vgZHiWofaXb"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="text-label-sm font-label-sm text-secondary border border-secondary px-2 py-0.5">Chi nhánh công ty</span>
+<span class="text-label-sm font-label-sm text-outline">Mã: MNL-TH01</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-4">
+                Chi nhánh Phương Nam — Sầm Sơn [Dữ liệu minh họa]
+              </h3>
+<dl class="space-y-2 text-body-sm font-body-sm text-on-surface-variant mb-6">
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Địa chỉ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="location_on">location_on</span>
+<dd>Số 48 Đường Lê Lợi, Phường Bắc Sơn, TP. Sầm Sơn, Thanh Hóa</dd>
+</div>
+<div class="flex items-center gap-2.5">
+<dt class="sr-only">Hotline</dt>
+<span class="material-symbols-outlined text-base text-outline" data-icon="call">call</span>
+<dd>0237 3821 456</dd>
+</div>
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Khu vực phục vụ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="public">public</span>
+<dd>Khu vực phục vụ: TP. Sầm Sơn, TP. Thanh Hóa và vùng ven biển Bắc Trung Bộ</dd>
+</div>
+</dl>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center gap-4">
+<a class="bg-primary text-on-primary hover:bg-primary-container px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200" href="#">
+                Xem chi nhánh
+              </a>
+<a class="border border-on-surface text-on-surface hover:bg-on-surface hover:text-surface px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200 inline-flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-base" data-icon="directions">directions</span>
+<span>Chỉ đường</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="Interior of a minimalist architectural material library and paint gallery in Hanoi, displaying large hand-painted limewash pigment boards in earthy moss green and warm terracotta tones. Natural daylight filters through linen curtains onto a raw stone table, evoking calm editorial elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdkW_9E3QijdUmkUlKPxjvokxvxOsXRExe3uXjhubJlJtyCHJct90TXZK1b-wjQ0wJGY-ZmvOcAsGTqjQue2mvVCTZ-KnwPb3_wUDezgj09IKdadVQXQqOLVscTb95_QhYqNtObPoHvz4DeMXIPJRnNB8tDnG0YEsS44bz92nkexee6UujpVv2YnVz6GC5Fv5waiB_F9ZIZ6xNE-692SE13AGJVbgWN3K18pqadfYe"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="text-label-sm font-label-sm text-secondary border border-secondary px-2 py-0.5">Chi nhánh công ty</span>
+<span class="text-label-sm font-label-sm text-outline">Mã: MNL-HN02</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-4">
+                Chi nhánh Tràng An — Hà Nội [Dữ liệu minh họa]
+              </h3>
+<dl class="space-y-2 text-body-sm font-body-sm text-on-surface-variant mb-6">
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Địa chỉ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="location_on">location_on</span>
+<dd>Số 19 Phố Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội</dd>
+</div>
+<div class="flex items-center gap-2.5">
+<dt class="sr-only">Hotline</dt>
+<span class="material-symbols-outlined text-base text-outline" data-icon="call">call</span>
+<dd>024 3926 7890</dd>
+</div>
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Khu vực phục vụ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="public">public</span>
+<dd>Khu vực phục vụ: Nội thành Hà Nội và các tỉnh Đồng bằng sông Hồng</dd>
+</div>
+</dl>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center gap-4">
+<a class="bg-primary text-on-primary hover:bg-primary-container px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200" href="#">
+                Xem chi nhánh
+              </a>
+<a class="border border-on-surface text-on-surface hover:bg-on-surface hover:text-surface px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200 inline-flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-base" data-icon="directions">directions</span>
+<span>Chỉ đường</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="Contemporary Vietnamese coastal showroom courtyard with textured cream plaster walls, subtle shadow play from tropical palms, and neatly arranged natural mineral paint sample blocks on a wooden bench. Quiet, sun-drenched architectural magazine aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDghHztXX_4ZyH1Fu1W6jafl7hoqn8OOCgfQajW5g25Buii4ztBAr9LSlH4LcENQnr1AfqTHERmgQhH3CPzRo5GfHGtFLI2PEDGYXOvDyaPyvVrEZQcL9nEUARkPcOyCsWnN6YSgvdwP0gUv1zaK5QFyhw3ZqPmuc8CanwUFOfNtnlLlX1WFJEdUf9Ph4fZSei6lvKsaulEBUcS9ZvnqHNLGsTISGnonkXTCorNvWqx"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="text-label-sm font-label-sm text-primary border border-primary px-2 py-0.5">Đại lý phân phối</span>
+<span class="text-label-sm font-label-sm text-outline">Mã: MNL-DN05</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-4">
+                Đại lý Sơn Hà — Đà Nẵng [Dữ liệu minh họa]
+              </h3>
+<dl class="space-y-2 text-body-sm font-body-sm text-on-surface-variant mb-6">
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Địa chỉ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="location_on">location_on</span>
+<dd>Số 112 Đường Bạch Đằng, Phường Hải Châu I, Quận Hải Châu, Đà Nẵng</dd>
+</div>
+<div class="flex items-center gap-2.5">
+<dt class="sr-only">Hotline</dt>
+<span class="material-symbols-outlined text-base text-outline" data-icon="call">call</span>
+<dd>0236 3845 210</dd>
+</div>
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Khu vực phục vụ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="public">public</span>
+<dd>Khu vực phục vụ: TP. Đà Nẵng, Hội An và khu vực Duyên hải miền Trung</dd>
+</div>
+</dl>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center gap-4">
+<a class="bg-primary text-on-primary hover:bg-primary-container px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200" href="#">
+                Xem chi nhánh
+              </a>
+<a class="border border-on-surface text-on-surface hover:bg-on-surface hover:text-surface px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200 inline-flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-base" data-icon="directions">directions</span>
+<span>Chỉ đường</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="border border-outline-variant bg-surface-container-low flex flex-col">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="Warm architectural studio space in Saigon featuring raw concrete, cream limewash wall finishes, and curated terracotta ceramic vessels. Soft afternoon light highlights the tactile surface texture of the wall paint, creating an unhurried, gallery-like atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4PKcdeDJOnv1eFlyqyMBLessL6v4DfME_LxpqOhblV0o1Gl-oR4sdhX5Gd_CieUGsUQGF9TEr72K98AqSKS0TD6GEmKeiexhxqAeqRI47nHIfXf0WBxfGGoTXNVtLWGauC-Jv5Pkdg2uKYj4ye4n4E2BxJ_Td_sdanbLLuvwndo8xPIxOYXeytCYtpilQdrzk8xG33X6Uq3zK6MU3sJgRLitOBAdEMZguE362vH0e"/>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="text-label-sm font-label-sm text-secondary border border-secondary px-2 py-0.5">Chi nhánh công ty</span>
+<span class="text-label-sm font-label-sm text-outline">Mã: MNL-SG01</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mb-4">
+                Chi nhánh Sài Gòn — Quận 3 [Dữ liệu minh họa]
+              </h3>
+<dl class="space-y-2 text-body-sm font-body-sm text-on-surface-variant mb-6">
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Địa chỉ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="location_on">location_on</span>
+<dd>Số 84 Đường Tú Xương, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh</dd>
+</div>
+<div class="flex items-center gap-2.5">
+<dt class="sr-only">Hotline</dt>
+<span class="material-symbols-outlined text-base text-outline" data-icon="call">call</span>
+<dd>028 3932 1188</dd>
+</div>
+<div class="flex items-start gap-2.5">
+<dt class="sr-only">Khu vực phục vụ</dt>
+<span class="material-symbols-outlined text-base text-outline mt-0.5" data-icon="public">public</span>
+<dd>Khu vực phục vụ: TP. Hồ Chí Minh và các tỉnh Đông Nam Bộ</dd>
+</div>
+</dl>
+</div>
+<div class="pt-4 border-t border-outline-variant flex items-center gap-4">
+<a class="bg-primary text-on-primary hover:bg-primary-container px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200" href="#">
+                Xem chi nhánh
+              </a>
+<a class="border border-on-surface text-on-surface hover:bg-on-surface hover:text-surface px-5 py-2.5 text-label-lg font-label-lg transition-colors duration-200 inline-flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-base" data-icon="directions">directions</span>
+<span>Chỉ đường</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Map View (Hidden by default) -->
+<div class="hidden border border-outline-variant bg-surface-container-low" id="branch-map-view">
+<div class="grid grid-cols-1 lg:grid-cols-12">
+<div class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-outline-variant p-6 space-y-4">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Bản đồ hệ thống</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Chọn một điểm ghim trên bản đồ để xem thông tin chi tiết và chỉ đường trực tiếp tới chi nhánh gần nhất.
+            </p>
+<ul class="divide-y divide-outline-variant border-t border-outline-variant pt-2">
+<li class="py-3">
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Chi nhánh Phương Nam — Sầm Sơn</p>
+<p class="text-label-sm font-label-sm text-outline">Thanh Hóa • 0237 3821 456</p>
+</li>
+<li class="py-3">
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Chi nhánh Tràng An — Hà Nội</p>
+<p class="text-label-sm font-label-sm text-outline">Hà Nội • 024 3926 7890</p>
+</li>
+<li class="py-3">
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Đại lý Sơn Hà — Đà Nẵng</p>
+<p class="text-label-sm font-label-sm text-outline">Đà Nẵng • 0236 3845 210</p>
+</li>
+<li class="py-3">
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Chi nhánh Sài Gòn — Quận 3</p>
+<p class="text-label-sm font-label-sm text-outline">TP. Hồ Chí Minh • 028 3932 1188</p>
+</li>
+</ul>
+</div>
+<div class="lg:col-span-8 min-h-[420px] relative">
+<img class="w-full h-full object-cover" data-alt="A minimalist, editorial-style architectural map of Vietnam rendered in warm cream, muted olive-green, and subtle hairline contour lines, highlighting major coastal and urban regions with clean typographic markers." data-location="Vietnam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS137xWhWv_HdptghiYCAdJxWDFaAvAup3PSy8l-QG-xjnlStqF9Xt4dqCKUI9nZmVU15N8SzqLxVxp7kPeJlGtuxyLP9s2Saw5m-szjuqduKxG9kvyV2Z9_mS5Kdf5JRrt56J5Oe6Po4dSv21yMSWkr5dNUsHaCJF9Y0eK5AICkzqpc7yafdlcyl0l9T2fpPAOCYVO1b3JN621Ir5E39mp2MsFRNLLFdMrEZMHZB1"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Portal Link -->
+<div class="pt-space-md border-t border-outline-variant flex justify-end">
+<a class="inline-flex items-center gap-1.5 text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">
+<span>Dành cho chi nhánh</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline w-full">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-outline-variant dark:border-outline">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="/">MINOLUX</a>
+<nav aria-label="Điều hướng chân trang" class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-label-sm font-label-sm text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="/chi-nhanh-cong-ty">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant">
+          © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    (function() {
+      const queryInput = document.getElementById('branch-query');
+      const suggestionsBox = document.getElementById('search-suggestions');
+      const clearBtn = document.getElementById('clear-search-btn');
+      const suggestionItems = document.querySelectorAll('.suggestion-item');
+      const resetFiltersBtn = document.getElementById('reset-filters-btn');
+      const viewListBtn = document.getElementById('view-list-btn');
+      const viewMapBtn = document.getElementById('view-map-btn');
+      const listView = document.getElementById('branch-list-view');
+      const mapView = document.getElementById('branch-map-view');
+
+      if (queryInput && suggestionsBox) {
+        queryInput.addEventListener('focus', () => {
+          suggestionsBox.classList.remove('hidden');
+        });
+
+        queryInput.addEventListener('input', () => {
+          if (queryInput.value.trim().length > 0) {
+            clearBtn.classList.remove('hidden');
+          } else {
+            clearBtn.classList.add('hidden');
+          }
+        });
+
+        document.addEventListener('click', (e) => {
+          if (!queryInput.contains(e.target) && !suggestionsBox.contains(e.target)) {
+            suggestionsBox.classList.add('hidden');
+          }
+        });
+
+        suggestionItems.forEach(item => {
+          item.addEventListener('click', () => {
+            queryInput.value = item.getAttribute('data-value');
+            clearBtn.classList.remove('hidden');
+            suggestionsBox.classList.add('hidden');
+          });
+        });
+
+        clearBtn.addEventListener('click', () => {
+          queryInput.value = '';
+          clearBtn.classList.add('hidden');
+          queryInput.focus();
+        });
+      }
+
+      if (resetFiltersBtn) {
+        resetFiltersBtn.addEventListener('click', () => {
+          document.getElementById('branch-search-form').reset();
+          if (clearBtn) clearBtn.classList.add('hidden');
+        });
+      }
+
+      if (viewListBtn && viewMapBtn && listView && mapView) {
+        viewListBtn.addEventListener('click', () => {
+          listView.classList.remove('hidden');
+          mapView.classList.add('hidden');
+          viewListBtn.classList.add('bg-primary', 'text-on-primary');
+          viewListBtn.classList.remove('text-on-surface', 'hover:bg-surface-container');
+          viewMapBtn.classList.remove('bg-primary', 'text-on-primary');
+          viewMapBtn.classList.add('text-on-surface', 'hover:bg-surface-container');
+        });
+
+        viewMapBtn.addEventListener('click', () => {
+          mapView.classList.remove('hidden');
+          listView.classList.add('hidden');
+          viewMapBtn.classList.add('bg-primary', 'text-on-primary');
+          viewMapBtn.classList.remove('text-on-surface', 'hover:bg-surface-container');
+          viewListBtn.classList.remove('bg-primary', 'text-on-primary');
+          viewListBtn.classList.add('text-on-surface', 'hover:bg-surface-container');
+        });
+      }
+    })();
+  </script>
+</body></html>

@@ -1,0 +1,593 @@
+[
+  {
+    "template": "01._h_th_ng_chi_nh_nh_b_o_h_nh_mobile",
+    "route": "/chi-nhanh",
+    "state": "branch search and warranty entry",
+    "device": "mobile",
+    "headings": [
+      "MINOLUX tại nơi bạn sống.",
+      "Tìm chi nhánh",
+      "Tra cứu bảo hành điện tử",
+      "Chi nhánh phù hợp"
+    ],
+    "imageCount": 1,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._h_th_ng_chi_nh_nh_b_o_h_nh_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._h_th_ng_chi_nh_nh_b_o_h_nh_mobile/screen.png"
+  },
+  {
+    "template": "01._h_th_ng_chi_nh_nh_b_o_h_nh_t_ng_quan_desktop",
+    "route": "/chi-nhanh",
+    "state": "branch search and warranty entry",
+    "device": "desktop",
+    "headings": [
+      "MINOLUX tại nơi bạn sống.",
+      "MINOLUX tại nơi bạn sống.",
+      "Tìm chi nhánh",
+      "Tra cứu bảo hành điện tử",
+      "Chi nhánh phù hợp"
+    ],
+    "imageCount": 5,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._h_th_ng_chi_nh_nh_b_o_h_nh_t_ng_quan_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._h_th_ng_chi_nh_nh_b_o_h_nh_t_ng_quan_desktop/screen.png"
+  },
+  {
+    "template": "01._t_nh_l_ng_s_n_bi_u_m_u_desktop",
+    "route": "/tinh-luong-son",
+    "state": "form and calculated result",
+    "device": "desktop",
+    "headings": [
+      "Tính lượng sơn cho không gian của bạn.",
+      "A. THÔNG TIN CÔNG TRÌNH",
+      "B. LỰA CHỌN VẬT TƯ",
+      "C. PHẠM VI ƯỚC TÍNH",
+      "Nội dung liên quan"
+    ],
+    "imageCount": 2,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._t_nh_l_ng_s_n_bi_u_m_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._t_nh_l_ng_s_n_bi_u_m_u_desktop/screen.png"
+  },
+  {
+    "template": "01._trang_ch_desktop_1",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "desktop",
+    "headings": [
+      "Mỗi sắc màu,một cảm giác thuộc về.",
+      "Mỗi vùng đất có một nhịp sống.Mỗi khí hậu cần một cách thấu hiểu.",
+      "Một khoảng xanh để thở",
+      "Bạn muốn trở vềmột không gian như thế nào?",
+      "Cùng một ngôi nhà,khác những mùa đi qua.",
+      "Mỗi bề mặt, một câu chuyện riêng.",
+      "Đằng sau một bề mặt xuống cấp,là điều cần được thấu hiểu.",
+      "Thấu hiểu nơi chốn,bắt đầu từ chất liệu.",
+      "Tìm thêm cảm hứng cho không gian của bạn.",
+      "MINOLUX tại nơi bạn sống."
+    ],
+    "imageCount": 23,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_desktop_1/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_desktop_1/screen.png"
+  },
+  {
+    "template": "01._trang_ch_desktop_2",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "desktop",
+    "headings": [
+      "Mỗi sắc màu,một cảm giác thuộc về.",
+      "Mỗi vùng đất có một nhịp sống.Mỗi khí hậu cần một cách thấu hiểu.",
+      "Một khoảng xanh để thở",
+      "Bạn muốn trở vềmột không gian như thế nào?",
+      "Cùng một ngôi nhà,khác những mùa đi qua.",
+      "Thấu hiểu nơi chốn,bắt đầu từ chất liệu.",
+      "Tiếp tục câu chuyện"
+    ],
+    "imageCount": 18,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_desktop_2/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_desktop_2/screen.png"
+  },
+  {
+    "template": "01._trang_ch_minolux_desktop",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "desktop",
+    "headings": [
+      "Cảm hứng đến từ nơi chốn. Chất liệu được phát triển để thích nghi.",
+      "Ba chương vùng miền",
+      "Từ cảnh quan ven biển đến giải pháp bề mặt",
+      "Bề mặt vật liệu chuyên biệt",
+      "Không gian sống",
+      "Hiểu bề mặt, giữ vẻ đẹp",
+      "Tiện ích khám phá",
+      "MINOLUX tại nơi bạn sống."
+    ],
+    "imageCount": 15,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_desktop/screen.png"
+  },
+  {
+    "template": "01._trang_ch_minolux_mobile",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "mobile",
+    "headings": [
+      "Cảm hứng đến từ nơi chốn. Chất liệu được phát triển để thích nghi.",
+      "Ba chương vùng miền",
+      "Từ cảnh quan ven biển đến giải pháp bền vững",
+      "Khám phá chất liệu",
+      "Không gian sống",
+      "Hiểu bề mặt, giữ vẻ đẹp",
+      "Tiện ích khám phá",
+      "MINOLUX tại nơi bạn sống."
+    ],
+    "imageCount": 11,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_mobile/screen.png"
+  },
+  {
+    "template": "01._trang_ch_minolux_n_n_kem_mobile",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "mobile",
+    "headings": [
+      "Mỗi sắc màu,một cảm giác thuộc về.",
+      "Mỗi vùng đất có một nhịp sống. Mỗi khí hậu cần một cách thấu hiểu.",
+      "Một khoảng xanh để thở",
+      "Bạn muốn trở về một không gian như thế nào?",
+      "Cùng một ngôi nhà,khác những mùa đi qua.",
+      "Mỗi bề mặt, một câu chuyện riêng.",
+      "Đằng sau một bề mặt xuống cấp, là điều cần được thấu hiểu.",
+      "Thấu hiểu nơi chốn, bắt đầu từ chất liệu.",
+      "Tìm thêm cảm hứng cho không gian của bạn.",
+      "MINOLUX tại nơi bạn sống."
+    ],
+    "imageCount": 20,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_n_n_kem_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/01._trang_ch_minolux_n_n_kem_mobile/screen.png"
+  },
+  {
+    "template": "02._chi_ti_t_c_u_chuy_n_ven_bi_n_desktop",
+    "route": "/cau-chuyen/giu-sac-mau-truoc-gio-bien",
+    "state": "coastal editorial",
+    "device": "desktop",
+    "headings": [
+      "Giữ sắc màu trước gió biển.",
+      "Sắc độ từ bờ biển",
+      "Tác động của hơi muối biển lên bề mặt tường",
+      "Để vẻ đẹp ven biển có thể ở lại lâu hơn."
+    ],
+    "imageCount": 5,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_c_u_chuy_n_ven_bi_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_c_u_chuy_n_ven_bi_n_desktop/screen.png"
+  },
+  {
+    "template": "02._chi_ti_t_c_u_chuy_n_ven_bi_n_mobile",
+    "route": "/cau-chuyen/giu-sac-mau-truoc-gio-bien",
+    "state": "coastal editorial",
+    "device": "mobile",
+    "headings": [
+      "Giữ sắc màu trước gió biển.",
+      "Để vẻ đẹp ven biển có thể ở lại lâu hơn."
+    ],
+    "imageCount": 5,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_c_u_chuy_n_ven_bi_n_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_c_u_chuy_n_ven_bi_n_mobile/screen.png"
+  },
+  {
+    "template": "02._chi_ti_t_v_ng_mi_n_ven_bi_n_desktop",
+    "route": "/vung-mien/ven-bien",
+    "state": "coastal region detail",
+    "device": "desktop",
+    "headings": [
+      "Giữ sắc màu trước gió biển.",
+      "Bảng màu từ thiên nhiên duyên hải",
+      "Kiến trúc & Không gian",
+      "Tác động môi trường",
+      "Để vẻ đẹp ven biển có thể ở lại lâu hơn.",
+      "Không gian & câu chuyện liên quan"
+    ],
+    "imageCount": 8,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_v_ng_mi_n_ven_bi_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/02._chi_ti_t_v_ng_mi_n_ven_bi_n_desktop/screen.png"
+  },
+  {
+    "template": "02._t_nh_l_ng_s_n_k_t_qu_desktop",
+    "route": "/tinh-luong-son",
+    "state": "form and calculated result",
+    "device": "desktop",
+    "headings": [
+      "Tính lượng sơn cho không gian của bạn.",
+      "Lượng vật tư dự kiến"
+    ],
+    "imageCount": 3,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/02._t_nh_l_ng_s_n_k_t_qu_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/02._t_nh_l_ng_s_n_k_t_qu_desktop/screen.png"
+  },
+  {
+    "template": "03._chi_ti_t_c_u_chuy_n_s_c_m_u_desktop",
+    "route": "/cau-chuyen/mot-khoang-xanh-de-tho",
+    "state": "color inspiration editorial",
+    "device": "desktop",
+    "headings": [
+      "Một khoảng xanh để thở",
+      "Bốn sắc độ của sự tĩnh tại",
+      "Góc thư giãn đón ánh sáng tự nhiên",
+      "Sắc màu đi cùng chất liệu bản địa",
+      "Những câu chuyện sắc màu khác"
+    ],
+    "imageCount": 6,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/03._chi_ti_t_c_u_chuy_n_s_c_m_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/03._chi_ti_t_c_u_chuy_n_s_c_m_u_desktop/screen.png"
+  },
+  {
+    "template": "03._chi_ti_t_v_ng_mi_n_v_ng_cao_desktop",
+    "route": "/vung-mien/vung-cao",
+    "state": "highland story",
+    "device": "desktop",
+    "headings": [
+      "Bền sắc giữa những tầng mây.",
+      "Bảng màu cảnh quan",
+      "Kiến trúc thích ứng với nơi chốn",
+      "Điều kiện môi trường & bề mặt",
+      "Cách tiếp cận chất liệu MINOLUX",
+      "Không gian & câu chuyện liên quan"
+    ],
+    "imageCount": 4,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/03._chi_ti_t_v_ng_mi_n_v_ng_cao_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/03._chi_ti_t_v_ng_mi_n_v_ng_cao_desktop/screen.png"
+  },
+  {
+    "template": "03._t_nh_l_ng_s_n_bi_u_m_u_k_t_qu_mobile",
+    "route": "/tinh-luong-son",
+    "state": "form and calculated result",
+    "device": "mobile",
+    "headings": [
+      "Tính lượng sơn cho không gian của bạn.",
+      "Lượng vật tư dự kiến"
+    ],
+    "imageCount": 2,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/03._t_nh_l_ng_s_n_bi_u_m_u_k_t_qu_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/03._t_nh_l_ng_s_n_bi_u_m_u_k_t_qu_mobile/screen.png"
+  },
+  {
+    "template": "04._b_ng_m_u_danh_s_ch_v_b_l_c_desktop",
+    "route": "/bang-mau",
+    "state": "query-string filters, favorites and compare tray",
+    "device": "desktop",
+    "headings": [
+      "Khám phá sắc màu MINOLUX.",
+      "Khám phá thêm cùng MINOLUX"
+    ],
+    "imageCount": 3,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/04._b_ng_m_u_danh_s_ch_v_b_l_c_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/04._b_ng_m_u_danh_s_ch_v_b_l_c_desktop/screen.png"
+  },
+  {
+    "template": "04._b_ng_m_u_danh_s_ch_v_b_l_c_mobile",
+    "route": "/bang-mau",
+    "state": "query-string filters, favorites and compare tray",
+    "device": "mobile",
+    "headings": [
+      "Khám phá sắc màu MINOLUX."
+    ],
+    "imageCount": 0,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/04._b_ng_m_u_danh_s_ch_v_b_l_c_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/04._b_ng_m_u_danh_s_ch_v_b_l_c_mobile/screen.png"
+  },
+  {
+    "template": "05._b_ng_m_u_chi_ti_t_m_u_desktop",
+    "route": "/bang-mau/MLX-402",
+    "state": "color detail",
+    "device": "desktop",
+    "headings": [
+      "Sắc màu & không gian",
+      "Rêu Đá Vùng Cao — MLX-402"
+    ],
+    "imageCount": 1,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/05._b_ng_m_u_chi_ti_t_m_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/05._b_ng_m_u_chi_ti_t_m_u_desktop/screen.png"
+  },
+  {
+    "template": "06._b_ng_m_u_so_s_nh_v_m_u_l_u_desktop",
+    "route": "/bang-mau/so-sanh",
+    "state": "comparison; saved colors at /mau-da-luu",
+    "device": "desktop",
+    "headings": [
+      "So sánh sắc độ & Màu đã lưu.",
+      "Rêu Đá Vùng Cao",
+      "Đất Nung Hội An",
+      "Xanh Lam Biển Sớm",
+      "Kem Vôi Cổ",
+      "Nội dung liên quan"
+    ],
+    "imageCount": 2,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/06._b_ng_m_u_so_s_nh_v_m_u_l_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/06._b_ng_m_u_so_s_nh_v_m_u_l_u_desktop/screen.png"
+  },
+  {
+    "template": "06._trang_chi_nh_nh_ri_ng_mobile",
+    "route": "/chi-nhanh/phuong-nam-sam-son",
+    "state": "branch detail",
+    "device": "mobile",
+    "headings": [
+      "Chi nhánh Phương Nam — Sầm Sơn",
+      "Thích nghi khí hậu duyên hải",
+      "Công trình tiêu biểu",
+      "Chất liệu & Tiện ích"
+    ],
+    "imageCount": 4,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/06._trang_chi_nh_nh_ri_ng_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/06._trang_chi_nh_nh_ri_ng_mobile/screen.png"
+  },
+  {
+    "template": "06._trang_chi_nh_nh_ri_ng_ph_ng_nam_s_m_s_n_desktop",
+    "route": "/chi-nhanh/phuong-nam-sam-son",
+    "state": "branch detail",
+    "device": "desktop",
+    "headings": [
+      "Chi nhánh Phương Nam — Sầm Sơn",
+      "Chất liệu và sắc màu trước gió biển Sầm Sơn",
+      "Công trình tiêu biểu",
+      "Nhóm chất liệu phân phối",
+      "Hồ sơ & Chứng nhận",
+      "Công cụ hỗ trợ & Bản đồ chỉ đường"
+    ],
+    "imageCount": 5,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/06._trang_chi_nh_nh_ri_ng_ph_ng_nam_s_m_s_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/06._trang_chi_nh_nh_ri_ng_ph_ng_nam_s_m_s_n_desktop/screen.png"
+  },
+  {
+    "template": "07._chi_ti_t_c_u_chuy_n_v_ng_mi_n_desktop",
+    "route": "/cau-chuyen/ngoi-nha-qua-mua-nom-am",
+    "state": "humid-weather editorial",
+    "device": "desktop",
+    "headings": [
+      "Khi ngôi nhà đi qua những ngày nồm ẩm",
+      "Nhịp sống chậm lại giữa làn hơi nước",
+      "Cách kiến trúc thích ứng với mùa ẩm",
+      "Những yêu cầu đặt ra cho bề mặt sơn",
+      "Nghiên cứu từ bối cảnh khí hậu địa phương",
+      "Không gian & câu chuyện sắc màu liên quan"
+    ],
+    "imageCount": 4,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/07._chi_ti_t_c_u_chuy_n_v_ng_mi_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/07._chi_ti_t_c_u_chuy_n_v_ng_mi_n_desktop/screen.png"
+  },
+  {
+    "template": "07._m_u_nh_ph_i_m_u_th_vi_n_desktop",
+    "route": "/phoi-mau",
+    "state": "space library and selection",
+    "device": "desktop",
+    "headings": [
+      "Hình dung sắc màu trong không gian của bạn.",
+      "Nhà vườn mái ngói — Đồng bằng",
+      "Phòng khách mở ra hiên nắng",
+      "Biệt thự ven biển",
+      "Nhà phố mặt tiền nắng gió",
+      "Phòng ngủ tĩnh lặng — Vùng cao",
+      "Không gian sinh hoạt chung",
+      "Khám phá thêm cùng MINOLUX"
+    ],
+    "imageCount": 6,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/07._m_u_nh_ph_i_m_u_th_vi_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/07._m_u_nh_ph_i_m_u_th_vi_n_desktop/screen.png"
+  },
+  {
+    "template": "08._ph_i_m_u_b_c_1_ch_n_kh_ng_gian_desktop",
+    "route": "/phoi-mau",
+    "state": "space library and selection",
+    "device": "desktop",
+    "headings": [
+      "Chọn không gian khởi đầu",
+      "Không gian tiếp khách ánh sáng Bắc Bộ",
+      "Phòng ngủ tĩnh lặng cửa chớp gỗ",
+      "Bếp và phòng ăn kết nối sân trong",
+      "Phòng khách thông tầng trần gỗ",
+      "Mặt tiền nhà phố lam gió & cây xanh",
+      "Nhà vườn mái ngói hiên rộng",
+      "Biệt thự nhiệt đới sân vườn"
+    ],
+    "imageCount": 7,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/08._ph_i_m_u_b_c_1_ch_n_kh_ng_gian_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/08._ph_i_m_u_b_c_1_ch_n_kh_ng_gian_desktop/screen.png"
+  },
+  {
+    "template": "09._chi_ti_t_s_n_desktop",
+    "route": "/san-pham/son-da",
+    "state": "stone material detail",
+    "device": "desktop",
+    "headings": [
+      "Cảm hứng từ đá.Dấu ấn trên bề mặt.",
+      "Từ vi cấu trúc đến hình khối kiến trúc",
+      "Sắc độ khoáng thạch",
+      "Lựa chọn chất liệu theo khí hậu và nhịp sống công trình",
+      "Ứng dụng trong kiến trúc đương đại"
+    ],
+    "imageCount": 6,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/09._chi_ti_t_s_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/09._chi_ti_t_s_n_desktop/screen.png"
+  },
+  {
+    "template": "09._chi_ti_t_s_n_mobile",
+    "route": "/san-pham/son-da",
+    "state": "stone material detail",
+    "device": "mobile",
+    "headings": [
+      "Cảm hứng từ đá. Dấu ấn trên bề mặt.",
+      "Sơn giả đá hoa cương",
+      "Chờ xác nhận tên chính thức",
+      "Sắc độ đá tự nhiên",
+      "Giải pháp MINOLUX được xác nhận",
+      "Không gian liên quan"
+    ],
+    "imageCount": 2,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/09._chi_ti_t_s_n_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/09._chi_ti_t_s_n_mobile/screen.png"
+  },
+  {
+    "template": "09._ph_i_m_u_b_c_2_ch_n_m_u_desktop",
+    "route": "/phoi-mau/khong-gian/biet-thu-san-vuon?buoc=chon-mau",
+    "state": "palette selection",
+    "device": "desktop",
+    "headings": [
+      "Phối màu — Bước 2: Chọn màu",
+      "Bảng màu gợi ý cho mẫu này",
+      "Màu yêu thích đã lưu",
+      "Thư viện sắc màu MINOLUX"
+    ],
+    "imageCount": 0,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/09._ph_i_m_u_b_c_2_ch_n_m_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/09._ph_i_m_u_b_c_2_ch_n_m_u_desktop/screen.png"
+  },
+  {
+    "template": "09._tra_c_u_b_o_h_nh_x_c_th_c_danh_s_ch_phi_u_desktop",
+    "route": "/bao-hanh",
+    "state": "challenge, verified list, errors and session expiry",
+    "device": "desktop",
+    "headings": [
+      "Tra cứu & Xác thực Phiếu bảo hành",
+      "Xác thực thông tin tra cứu",
+      "Danh sách phiếu bảo hành"
+    ],
+    "imageCount": 0,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/09._tra_c_u_b_o_h_nh_x_c_th_c_danh_s_ch_phi_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/09._tra_c_u_b_o_h_nh_x_c_th_c_danh_s_ch_phi_u_desktop/screen.png"
+  },
+  {
+    "template": "10._chi_ti_t_s_n_th_thao_desktop",
+    "route": "/san-pham/son-the-thao",
+    "state": "sports material detail",
+    "device": "desktop",
+    "headings": [
+      "Sắc màu của chuyển động.",
+      "Từ nhịp điệu cơ thể đến độ bền bề mặt",
+      "Sắc màu trên từng sân chơi",
+      "Giải pháp Sơn thể thao MINOLUX",
+      "Không gian & câu chuyện liên quan"
+    ],
+    "imageCount": 8,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/10._chi_ti_t_s_n_th_thao_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/10._chi_ti_t_s_n_th_thao_desktop/screen.png"
+  },
+  {
+    "template": "10._chi_ti_t_s_n_th_thao_mobile",
+    "route": "/san-pham/son-the-thao",
+    "state": "sports material detail",
+    "device": "mobile",
+    "headings": [
+      "Sắc màu của chuyển động.",
+      "Từ năng lượng chuyển động đến bề mặt từng sân chơi",
+      "Sắc màu trên từng sân chơi",
+      "Hồ sơ giải pháp Sơn thể thao MINOLUX",
+      "Không gian liên quan"
+    ],
+    "imageCount": 3,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/10._chi_ti_t_s_n_th_thao_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/10._chi_ti_t_s_n_th_thao_mobile/screen.png"
+  },
+  {
+    "template": "10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_desktop",
+    "route": "/phoi-mau/khong-gian/biet-thu-san-vuon",
+    "state": "interactive masks, history and export",
+    "device": "desktop",
+    "headings": [
+      "Áp dụng màu theo vùng",
+      "Chọn vùng sơn",
+      "Dải màu đã chọn"
+    ],
+    "imageCount": 1,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_desktop/screen.png"
+  },
+  {
+    "template": "10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_mobile",
+    "route": "/phoi-mau/khong-gian/biet-thu-san-vuon",
+    "state": "interactive masks, history and export",
+    "device": "mobile",
+    "headings": [
+      "Áp dụng màu theo vùng",
+      "Chọn vùng sơn"
+    ],
+    "imageCount": 1,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_mobile/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/10._ph_i_m_u_b_c_3_p_d_ng_m_u_theo_v_ng_mobile/screen.png"
+  },
+  {
+    "template": "11._ph_i_m_u_xem_tr_c_sau_v_k_t_qu_l_u_desktop",
+    "route": "/phoi-mau/phuong-an/:id",
+    "state": "saved local scheme, before/after and export",
+    "device": "desktop",
+    "headings": [
+      "Phối màu — Xem trước/sau và Kết quả đã lưu",
+      "Phòng khách mở ra hiên nắng",
+      "Nội dung liên quan đến phương án của bạn"
+    ],
+    "imageCount": 5,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/11._ph_i_m_u_xem_tr_c_sau_v_k_t_qu_l_u_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/11._ph_i_m_u_xem_tr_c_sau_v_k_t_qu_l_u_desktop/screen.png"
+  },
+  {
+    "template": "11._tra_c_u_b_o_h_nh_chi_ti_t_phi_u_h_tr_desktop",
+    "route": "/bao-hanh/phieu/DEMO-BH-001",
+    "state": "authenticated detail and support",
+    "device": "desktop",
+    "headings": [
+      "Chi tiết phiếu BH-MLX-2025-01",
+      "BH-MLX-2025-01",
+      "Yêu cầu hỗ trợ bảo hành"
+    ],
+    "imageCount": 0,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/11._tra_c_u_b_o_h_nh_chi_ti_t_phi_u_h_tr_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/11._tra_c_u_b_o_h_nh_chi_ti_t_phi_u_h_tr_desktop/screen.png"
+  },
+  {
+    "template": "minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_01._trang_ch_desktop",
+    "route": "/",
+    "state": "responsive homepage; consolidated variants",
+    "device": "desktop",
+    "headings": [
+      "Mỗi sắc màu,một cảm giác thuộc về.",
+      "Mỗi vùng đất có một nhịp sống.Mỗi khí hậu cần một cách thấu hiểu.",
+      "Một khoảng xanh để thở",
+      "Bạn muốn trở vềmột không gian như thế nào?",
+      "Cùng một ngôi nhà,khác những mùa đi qua.",
+      "Thấu hiểu nơi chốn,bắt đầu từ chất liệu.",
+      "Tiếp tục câu chuyện"
+    ],
+    "imageCount": 18,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_01._trang_ch_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_01._trang_ch_desktop/screen.png"
+  },
+  {
+    "template": "minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_02._chi_ti_t_v_ng_mi_n_desktop",
+    "route": "/cau-chuyen/ngoi-nha-qua-mua-nom-am",
+    "state": "humid-weather editorial",
+    "device": "desktop",
+    "headings": [
+      "Khi ngôi nhà đi qua những ngày nồm ẩm",
+      "Nhịp sống chậm lại giữa làn hơi nước",
+      "Cách kiến trúc thích ứng với mùa ẩm",
+      "Những yêu cầu đặt ra cho bề mặt sơn",
+      "Nghiên cứu từ bối cảnh khí hậu địa phương",
+      "Không gian & câu chuyện sắc màu liên quan"
+    ],
+    "imageCount": 4,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_02._chi_ti_t_v_ng_mi_n_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_02._chi_ti_t_v_ng_mi_n_desktop/screen.png"
+  },
+  {
+    "template": "minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_03._chi_ti_t_c_u_chuy_n_m_u_s_c_desktop",
+    "route": "/cau-chuyen/mot-khoang-xanh-de-tho",
+    "state": "color inspiration editorial",
+    "device": "desktop",
+    "headings": [
+      "Một khoảng xanh để thở",
+      "Bốn sắc độ của sự tĩnh tại",
+      "Góc thư giãn đón ánh sáng tự nhiên",
+      "Sắc màu đi cùng chất liệu bản địa",
+      "Những câu chuyện sắc màu khác"
+    ],
+    "imageCount": 6,
+    "html": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_03._chi_ti_t_c_u_chuy_n_m_u_s_c_desktop/code.html",
+    "screenshot": "stitch_website_th_ng_hi_u_s_n 3/minolux_giao_di_n_g_c_n_i_dung_c_p_nh_t_03._chi_ti_t_c_u_chuy_n_m_u_s_c_desktop/screen.png"
+  }
+]

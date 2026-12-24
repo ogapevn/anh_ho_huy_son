@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sơn thể thao — MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline-variant": "#c6c7bd",
+            "on-primary-fixed-variant": "#404a36",
+            "primary-fixed": "#dce6cc",
+            "surface-container": "#f0eee8",
+            "primary-fixed-dim": "#c0cab1",
+            "surface-container-lowest": "#ffffff",
+            "on-background": "#1c1c18",
+            "surface-dim": "#dcdad4",
+            "on-surface": "#1c1c18",
+            "inverse-surface": "#31312d",
+            "background": "#fcf9f3",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "surface-container-highest": "#e5e2dc",
+            "secondary-fixed-dim": "#fcb69d",
+            "surface-variant": "#e5e2dc",
+            "error": "#ba1a1a",
+            "on-tertiary-container": "#d9dcd4",
+            "on-primary-container": "#d4dfc4",
+            "surface-container-low": "#f6f3ed",
+            "tertiary": "#454944",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-secondary-fixed": "#351003",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#ffdbcf",
+            "on-surface-variant": "#454840",
+            "secondary-container": "#ffb9a0",
+            "on-error-container": "#93000a",
+            "surface-tint": "#58624d",
+            "tertiary-fixed": "#e0e4dc",
+            "inverse-primary": "#c0cab1",
+            "on-secondary": "#ffffff",
+            "secondary": "#86513d",
+            "on-secondary-container": "#7a4733",
+            "inverse-on-surface": "#f3f0ea",
+            "primary-container": "#59634e",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-bright": "#fcf9f3",
+            "surface": "#fcf9f3",
+            "primary": "#414b38",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "outline": "#76786f",
+            "on-primary-fixed": "#151e0e",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "3rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-xl": "5rem",
+            "margin": "2rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.5rem"
+          },
+          "fontFamily": {
+            "body-md": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"],
+            "body-sm": ["Be Vietnam Pro"],
+            "display-lg": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar (Compact Mobile) -->
+<header class="sticky top-0 z-40 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-space-sm py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">MINOLUX</a>
+<!-- Desktop Navigation (hidden on mobile) -->
+<nav class="hidden md:flex items-center gap-space-md">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+</nav>
+<!-- Mobile Menu Trigger -->
+<button aria-label="Mở menu điều hướng" class="md:hidden flex items-center justify-center w-10 h-10 text-on-surface hover:text-secondary transition-colors duration-200" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Expandable Drawer -->
+<div class="hidden md:hidden bg-surface-container-low border-t border-outline-variant px-space-sm py-space-md" id="mobile-menu-drawer">
+<nav class="flex flex-col gap-space-sm">
+<a class="text-body-md font-body-md text-on-surface-variant py-space-xs border-b border-outline-variant" href="#">Câu chuyện vùng miền</a>
+<a class="text-body-md font-body-md text-on-surface-variant py-space-xs border-b border-outline-variant" href="#">Sắc màu &amp; không gian</a>
+<a class="text-body-md font-body-md text-primary font-medium py-space-xs border-b border-primary" href="#">Khám phá chất liệu</a>
+<a class="text-body-md font-body-md text-on-surface-variant py-space-xs border-b border-outline-variant" href="#">Tiện ích</a>
+<a class="text-body-md font-body-md text-on-surface-variant py-space-xs border-b border-outline-variant" href="#">Về MINOLUX</a>
+<a class="text-label-lg font-label-lg text-on-surface pt-space-xs flex items-center justify-between" href="#">
+<span>Hệ thống chi nhánh</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</nav>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-space-sm">
+<!-- Hero Section -->
+<section class="pt-space-md pb-space-lg border-b border-outline-variant">
+<div class="flex items-center gap-space-xs mb-space-sm">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">KHÁM PHÁ CHẤT LIỆU</span>
+<span class="text-label-sm font-label-sm text-outline">/</span>
+<span class="text-label-sm font-label-sm text-primary uppercase">SƠN THỂ THAO</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-space-md">
+        Sắc màu của chuyển động.
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+        Bề mặt sân thể thao ngoài trời là nơi giao thoa giữa nhịp điệu vận động, ánh sáng tự nhiên và độ bền vật liệu trước khí hậu nhiệt đới. Sơn thể thao MINOLUX được nghiên cứu để giữ trọn sự ổn định của mặt sân qua từng mùa nắng mưa.
+      </p>
+<div class="flex flex-wrap gap-space-xs pt-space-xs">
+<span class="px-3 py-1.5 border border-outline-variant text-label-sm font-label-sm text-on-surface-variant">Hệ Acrylic ngoài trời</span>
+<span class="px-3 py-1.5 border border-outline-variant text-label-sm font-label-sm text-on-surface-variant">Chống trơn trượt</span>
+<span class="px-3 py-1.5 border border-outline-variant text-label-sm font-label-sm text-on-surface-variant">Bền màu UV</span>
+</div>
+</section>
+<!-- Mạch nội dung 4 bước -->
+<section class="py-space-lg border-b border-outline-variant">
+<div class="mb-space-md">
+<span class="text-label-sm font-label-sm text-secondary uppercase block mb-space-xs">MẠCH VẬT LIỆU</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Từ năng lượng chuyển động đến bề mặt từng sân chơi
+        </h2>
+</div>
+<div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+<!-- Bước 01 -->
+<article class="py-space-md">
+<div class="flex items-baseline gap-space-sm mb-space-xs">
+<span class="text-label-lg font-label-lg text-primary">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Nhịp điệu của chuyển động</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pl-7">
+            Mỗi bước chạy, cú bật nhảy hay pha đổi hướng đột ngột đều tạo ra lực ma sát trực tiếp lên mặt sân. Lớp phủ cần đủ độ đàn hồi vi mô để hấp thụ xung lực mà vẫn giữ được phản hồi chân thực.
+          </p>
+</article>
+<!-- Bước 02 -->
+<article class="py-space-md">
+<div class="flex items-baseline gap-space-sm mb-space-xs">
+<span class="text-label-lg font-label-lg text-primary">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Thích nghi khí hậu nhiệt đới</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pl-7">
+            Dưới cường độ nắng gắt và độ ẩm cao, bề mặt sân dễ phồng rộp hoặc bạc màu. Cấu trúc màng sơn thoáng khí giúp hơi ẩm nền bê tông thoát ra tự nhiên, hạn chế bong tróc theo thời gian.
+          </p>
+</article>
+<!-- Bước 03 -->
+<article class="py-space-md">
+<div class="flex items-baseline gap-space-sm mb-space-xs">
+<span class="text-label-lg font-label-lg text-primary">03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Kiểm soát ánh sáng &amp; độ chói</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pl-7">
+            Bề mặt hoàn thiện mờ (matte) giúp tán xạ ánh nắng ban ngày, giảm lóa mắt cho người chơi và giữ cho đường kẻ sân luôn sắc nét dưới mọi góc nhìn.
+          </p>
+</article>
+<!-- Bước 04 -->
+<article class="py-space-md">
+<div class="flex items-baseline gap-space-sm mb-space-xs">
+<span class="text-label-lg font-label-lg text-primary">04</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Tùy biến theo từng loại sân</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant pl-7">
+            Từ sân tennis có độ nảy bóng cao đến sân pickleball đòi hỏi độ bám linh hoạt, hệ sơn MINOLUX điều chỉnh cấp phối hạt khoáng và bảng màu hài hòa với cảnh quan xung quanh.
+          </p>
+</article>
+</div>
+</section>
+<!-- Ảnh cận lớp phủ sân thể thao -->
+<section class="py-space-lg border-b border-outline-variant">
+<figure>
+<div class="w-full overflow-hidden bg-surface-container">
+<img class="w-full h-auto object-cover aspect-[4/3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC30R-yxYMyVahFQvFdNIlsx1k031m33tuROB6p2qkJ_PAYlraTnrZlCDDmutXH008t8Hle-YR8zo_2chwZFMjwdRReJxjDtqnm4MHaqa9RLYigVlFFPS1mQ7USjJQWzDu0lPJuGWIoUh_MO7gs9l1AmkV5Zvr-ziSE01K_pK80Fia2EXJyWE3896JD8RZum32oBw0DT7B3mKC3gV3Dc1nHEzRDz83f9fmh1hs9t4Lr"/>
+</div>
+<figcaption class="mt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+          Cận cảnh lớp phủ sân thể thao và đường kẻ sân. (Ảnh minh họa)
+        </figcaption>
+</figure>
+</section>
+<!-- Khu vực "Sắc màu trên từng sân chơi" -->
+<section class="py-space-lg border-b border-outline-variant">
+<div class="mb-space-md">
+<span class="text-label-sm font-label-sm text-secondary uppercase block mb-space-xs">ỨNG DỤNG THỰC TẾ</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Sắc màu trên từng sân chơi
+        </h2>
+</div>
+<div class="flex flex-col gap-space-lg">
+<!-- Sân tennis -->
+<article>
+<figure>
+<div class="w-full overflow-hidden bg-surface-container">
+<img class="w-full h-auto object-cover aspect-[16/9]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmqemy2zA4oBLJnsEu8df-sQFkoWnnFyEbhWYFvhA5b7L3ocbeHhmw85t8FB0e4QdTttPFTZ2p9Ir5ONvV5MhZEwPvN0C8Ty5eN5dPjRI4pTTubZhcwUF0BdbhQiQ1sa4WhVcXtEAw_uoaslfFgUO-zaIsZpDsjmuCPpdlwhx6v3tF-XCt-vhnaCJSdprpV_SzhEdXHRYn53OOGR4bOo3gNTsu41nAwZDISxvsRyZC"/>
+</div>
+<figcaption class="mt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+              Sân tennis ngoài trời — Ảnh minh họa
+            </figcaption>
+</figure>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sân tennis ngoài trời</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">
+              Sự kết hợp giữa sắc xanh rêu dịu mắt và tông đất nung ấm áp giúp phân tách rõ khu vực trong sân và hành lang biên, đồng thời hòa quyện tự nhiên với thảm thực vật nhiệt đới.
+            </p>
+<div class="flex items-center gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 bg-primary-container inline-block border border-outline-variant"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Xanh rêu sân</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 bg-secondary inline-block border border-outline-variant"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Đất nung biên</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Sân pickleball -->
+<article>
+<figure>
+<div class="w-full overflow-hidden bg-surface-container">
+<img class="w-full h-auto object-cover aspect-[16/9]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJBAZKy67SxQENILVd7WHW6eFPRymrO_nUnK4bQ5MOamkQdZVcIVKwQQkyFdRsQ7mdVG1e_qwX9yNOGlUERWlECO0HUlYKZEjGJ6RZgU_na5AwMupcvugsCk0Qhe1VTapjdJItHgZFUZ4a6w14M5UH_wE9gZAbhm7q-cE5uZs-ggnFXvOvfi8XzmQQEhIzgMFuNy0fk0JS1rBHXBCYW7d-TGY87sq5F_lBDVWNtDKG"/>
+</div>
+<figcaption class="mt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+              Sân pickleball ngoài trời — Ảnh minh họa
+            </figcaption>
+</figure>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sân pickleball ngoài trời</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">
+              Tông xám xanh thanh lịch kết hợp cùng mảng xanh dịu ở khu vực bếp (non-volley zone) tạo độ tương phản vừa đủ để người chơi quan sát đường bóng nhanh và chính xác.
+            </p>
+<div class="flex items-center gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 bg-tertiary-container inline-block border border-outline-variant"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Xám khoáng</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 bg-primary-fixed-dim inline-block border border-outline-variant"></span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Xanh dịu</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Hồ sơ giải pháp Sơn thể thao MINOLUX (chờ xác nhận kỹ thuật) -->
+<section class="py-space-lg border-b border-outline-variant">
+<div class="bg-surface-container-low p-space-md border border-outline-variant">
+<div class="mb-space-md">
+<span class="text-label-sm font-label-sm text-secondary uppercase block mb-space-xs">THÔNG SỐ THAM KHẢO</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+            Hồ sơ giải pháp Sơn thể thao MINOLUX
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+            (chờ xác nhận kỹ thuật)
+          </p>
+</div>
+<div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+<div class="py-space-sm flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">HỆ NHỰA CƠ SỞ</span>
+<span class="font-body-md text-body-md text-on-surface">Acrylic gốc nước biến tính, phù hợp bề mặt bê tông và nhựa đường ngoài trời</span>
+</div>
+<div class="py-space-sm flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">BỀ MẶT HOÀN THIỆN</span>
+<span class="font-body-md text-body-md text-on-surface">Mờ (Matte) kết hợp hạt khoáng tạo nhám chống trơn trượt</span>
+</div>
+<div class="py-space-sm flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">CẤU TRÚC LỚP PHỦ</span>
+<span class="font-body-md text-body-md text-on-surface">Lớp lót kháng kiềm — Lớp đệm đàn hồi — Lớp phủ màu — Đường kẻ sân</span>
+</div>
+<div class="py-space-sm flex flex-col gap-1">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase">TRẠNG THÁI HỒ SƠ</span>
+<span class="font-body-md text-body-md text-secondary">Đang hoàn thiện dữ liệu đo kiểm (chờ xác nhận kỹ thuật)</span>
+</div>
+</div>
+<div class="mt-space-md">
+<a class="inline-flex items-center justify-between w-full px-space-sm py-3 border border-on-surface text-label-lg font-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+<span>Liên hệ tư vấn kỹ thuật công trình</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Không gian liên quan -->
+<section class="py-space-lg">
+<div class="mb-space-md">
+<span class="text-label-sm font-label-sm text-on-surface-variant uppercase block mb-space-xs">KHÁM PHÁ THÊM</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">
+          Không gian liên quan
+        </h2>
+</div>
+<div class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+<a class="py-space-md flex items-center justify-between group" href="#">
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">01 / CẢNH QUAN</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">Sân vườn &amp; Lối dạo ngoài trời</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors duration-200">arrow_forward</span>
+</a>
+<a class="py-space-md flex items-center justify-between group" href="#">
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant block mb-1">02 / NGHỈ DƯỠNG</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">Khu thể chất &amp; Tiện ích Resort</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors duration-200">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer MINOLUX -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-7xl mx-auto px-space-sm py-space-lg">
+<div class="mb-space-md">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase block mb-space-xs" href="#">MINOLUX</a>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">
+          © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+        </p>
+</div>
+<nav class="grid grid-cols-2 gap-y-space-sm gap-x-space-md pt-space-md border-t border-outline-variant dark:border-outline">
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-sm font-label-sm text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+</nav>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const menuDrawer = document.getElementById('mobile-menu-drawer');
+    if (menuBtn && menuDrawer) {
+      menuBtn.addEventListener('click', () => {
+        menuDrawer.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>

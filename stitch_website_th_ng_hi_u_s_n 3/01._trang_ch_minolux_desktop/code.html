@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MINOLUX — Cảm hứng đến từ nơi chốn</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#eae7e7",
+            "secondary-fixed": "#ffdad6",
+            "secondary-container": "#fd564f",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "surface": "#fcf9f8",
+            "outline": "#926f6b",
+            "secondary": "#b72223",
+            "tertiary": "#00588f",
+            "surface-container-lowest": "#ffffff",
+            "divider-light": "#E8E8E8",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#e7f0ff",
+            "tertiary-fixed": "#d0e4ff",
+            "inverse-on-surface": "#f3f0ef",
+            "on-primary-fixed": "#410002",
+            "inverse-surface": "#303030",
+            "on-primary-container": "#ffece9",
+            "surface-container-highest": "#e4e2e1",
+            "on-secondary-fixed": "#410003",
+            "tertiary-container": "#0071b6",
+            "surface-pure": "#FFFFFF",
+            "secondary-fixed-dim": "#ffb3ac",
+            "background": "#fcf9f8",
+            "inverse-primary": "#ffb4ab",
+            "surface-variant": "#e4e2e1",
+            "on-secondary-fixed-variant": "#93000f",
+            "on-background": "#1b1c1c",
+            "on-tertiary-fixed": "#001d34",
+            "primary-fixed": "#ffdad6",
+            "tertiary-fixed-dim": "#9acbff",
+            "on-secondary": "#ffffff",
+            "surface-dim": "#dcd9d9",
+            "on-surface-variant": "#5d3f3c",
+            "on-primary": "#ffffff",
+            "text-secondary": "#595959",
+            "on-secondary-container": "#5c0006",
+            "primary": "#ae0011",
+            "on-primary-fixed-variant": "#93000d",
+            "on-surface": "#1b1c1c",
+            "surface-container-low": "#f6f3f2",
+            "on-error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#004a79",
+            "surface-tint": "#c00014",
+            "on-error": "#ffffff",
+            "surface-container": "#f0eded",
+            "primary-fixed-dim": "#ffb4ab",
+            "surface-bright": "#fcf9f8",
+            "outline-variant": "#e6bdb8",
+            "primary-container": "#d71920"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "4rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem",
+            "space-lg": "2rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-lg": ["Playfair Display"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "body-lg": ["Be Vietnam Pro"],
+            "headline-xl": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "label-md": ["Inter"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface-pure text-on-surface antialiased selection:bg-primary-container selection:text-on-primary">
+<header class="sticky top-0 z-50 w-full bg-surface-pure dark:bg-inverse-surface border-b border-primary-container dark:border-inverse-primary">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 py-4">
+<a class="font-headline-md text-headline-md font-semibold tracking-tight text-primary-container dark:text-inverse-primary" href="#">MINOLUX</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#regional-chapters">Câu chuyện vùng miền</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#living-spaces">Sắc màu &amp; không gian</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#material-discovery">Khám phá chất liệu</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#utilities">Tiện ích</a>
+<a class="text-on-surface dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#surface-care">Về MINOLUX</a>
+</nav>
+<a class="hidden md:inline-flex items-center gap-2 font-label-lg text-label-lg text-primary-container dark:text-inverse-primary hover:text-primary transition-colors duration-150" href="#branch-network">
+<span>Hệ thống chi nhánh</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</header>
+<main>
+<!-- 1. Hero -->
+<section class="w-full bg-surface-pure border-b border-divider-light">
+<div class="max-w-7xl mx-auto px-8 py-16 lg:py-24">
+<div class="grid grid-cols-12 gap-6 items-start">
+<div class="col-span-12 lg:col-span-5 flex flex-col justify-between pt-4 lg:pt-8">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="w-8 h-[1px] bg-primary-container"></span>
+<span class="font-label-md text-label-md text-primary-container">MINOLUX ARCHITECTURAL COATINGS</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6">
+                Cảm hứng đến từ nơi chốn. Chất liệu được phát triển để thích nghi.
+              </h1>
+<p class="font-body-lg text-body-lg text-text-secondary mb-10 max-w-md">
+                Bảng màu kiến trúc và hệ sơn khoáng mờ được nghiên cứu chuyên sâu theo từng vùng khí hậu, giúp bề mặt công trình bền vững và giữ trọn vẻ đẹp nguyên bản.
+              </p>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-150" href="#featured-story">
+                Khám phá sắc màu
+              </a>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-7 grid grid-cols-12 gap-6 items-end">
+<div class="col-span-7">
+<div class="aspect-[4/5] w-full overflow-hidden border border-divider-light bg-surface">
+<img class="w-full h-full object-cover" data-alt="Minimalist contemporary tropical architecture villa facade with crisp matte mineral off-white painted walls, sharp geometric concrete overhangs, natural sunlight casting clean architectural shadows, serene editorial photography, light-mode aesthetic with warm neutral stone and subtle red architectural detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWJglBwJYXD5ANQpphQFg7TT-i6SuTBQhih6j1qnnbzfNfd0HMaqufSjmtvJn4W9n0eDJu5JwcXv-bflvhB-vzlX3g55_spA-dcqYHqYDzagnakugMxvhzVOLrl3UE0CkNAlR2w6CUu1QecsCsbNwsoXhcPuwf5YBpnyQ6Y36ZdkLLWxSg6lE9o0BuWrwCljckK79nT0LioQFsXEpsq11LvT9cALbjJBO2nQ1JCJ4X"/>
+</div>
+</div>
+<div class="col-span-5 flex flex-col gap-6 pb-8">
+<div class="aspect-[4/3] w-full overflow-hidden border border-divider-light bg-surface">
+<img class="w-full h-full object-cover" data-alt="Close-up architectural detail of a finely textured matte mineral paint wall surface meeting natural timber louvers, soft daylight highlighting the tactile mineral grain, minimalist editorial magazine style, pure white and warm sand tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2Ly5Q8E2gNJXReJ3XsUJ81V0yt_Xn2CFDqmrq1lzXReY_i9HAmO5FhdbZxDTogtlKkvgPfAX1xXTPpby9R8P0GiqyHYB7bIC8c5jIcC6-DpdhcIj8WfCNf0eQGDPdqFnKc9Bf9KsrxXxG612o3PGdxyLuGxKLZ1SpqqFySndaYGiXACmH-Kdi79sKHSOrxspI-KlWMNxPDGzCzJngeCK-pk1tcRxPoxivn4AeRydp"/>
+</div>
+<div class="border-t border-primary-container pt-4">
+<p class="font-label-sm text-label-sm text-text-secondary mb-1">TRIẾT LÝ VẬT LIỆU</p>
+<p class="font-body-sm text-body-sm text-on-surface">Sơn khoáng mờ chuẩn mực, thấu hiểu độ ẩm, nắng gió và hơi muối bản địa.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Ba chương vùng miền -->
+<section class="w-full bg-surface py-20 border-b border-divider-light" id="regional-chapters">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-divider-light">
+<div>
+<span class="font-label-md text-label-md text-primary-container block mb-2">CÂU CHUYỆN VÙNG MIỀN</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Ba chương vùng miền</h2>
+</div>
+<p class="font-body-md text-body-md text-text-secondary max-w-md mt-4 md:mt-0">
+            Mỗi vùng địa lý mang một sắc độ ánh sáng và thử thách khí hậu riêng biệt, định hình nên cách MINOLUX phát triển bảng màu và chất liệu.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<article class="group bg-surface-pure border border-divider-light hover:border-primary-container transition-colors duration-150">
+<div class="aspect-[3/4] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Modern coastal residence overlooking calm turquoise ocean, crisp white and pale sand matte painted walls designed to resist sea salt, clean architectural lines, bright natural coastal light, minimalist editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4_7fIKdRUolbeIQU1oRFY46dkJ_2R_ZpaXtFwAGAczObeEz_KM4_1lljOJK4xZ50D6785zMEKZEzg_MrRtvRNzasZMJNrFWnXq9YeWz3CPRgww558hWQXf9tlN_8imN36QHGP7uDj_q2QWuPhDix95mBuV-7E0Q0nQba68HBp4xVbdTf9zCGJTtdqR6dMiEdzSvh46QbOs1FqcYoBzbnqUcfY0CWKB_joMTKRi8Ha"/>
+</div>
+<div class="p-6">
+<span class="font-label-md text-label-md text-primary-container block mb-2">CHƯƠNG 01</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">01. Ven biển</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Ánh sáng rực rỡ, gió biển và hơi muối đòi hỏi bề mặt kháng kiềm, chống phai màu.</p>
+</div>
+</article>
+<article class="group bg-surface-pure border border-divider-light hover:border-primary-container transition-colors duration-150">
+<div class="aspect-[3/4] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Contemporary urban townhouse courtyard in tropical delta city, smooth matte mineral gray-beige walls paired with raw brick and lush greenery, dappled afternoon sunlight, refined architectural magazine photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeYOPtu3WnYwV4M8Kt7XfoejMGETmL2ZZRvBimeeix4jlTMIutL3oOgaWXTYT4VHkuDlPfatzVuV0yLJCcAPvS7ij8BLCRtFQtaQEDcaqLaHy4TPjgFNac99CIIJRzECVS1JwxAwZR-AYjSraADbSoaLJ5BZmk-3H6tZj05tB4cVej3IeduoX1C-knQ8EOqj37fRpTTpxSF_pm4aSCK_6Awnh-kU5c_KXE1kv1DsEL"/>
+</div>
+<div class="p-6">
+<span class="font-label-md text-label-md text-primary-container block mb-2">CHƯƠNG 02</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">02. Đồng bằng &amp; đô thị</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Nhịp sống đô thị và mùa mưa kéo dài cần lớp phủ thoáng khí, dễ làm sạch và bền màu.</p>
+</div>
+</article>
+<article class="group bg-surface-pure border border-divider-light hover:border-primary-container transition-colors duration-150">
+<div class="aspect-[3/4] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist highland retreat cabin surrounded by misty pine forest, deep charcoal and warm earth-toned matte mineral exterior walls harmonizing with natural stone, soft diffused mountain light, editorial architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe6MenWvgVh3byED8dcxyB0LOUi2d0nANCdYjtFoWAUWrLwDnTy0BR3_GjJcvE8vJ5Ho8Jnsw_7VPXsfqZ5fyQRMn6L2PCSszkFhpaaYIx_IKC_ll_KOVJ2YtcjAsHZejVI8DwylPK1vVfLDwZhqus7QQ6QLYNuML7riCchU6ge6HznMkYrR24ViFsEUzByJeSMmaea4871E-fXI8u2lNM4kmedKWbIwgzyjYK6PqQ"/>
+</div>
+<div class="p-6">
+<span class="font-label-md text-label-md text-primary-container block mb-2">CHƯƠNG 03</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">03. Vùng cao</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Sương mù, độ ẩm cao và biên độ nhiệt lớn đòi hỏi màng sơn co giãn và chống rêu mốc.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 3. Câu chuyện nổi bật -->
+<section class="w-full bg-surface-pure py-20 border-b border-divider-light" id="featured-story">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-6 items-center">
+<div class="col-span-12 lg:col-span-6">
+<div class="aspect-[4/3] w-full overflow-hidden border border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist coastal architectural terrace with sun-bleached sand colored matte walls, deep ocean blue horizon in the background, crisp white architectural framing, serene midday coastal light, editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqZvRxH6ubw2-2473W4nG1GCmcRUIXeK20Iu1lINCvrKQlnPk_SW4wkqZop-U-BciCqlSHJJ1QuU8-pCo4lJoJfkkc656Y2lkKMLk9Yh_wWiIPELvQb1XfBPgE4anOHSKp_NlrGetS_CkL6yRGZPCMSqNvlhSNVXLW4fG429dvsXL1IcZbyOJZUHAoCiJLzuAkDHGyokADT_dXpYkb4AjwCUE_78TLXGOGF0jPb6bV"/>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 lg:pl-8">
+<span class="font-label-md text-label-md text-primary-container block mb-3">CÂU CHUYỆN NỔI BẬT</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Từ cảnh quan ven biển đến giải pháp bề mặt</h2>
+<p class="font-body-md text-body-md text-text-secondary mb-8">
+              Hành trình kiến tạo bảng màu lấy cảm hứng từ thiên nhiên duyên hải, kết hợp công nghệ màng sơn khoáng kháng muối biển giúp công trình giữ trọn sắc độ qua nhiều năm nắng gió.
+            </p>
+<div class="mb-8">
+<p class="font-label-md text-label-md text-on-surface mb-4">BẢNG MÀU CHỦ ĐẠO</p>
+<div class="grid grid-cols-3 gap-4">
+<div class="border border-divider-light p-3 bg-surface-pure">
+<div class="h-16 w-full bg-surface-container-high border border-divider-light mb-3"></div>
+<p class="font-label-md text-label-md text-on-surface">Nắng trên cát</p>
+<p class="font-body-sm text-body-sm text-text-secondary">Mờ khoáng</p>
+</div>
+<div class="border border-divider-light p-3 bg-surface-pure">
+<div class="h-16 w-full bg-tertiary border border-divider-light mb-3"></div>
+<p class="font-label-md text-label-md text-on-surface">Xanh ngoài khơi</p>
+<p class="font-body-sm text-body-sm text-text-secondary">Mờ sâu</p>
+</div>
+<div class="border border-divider-light p-3 bg-surface-pure">
+<div class="h-16 w-full bg-surface-pure border border-divider-light mb-3"></div>
+<p class="font-label-md text-label-md text-on-surface">Trắng đầu sóng</p>
+<p class="font-body-sm text-body-sm text-text-secondary">Siêu mờ</p>
+</div>
+</div>
+</div>
+<div class="border-t border-divider-light pt-6 grid grid-cols-2 gap-6">
+<div>
+<p class="font-label-sm text-label-sm text-primary-container mb-1">VẤN ĐỀ BỀ MẶT</p>
+<p class="font-body-sm text-body-sm text-text-secondary">Hơi muối và tia UV gây kiềm hóa, phồng rộp và bạc màu nhanh.</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-primary-container mb-1">GIẢI PHÁP MINOLUX</p>
+<p class="font-body-sm text-body-sm text-on-surface">Hệ sơn khoáng liên kết bền vững, kháng muối và ổn định sắc tố.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Khám phá chất liệu -->
+<section class="w-full bg-surface py-20 border-b border-divider-light" id="material-discovery">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-12 pb-6 border-b border-divider-light">
+<span class="font-label-md text-label-md text-primary-container block mb-2">KHÁM PHÁ CHẤT LIỆU</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Bề mặt vật liệu chuyên biệt</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-pure border border-divider-light hover:border-primary-container transition-colors duration-150">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Architectural close-up of natural stone-textured paint facade on a modern building, rich mineral grain and subtle tactile relief in warm light gray tones, crisp natural daylight, minimalist editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAod0_C9_Zzq7gBkE8VAn43ZgoTB1LJ4MWD7rsnfKlyOhCS6jZkZ_zFzJeTlNjeQZqAfMqxbsH4YjUPO5NYKsANJv_GpZKAddomA8C7vh3Ki5uYpO7wBKv5Veu2HXdNHLiE2fcalZHvKRhr4YzRJilZdeMZTX1LtIl0h11HERoyjLHkdjdN3Q19CwVNyTVpF0ldhot68Mq42Ss-NKHwxHqTMYFHO2ymDYju8QkCwwyM"/>
+</div>
+<div class="p-8">
+<span class="font-label-md text-label-md text-primary-container block mb-2">SƠN ĐÁ KIẾN TRÚC</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Cảm hứng từ đá. Dấu ấn trên bề mặt.</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6">
+                Tái hiện vẻ đẹp tự nhiên của đá khoáng với kết cấu đa tầng, mang lại chiều sâu vật liệu và độ bền vượt trội cho mặt dựng công trình.
+              </p>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-on-surface hover:text-primary-container border-b border-on-surface hover:border-primary-container pb-1 transition-colors duration-150" href="#">
+<span>Tìm hiểu Sơn đá</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="bg-surface-pure border border-divider-light hover:border-primary-container transition-colors duration-150">
+<div class="aspect-[16/10] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist outdoor architectural sports court with crisp geometric court lines, matte terracotta red and deep slate gray high-grip acrylic surface, bright clear sunlight, clean modern architectural photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC96fQyA0v0HkId83sLSMtWjM8fJ03CXvPm0ZkjhCmOBSTlqmG9bbgNjAxfV9ving0bUhMVPVCGx6ZzsyII5DH2rENKTUgTPSh36MxzGV7v9JPyIX1D4hUVr2n9AkCNbCnI8AbCXSSNFsXhS2hLP3DJNW2prTaFCim0AivXqXABLuKWn2UlHfQcuExZgrg93mapgihf8WwSqED-ASixW8Hkdths62g-pjqoy7FeSe5z"/>
+</div>
+<div class="p-8">
+<span class="font-label-md text-label-md text-primary-container block mb-2">SƠN THỂ THAO</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sắc màu của chuyển động.</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6">
+                Hệ sơn chuyên dụng cho sân thể thao ngoài trời với độ bám dính cao, chống trơn trượt và giữ màu sắc chuẩn xác dưới cường độ sử dụng liên tục.
+              </p>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-on-surface hover:text-primary-container border-b border-on-surface hover:border-primary-container pb-1 transition-colors duration-150" href="#">
+<span>Tìm hiểu Sơn thể thao</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Không gian sống -->
+<section class="w-full bg-surface-pure py-20 border-b border-divider-light" id="living-spaces">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-divider-light">
+<div>
+<span class="font-label-md text-label-md text-primary-container block mb-2">SẮC MÀU &amp; KHÔNG GIAN</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Không gian sống</h2>
+</div>
+<p class="font-body-md text-body-md text-text-secondary max-w-md mt-4 md:mt-0">
+            Sự giao thoa tinh tế giữa bề mặt tường sơn khoáng mờ với gỗ tự nhiên, đá thô và gạch mộc trong kiến trúc đương đại.
+          </p>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<div class="col-span-12 lg:col-span-8">
+<div class="aspect-[16/10] w-full overflow-hidden border border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Spacious minimalist living room with high ceilings, crisp matte off-white painted walls harmonizing with warm oak timber beams and honed limestone flooring, soft natural daylight, architectural digest editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS6wfas5dV3Dc0sFbcbvS6365FpvDNMK2mKkTzzIXgWqlWQFmwqwFKjSp7wWH1HLtatoDlWmpnlD-Ks3KWK2w7zZ6B2IDED4SJTDvm0sxC-85Dj_clwh5bi6ccF6vc7_ma2QPK2MHTwn-U4OURgAIR1faVxaPqplSRT_Dr6Kp3YcR8_XgllK4heMnVEnkCtYUXO2s5kFS12E-X175jy_DT8mgbs_-BYsq4ZaYHeccg"/>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+<div class="aspect-[4/3] w-full overflow-hidden border border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist architectural corridor featuring matte mineral warm gray wall beside raw terracotta brick wall, clean geometric shadows, serene natural light, editorial interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSGBlJkZUzw6a3qqYQw03JKO-D0XS5TVyt9FTzh1NWd9hq4skBO-ZJ8on2Nm-ofDq9Lp2BdnFWf2pZTPsA0Va1Fr_aL7DUT4EHJf9gdFdET6W3SYM57bNTL8ZHwnS1MkKTsIlAsh5QiTAHfNSKwJ2LHZLxcPooa4YZwLUlhtt90v0soUkNwVfNn7AY6R0Scd1QEJMLjinprH-NUxC1_7MbPejP9MkmeRZoxdYCsGgM"/>
+</div>
+<div class="border border-divider-light p-6 bg-surface flex-1 flex flex-col justify-between">
+<p class="font-headline-sm text-headline-sm text-on-surface mb-3">Hài hòa cùng vật liệu bản địa</p>
+<p class="font-body-sm text-body-sm text-text-secondary">
+                Độ mờ chuẩn mực giúp ánh sáng tán xạ dịu nhẹ, tôn vinh vân gỗ, thớ đá và đường nét kiến trúc không gian.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Hiểu bề mặt, giữ vẻ đẹp -->
+<section class="w-full bg-surface py-20 border-b border-divider-light" id="surface-care">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-12 pb-6 border-b border-divider-light">
+<span class="font-label-md text-label-md text-primary-container block mb-2">CHẨN ĐOÁN BỀ MẶT</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Hiểu bề mặt, giữ vẻ đẹp</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-surface-pure border border-divider-light p-6 hover:border-primary-container transition-colors duration-150">
+<span class="material-symbols-outlined text-primary-container text-[28px] mb-4 block">water_drop</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Phồng rộp</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Xảy ra khi hơi ẩm tích tụ bên trong tường không thoát được qua màng sơn kém thoáng khí.
+            </p>
+</div>
+<div class="bg-surface-pure border border-divider-light p-6 hover:border-primary-container transition-colors duration-150">
+<span class="material-symbols-outlined text-primary-container text-[28px] mb-4 block">layers_clear</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Bong tróc</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Do bề mặt xử lý chưa đạt chuẩn hoặc lớp sơn lót không tương thích với kết cấu nền.
+            </p>
+</div>
+<div class="bg-surface-pure border border-divider-light p-6 hover:border-primary-container transition-colors duration-150">
+<span class="material-symbols-outlined text-primary-container text-[28px] mb-4 block">wb_sunny</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Phai màu</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Tác động trực tiếp của tia UV cường độ cao làm suy giảm liên kết hạt màu thông thường.
+            </p>
+</div>
+<div class="bg-surface-pure border border-divider-light p-6 hover:border-primary-container transition-colors duration-150">
+<span class="material-symbols-outlined text-primary-container text-[28px] mb-4 block">waves</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ảnh hưởng của muối biển</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Tinh thể muối trong gió biển gây kết tủa trắng, ăn mòn và phá hủy cấu trúc bề mặt tường.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Tiện ích khám phá -->
+<section class="w-full bg-surface-pure py-20 border-b border-divider-light" id="utilities">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-12 pb-6 border-b border-divider-light">
+<span class="font-label-md text-label-md text-primary-container block mb-2">CÔNG CỤ HỖ TRỢ</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tiện ích khám phá</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="border border-divider-light bg-surface-pure flex flex-col justify-between hover:border-primary-container transition-colors duration-150">
+<div>
+<div class="aspect-[4/3] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist architectural color swatch cards arranged neatly on a pure white studio table, matte mineral paint samples in neutral tones and deep red accent, crisp overhead lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfPlviezZSVJese8B4CEVXLE8zbjM3B0RKu4iPKoehuY2FEZRS3eFdfsJe2SIc2LNRjD6FM9EUUMtFwh9KyeLUmvBbxUGBJ7F2d2QYTTNRnnjSSFkX5QrNk5XQmIAkC-4sB4inyP9JyJvh6LJ0grpn41AR231kxoDoPv5nj_xNi0-HzU5nImBB7mARJtJberhburMnL4p2jHA0udt7rQ3jNEH511RUMiFBFSn_JMBg"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Khám phá bảng màu</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Tra cứu hệ thống sắc độ chuẩn kiến trúc theo vùng miền.</p>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center justify-center w-full py-3 border border-on-surface text-on-surface font-label-md text-label-md hover:bg-primary-container hover:border-primary-container hover:text-on-primary transition-colors duration-150" href="#">
+                Khám phá
+              </a>
+</div>
+</div>
+<div class="border border-divider-light bg-surface-pure flex flex-col justify-between hover:border-primary-container transition-colors duration-150">
+<div>
+<div class="aspect-[4/3] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Interior architect moodboard with matte paint chips, natural oak wood sample, and travertine stone on a clean white desk, minimalist editorial studio photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvdUdBlAlsHv25Xk5_UzM3ex8vw64ZPMN3ykGnacNeeo9NQO6lZWFQz7JfYy7DJUmACTeTky01cv7x7vbsn_r8tFZImR0tAw6x5KvWrkLGx-afRKV5Rdv3FH0f0Dh-4U8eIx--0iRHYg6rhe9GIRBisMnLCyZfGegymQKGT9PnffqRISsLptLDDlMPHvzMIB_mEJb5i6bm6LmgJbvUN52lTJbwfI61WWpxMZ8iVxmY"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Tìm cảm hứng phối màu</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Gợi ý kết hợp màu tường cùng vật liệu gỗ, đá, kim loại.</p>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center justify-center w-full py-3 border border-on-surface text-on-surface font-label-md text-label-md hover:bg-primary-container hover:border-primary-container hover:text-on-primary transition-colors duration-150" href="#">
+                Khám phá
+              </a>
+</div>
+</div>
+<div class="border border-divider-light bg-surface-pure flex flex-col justify-between hover:border-primary-container transition-colors duration-150">
+<div>
+<div class="aspect-[4/3] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Clean architectural blueprint floor plan with a minimalist metal scale ruler on a pure white surface, crisp black technical lines and subtle red dimension markings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC19FUzkLxkDddwUQN4GbxhDusU042b7CT_v6zv0ThnHBRRc5uCneUsX5T_lpGd7rPFo6eftGRWUojf9pPab0gjgFAr93b86eHoU_QB4vdBp5zMihbUBrZBTlrZoOJnFkkXfDRrZ-XJFWIbez_oI1f1k2yVylKYxpW-TGzypGbZw4v3slIw0RX6xo7TQvCL9G_hEAlX5goSrZeug-1uWTGTlwjK4CteYFId2Ao6E1Np"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ước tính lượng sơn</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Tính toán chính xác định mức vật tư theo diện tích bề mặt.</p>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center justify-center w-full py-3 border border-on-surface text-on-surface font-label-md text-label-md hover:bg-primary-container hover:border-primary-container hover:text-on-primary transition-colors duration-150" href="#">
+                Khám phá
+              </a>
+</div>
+</div>
+<div class="border border-divider-light bg-surface-pure flex flex-col justify-between hover:border-primary-container transition-colors duration-150">
+<div>
+<div class="aspect-[4/3] w-full overflow-hidden border-b border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Macro architectural inspection of a concrete and mineral painted wall surface under raking light, showing fine surface texture, minimalist technical photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnt2Sea_cstIkZblWmx_8TAmpoADlCrTfKnBZuokP8-XI2FKPtNOfxYBqrpOLRJeBq0FUFNTIYX0FTxQj6B4j8NalTI14NjdlRIsj_gweBdBMd6EDgtZVzbueIW5fouatEUp6njY3j3pkrcKVnrgqoXwjLE8BHGiiBtyzARAKIYcsxltAa9oa961iugMA2Yoio0lTTLalOlwh1O7gzQAbIqmdG0p0FO9z_ADXl-84I"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Nhận biết vấn đề bề mặt</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Hướng dẫn chẩn đoán và xử lý kỹ thuật trước khi thi công.</p>
+</div>
+</div>
+<div class="px-6 pb-6">
+<a class="inline-flex items-center justify-center w-full py-3 border border-on-surface text-on-surface font-label-md text-label-md hover:bg-primary-container hover:border-primary-container hover:text-on-primary transition-colors duration-150" href="#">
+                Khám phá
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Hệ thống chi nhánh -->
+<section class="w-full bg-surface py-20" id="branch-network">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-6 items-center bg-surface-pure border border-divider-light">
+<div class="col-span-12 lg:col-span-6 p-8 lg:p-14">
+<span class="font-label-md text-label-md text-primary-container block mb-3">HỆ THỐNG CHI NHÁNH</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">MINOLUX tại nơi bạn sống.</h2>
+<p class="font-body-md text-body-md text-text-secondary mb-8">
+              Trải nghiệm trực tiếp bảng mẫu sơn khoáng thực tế và nhận tư vấn kỹ thuật chuyên sâu từ đội ngũ chuyên gia tại hệ thống showroom và chi nhánh trên toàn quốc.
+            </p>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-150" href="#">
+              Khám phá hệ thống chi nhánh
+            </a>
+</div>
+<div class="col-span-12 lg:col-span-6 h-full">
+<div class="aspect-[16/10] lg:aspect-auto lg:h-full w-full overflow-hidden border-t lg:border-t-0 lg:border-l border-divider-light">
+<img class="w-full h-full object-cover" data-alt="Minimalist architectural paint gallery showroom interior, pure white walls displaying large-format matte mineral color panels, natural light, clean concrete floor, subtle red brand signage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu-KGs6jFflDm-KWS0UGd6TQIsCURqrfXpX2Zzie0JBT2NymFl3e_E9VHcTHEK8vI6pBIHwF225-KmuGfCWnVb0KCc89f4JOSD7lFRdyBHQPNYcxSzllpswA8opYb48Rfuhndgt2bLOg3vmBAXWTifHfAHVgkziqlpvHeGV-72cga_v_UcRXPDv42bkkmi8WoFfd9EJJrn_4cbUUUEBxn7zl6SrnNiTNpCXmlz_Sta"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. Footer MINOLUX -->
+<footer class="w-full bg-surface-pure dark:bg-inverse-surface border-t border-primary-container dark:border-inverse-primary">
+<div class="w-full max-w-7xl mx-auto px-8 py-12">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-8 border-b border-divider-light">
+<a class="font-headline-md text-headline-md font-semibold text-primary-container dark:text-inverse-primary" href="#">MINOLUX</a>
+<nav class="flex flex-wrap gap-6">
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#regional-chapters">Câu chuyện vùng miền</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#living-spaces">Sắc màu &amp; không gian</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#material-discovery">Khám phá chất liệu</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#utilities">Tiện ích</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#surface-care">Về MINOLUX</a>
+<a class="text-text-secondary dark:text-inverse-on-surface font-body-sm text-body-sm hover:text-primary-container dark:hover:text-inverse-primary transition-colors duration-150" href="#branch-network">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<p class="font-body-sm text-body-sm text-text-secondary">© MINOLUX Architectural Coatings. All rights reserved.</p>
+<p class="font-label-sm text-label-sm text-text-secondary">ARCHITECTURAL MINERAL COATINGS</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,32 @@
+{
+  "measuredAt": "2026-12-24T08:28:25.216Z",
+  "method": "Single-run Chromium lab on local Vite preview; mobile uses 1.6 Mbps, 150 ms latency, 4x CPU slowdown. No field INP/p75 claim.",
+  "measurements": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "throttled": false,
+      "lcp": 80,
+      "cls": 0.0005243887609578618,
+      "fcp": 80,
+      "resources": 18,
+      "transferredBytes": 591595
+    },
+    {
+      "name": "mobile-lab",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "throttled": true,
+      "lcp": 1872,
+      "cls": 0.0001905679868769794,
+      "fcp": 716,
+      "resources": 17,
+      "transferredBytes": 550913
+    }
+  ]
+}

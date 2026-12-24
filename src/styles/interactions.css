@@ -1,0 +1,278 @@
+/* KOVA's responsive rem scale, isolated from the application root to retain
+   readable form controls and the supplied Stitch content layout. */
+:root {
+  --reference-unit: 3.6vw;
+  --reference-heading: calc(var(--reference-unit) * 1.97917);
+  --reference-gold-gradient: linear-gradient(
+    67deg,
+    #f3d26af3,
+    #fbf6d6fb 40.05%,
+    #d0a84bd0 75.29%,
+    #f3d26af3
+  );
+}
+@media (min-width: 577.98px) {
+  :root {
+    --reference-unit: 2.4vw;
+  }
+}
+@media (min-width: 769.98px) {
+  :root {
+    --reference-unit: 1.5vw;
+  }
+}
+@media (min-width: 1025.98px) {
+  :root {
+    --reference-unit: 1.2vw;
+    --reference-heading: calc(var(--reference-unit) * 2.5);
+  }
+}
+@media (min-width: 1281.98px) {
+  :root {
+    --reference-unit: 1vw;
+  }
+}
+.icon-button {
+  color: var(--primary-hover);
+  background: #f2f2f2;
+}
+.modal {
+  animation: dialog-enter 0.35s ease both;
+}
+.modal::backdrop {
+  background: #0009;
+  backdrop-filter: blur(6px);
+  animation: backdrop-enter 0.3s ease-in-out both;
+}
+.modal.is-closing {
+  animation: dialog-exit 0.35s ease both;
+}
+.modal.is-closing::backdrop {
+  animation: backdrop-exit 0.3s ease-in-out both;
+}
+.modal-search {
+  width: min(calc(var(--reference-unit) * 37.5), calc(100vw - var(--reference-unit) * 2.5));
+  max-width: none;
+  padding: calc(var(--reference-unit) * 2.08333) calc(var(--reference-unit) * 2.5);
+  border: 0;
+  border-radius: calc(var(--reference-unit) * 1.04167);
+  box-shadow: 0 18px 60px #0003;
+  overflow: visible;
+}
+.modal-search .modal-heading {
+  display: block;
+  margin-bottom: calc(var(--reference-unit) * 1.04167);
+}
+.modal-search .modal-heading h2 {
+  font-family: var(--sans);
+  font-size: calc(var(--reference-unit) * 0.9375);
+  font-weight: 700;
+  line-height: 1.33333;
+  letter-spacing: normal;
+  text-align: center;
+  color: var(--primary-hover);
+}
+.modal-search .modal-heading .icon-button {
+  position: absolute;
+  top: calc(var(--reference-unit) * -2.70833);
+  right: 0;
+  width: calc(var(--reference-unit) * 2.29167);
+  height: calc(var(--reference-unit) * 2.29167);
+  background: #ffffff26;
+  color: white;
+}
+.modal-search .modal-heading .icon-button:hover {
+  background: #ffffff4d;
+}
+.modal-search .search-form {
+  display: block;
+  margin: 0;
+}
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--reference-unit) * 0.625);
+  border: 2px solid #bfbfbf66;
+  border-radius: 999px;
+  padding: calc(var(--reference-unit) * 0.3125) calc(var(--reference-unit) * 0.3125)
+    calc(var(--reference-unit) * 0.3125) calc(var(--reference-unit) * 1.04167);
+  background: #f7f8fa;
+  color: var(--primary-hover);
+  transition:
+    border-color 0.3s ease-in-out,
+    box-shadow 0.3s ease-in-out,
+    background 0.3s ease-in-out;
+}
+.search-input-wrapper:focus-within {
+  border-color: var(--primary);
+  background: white;
+  box-shadow: 0 0 0 calc(var(--reference-unit) * 0.20833) #449eee26;
+}
+.modal-search #site-search {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  border: 0;
+  padding: 1px 2px;
+  background: transparent;
+  color: var(--primary-hover);
+  font-size: calc(var(--reference-unit) * 0.9375);
+  line-height: 1.33333;
+  outline: none;
+}
+.modal-search #site-search::placeholder {
+  color: #9ca3af;
+}
+.search-submit {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: calc(var(--reference-unit) * 2.29167);
+  height: calc(var(--reference-unit) * 2.29167);
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(180deg, #98171a98, #e11c21e1 50%, #98171a98);
+  transition:
+    opacity 0.3s ease-in-out,
+    transform 0.3s ease-in-out;
+}
+.search-submit:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+.modal-navigation {
+  width: 80vw;
+  max-width: 80vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  animation-name: drawer-enter;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+}
+.modal-navigation.is-closing {
+  animation-name: drawer-exit;
+  animation-duration: 0.3s;
+  animation-timing-function: ease-in-out;
+}
+.modal-navigation.is-closing::backdrop {
+  animation-duration: 0.4s;
+  animation-timing-function: var(--motion-swing);
+}
+.modal-navigation::backdrop {
+  backdrop-filter: none;
+  animation-duration: 0.4s;
+  animation-timing-function: var(--motion-swing);
+}
+.modal-navigation .modal-heading {
+  align-items: center;
+  padding: calc(var(--reference-unit) * 1.25);
+  margin: 0;
+}
+.modal-navigation .modal-heading .icon-button {
+  color: var(--text);
+  background: transparent;
+}
+.modal-navigation nav {
+  padding: calc(var(--reference-unit) * 1.66667) calc(var(--reference-unit) * 1.25);
+}
+[data-reveal] {
+  transition:
+    opacity 1.3s ease-in-out,
+    transform 1.3s ease-in-out;
+}
+[data-reveal-state='pending'] {
+  opacity: 0;
+  transform: translateY(100px);
+}
+[data-reveal='left'][data-reveal-state='pending'] {
+  transform: translateX(100px);
+}
+[data-reveal='right'][data-reveal-state='pending'] {
+  transform: translateX(-100px);
+}
+[data-reveal]:focus-within {
+  opacity: 1;
+  transform: none;
+}
+@keyframes dialog-enter {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--reference-unit) * -1.25));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes drawer-enter {
+  from {
+    transform: translateX(-100vw);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes drawer-exit {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100vw);
+  }
+}
+@keyframes dialog-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(calc(var(--reference-unit) * -1.25));
+  }
+}
+@keyframes backdrop-exit {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes backdrop-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 769.98px) {
+  .modal-search {
+    padding: calc(var(--reference-unit) * 1.45833) calc(var(--reference-unit) * 1.25);
+  }
+  .modal-search .modal-heading h2 {
+    font-size: max(14px, calc(var(--reference-unit) * 0.9375));
+  }
+  /* 16px prevents iOS Safari from zooming the page while typing. */
+  .modal-search #site-search {
+    font-size: max(16px, calc(var(--reference-unit) * 0.9375));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .modal,
+  .modal::backdrop {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none !important;
+  }
+}

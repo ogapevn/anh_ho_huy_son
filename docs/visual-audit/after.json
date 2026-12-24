@@ -1,0 +1,3102 @@
+{
+  "measuredAt": "2026-12-24T08:41:07.860Z",
+  "results": [
+    {
+      "name": "kova",
+      "viewportName": "desktop",
+      "width": 1440,
+      "height": 900,
+      "url": "https://kovapaint.com.vn/",
+      "normal": {
+        "header": {
+          "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 83.984375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.4px",
+          "fontWeight": "400",
+          "lineHeight": "14.4px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "9px 15px 0px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "100",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Giới thiệu",
+          "bounds": {
+            "x": 356.28125,
+            "y": 19.5,
+            "width": 89.046875,
+            "height": 33
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "720px",
+          "boxShadow": "none",
+          "padding": "6.00005px 12px",
+          "gap": "normal",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 1269.015625,
+            "y": 18,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "15px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "15px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(152, 23, 26)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0.749952px 0.749952px 0px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "SẢN PHẨM NỔI BẬT",
+          "bounds": {
+            "x": 79.5,
+            "y": 1553.75,
+            "width": 1266,
+            "height": 42
+          },
+          "fontFamily": "\"Beautique Display\", sans-serif",
+          "fontSize": "36px",
+          "fontWeight": "400",
+          "lineHeight": "42.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out",
+          "transform": "matrix(1, 0, 0, 1, 0, 100)",
+          "opacity": "0",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 992.65625,
+            "y": 4986.3125,
+            "width": 136.828125,
+            "height": 47.984375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "720px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.5px 24px",
+          "gap": "12px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.99995px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "submenu": {
+          "text": "Chất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tSơn đặc biệt\n\tSơn dự án",
+          "bounds": {
+            "x": 464.8125,
+            "y": 71.234375,
+            "width": 150,
+            "height": 194.921875
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.4px",
+          "fontWeight": "400",
+          "lineHeight": "14.4px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "rgba(31, 34, 39, 0.08) 0px 4px 4px 0px",
+          "padding": "18px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "absolute",
+          "zIndex": "3",
+          "before": {
+            "content": "\"\"",
+            "opacity": "1",
+            "background": "none",
+            "inset": "-24px 0px 194.922px",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 1000.15625,
+            "y": 426.3125,
+            "width": 136.828125,
+            "height": 47.984375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "720px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.5px 24px",
+          "gap": "12px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.99995px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "body": [
+          {
+            "familyName": "Google Sans Flex 18pt",
+            "postScriptName": "GoogleSansFlex18pt-Regular",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "scrolledHeader": {
+        "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 83.984375
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.4px",
+        "fontWeight": "400",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "9px 0px 0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "100",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "fade-right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.1s, transform 1.3s ease-in-out 0.1s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.3s, transform 1.3s ease-in-out 0.3s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": [
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 5000,
+              "waitForTransition": true,
+              "disableOnInteraction": false,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false,
+              "disabledOnInteraction": false
+            },
+            "speed": 1500,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 3000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 4000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          }
+        ]
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 450,
+          "y": 380.515625,
+          "width": 540,
+          "height": 138.953125
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.4px",
+        "fontWeight": "400",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "opacity 0.35s, transform 0.35s, -webkit-transform 0.35s",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "relative",
+        "zIndex": "1",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 486,
+          "y": 410.5,
+          "width": 468,
+          "height": 17.984375
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "13.5px",
+        "fontWeight": "600",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 525.5,
+          "y": 456.484375,
+          "width": 380,
+          "height": 19.984375
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "13.5px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    },
+    {
+      "name": "minolux",
+      "viewportName": "desktop",
+      "width": 1440,
+      "height": 900,
+      "url": "http://127.0.0.1:4173/",
+      "normal": {
+        "header": {
+          "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 84
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+          "borderWidth": "0px 0px 1px",
+          "borderRadius": "0px",
+          "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "30",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Về MINOLUX",
+          "bounds": {
+            "x": 409.71875,
+            "y": 25,
+            "width": 110.9375,
+            "height": 33
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "none",
+          "padding": "6.00005px 12px",
+          "gap": "normal",
+          "transition": "color 0.3s ease-in-out, background 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 1288,
+            "y": 23.5,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "Một khoảng xanh để thở",
+          "bounds": {
+            "x": 72,
+            "y": 1584.780517578125,
+            "width": 488.65625,
+            "height": 42
+          },
+          "fontFamily": "\"Beautique Display\", Georgia, serif",
+          "fontSize": "36px",
+          "fontWeight": "400",
+          "lineHeight": "42.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 1104.53125,
+            "y": 7162.140625,
+            "width": 263.46875,
+            "height": 49
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.5px 24px",
+          "gap": "12px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.99995px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "submenu": {
+          "text": "Sơn đáSơn thể thao",
+          "bounds": {
+            "x": 520.65625,
+            "y": 78,
+            "width": 150,
+            "height": 80.984375
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "rgba(31, 34, 39, 0.08) 0px 4px 4px 0px",
+          "padding": "18px",
+          "gap": "normal",
+          "transition": "opacity 0.3s ease-in-out, transform 0.3s ease-in-out",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "position": "absolute",
+          "zIndex": "2",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 1104.53125,
+            "y": 425.140625,
+            "width": 263.46875,
+            "height": 49
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "21.0001px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.5px 24px",
+          "gap": "12px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.99995px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "body": [
+          {
+            "familyName": "Google Sans Flex 18pt",
+            "postScriptName": "GoogleSansFlex18pt-Regular",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "scrolledHeader": {
+        "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 84
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+        "borderWidth": "0px 0px 1px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "30",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": []
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?Tìm kiếm nội dung",
+        "bounds": {
+          "x": 450,
+          "y": 380.515625,
+          "width": 540,
+          "height": 138.953125
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "15px",
+        "boxShadow": "rgba(0, 0, 0, 0.2) 0px 18px 60px 0px",
+        "padding": "30px 36px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 486,
+          "y": 410.5,
+          "width": 468,
+          "height": 17.984375
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "13.5px",
+        "fontWeight": "700",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 528,
+          "y": 456.484375,
+          "width": 377.5,
+          "height": 19.984375
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "13.5px",
+        "fontWeight": "400",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    },
+    {
+      "name": "kova",
+      "viewportName": "tablet",
+      "width": 768,
+      "height": 1024,
+      "url": "https://kovapaint.com.vn/",
+      "normal": {
+        "header": {
+          "text": "VN\n\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t                                    E",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 107.5
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "18.432px",
+          "fontWeight": "400",
+          "lineHeight": "18.432px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+          "borderWidth": "0px 0px 2px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "15.3599px 15px 15.3599px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "100",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Giới thiệu",
+          "bounds": {
+            "x": -744.96875,
+            "y": 147.4375,
+            "width": 114.015625,
+            "height": 38.375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "19.2001px",
+          "fontWeight": "400",
+          "lineHeight": "23.0401px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "921.6px",
+          "boxShadow": "none",
+          "padding": "7.68006px 15.3599px",
+          "gap": "normal",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 626.296875,
+            "y": 31.625,
+            "width": 46.078125,
+            "height": 46.078125
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "19.2001px",
+          "fontWeight": "400",
+          "lineHeight": "19.2001px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 687.734375,
+            "y": 31.625,
+            "width": 46.078125,
+            "height": 46.078125
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "19.2001px",
+          "fontWeight": "400",
+          "lineHeight": "19.2001px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(152, 23, 26)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0.959939px 0.959939px 0px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "SẢN PHẨM NỔI BẬT",
+          "bounds": {
+            "x": 50.09375,
+            "y": 3096.75,
+            "width": 652.8125,
+            "height": 42.5625
+          },
+          "fontFamily": "\"Beautique Display\", sans-serif",
+          "fontSize": "36.4801px",
+          "fontWeight": "400",
+          "lineHeight": "42.5602px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out",
+          "transform": "matrix(1, 0, 0, 1, 0, 100)",
+          "opacity": "0",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 527.75,
+            "y": 7429.78125,
+            "width": 175.15625,
+            "height": 61.4375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "19.2001px",
+          "fontWeight": "700",
+          "lineHeight": "26.8801px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "921.6px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "17.28px 30.7201px",
+          "gap": "15.3599px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-3.83994px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 535.25,
+            "y": 771.265625,
+            "width": 175.15625,
+            "height": 61.4375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "19.2001px",
+          "fontWeight": "700",
+          "lineHeight": "26.8801px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "921.6px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "17.28px 30.7201px",
+          "gap": "15.3599px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-3.83994px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "body": [
+          {
+            "familyName": "Google Sans Flex 18pt",
+            "postScriptName": "GoogleSansFlex18pt-Regular",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "scrolledHeader": {
+        "text": "VN\n\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t                                    E",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 107.5
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "18.432px",
+        "fontWeight": "400",
+        "lineHeight": "18.432px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+        "borderWidth": "0px 0px 2px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "15.3599px 0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "100",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "fade-right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.1s, transform 1.3s ease-in-out 0.1s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.3s, transform 1.3s ease-in-out 0.3s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": [
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 5000,
+              "waitForTransition": true,
+              "disableOnInteraction": false,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false,
+              "disabledOnInteraction": false
+            },
+            "speed": 1500,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 3000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 4000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          }
+        ]
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 38.40625,
+          "y": 435.140625,
+          "width": 691.1875,
+          "height": 153.703125
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "18.432px",
+        "fontWeight": "400",
+        "lineHeight": "18.432px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "opacity 0.35s, transform 0.35s, -webkit-transform 0.35s",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "relative",
+        "zIndex": "1",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 61.4375,
+          "y": 462.015625,
+          "width": 645.125,
+          "height": 23.03125
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "17.28px",
+        "fontWeight": "600",
+        "lineHeight": "23.0399px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 111.421875,
+          "y": 520.578125,
+          "width": 533.640625,
+          "height": 25.03125
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "17.28px",
+        "fontWeight": "400",
+        "lineHeight": "23.0399px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menuClosed": {
+        "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+        "bounds": {
+          "x": -768,
+          "y": 0,
+          "width": 614.390625,
+          "height": 1024
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "18.432px",
+        "fontWeight": "400",
+        "lineHeight": "18.432px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "0.3s ease-in-out",
+        "transform": "none",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "102",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menu": {
+        "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 614.390625,
+          "height": 1024
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "18.432px",
+        "fontWeight": "400",
+        "lineHeight": "18.432px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "0.3s ease-in-out",
+        "transform": "none",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "102",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    },
+    {
+      "name": "minolux",
+      "viewportName": "tablet",
+      "width": 768,
+      "height": 1024,
+      "url": "http://127.0.0.1:4173/",
+      "normal": {
+        "header": {
+          "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 82
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+          "borderWidth": "0px 0px 1px",
+          "borderRadius": "0px",
+          "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "30",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Về MINOLUX",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "19.2001px",
+          "fontWeight": "400",
+          "lineHeight": "26.8801px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "none",
+          "padding": "7.68006px 15.3599px",
+          "gap": "normal",
+          "transition": "color 0.3s ease-in-out, background 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 613.265625,
+            "y": 22.5,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 701.265625,
+            "y": 22.5,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(152, 23, 26)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "Một khoảng xanh để thở",
+          "bounds": {
+            "x": 30.71875,
+            "y": 1655.5780029296875,
+            "width": 488.65625,
+            "height": 42.5625
+          },
+          "fontFamily": "\"Beautique Display\", Georgia, serif",
+          "fontSize": "36.4801px",
+          "fontWeight": "400",
+          "lineHeight": "42.5602px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 406.171875,
+            "y": 7378.65625,
+            "width": 331.09375,
+            "height": 61.4375
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "19.2001px",
+          "fontWeight": "700",
+          "lineHeight": "26.8801px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "17.28px 30.7201px",
+          "gap": "15.3599px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-3.83994px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 406.171875,
+            "y": 481.65625,
+            "width": 331.09375,
+            "height": 61.4375
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "19.2001px",
+          "fontWeight": "700",
+          "lineHeight": "26.8801px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "17.28px 30.7201px",
+          "gap": "15.3599px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-3.83994px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "body": []
+      },
+      "scrolledHeader": {
+        "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 82
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+        "borderWidth": "0px 0px 1px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "30",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": []
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?Tìm kiếm nội dung",
+        "bounds": {
+          "x": 38.40625,
+          "y": 435.140625,
+          "width": 691.1875,
+          "height": 153.703125
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "19.2001px",
+        "boxShadow": "rgba(0, 0, 0, 0.2) 0px 18px 60px 0px",
+        "padding": "26.8799px 23.04px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 61.4375,
+          "y": 462.015625,
+          "width": 645.125,
+          "height": 23.03125
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "17.28px",
+        "fontWeight": "700",
+        "lineHeight": "23.0399px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 110.140625,
+          "y": 520.578125,
+          "width": 534.921875,
+          "height": 25.03125
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "17.28px",
+        "fontWeight": "400",
+        "lineHeight": "23.0399px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menuClosed": null,
+      "menu": {
+        "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 614.390625,
+          "height": 1024
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    },
+    {
+      "name": "kova",
+      "viewportName": "mobile",
+      "width": 390,
+      "height": 844,
+      "url": "https://kovapaint.com.vn/",
+      "normal": {
+        "header": {
+          "text": "VN\n\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t                                    E",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 82.34375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.04px",
+          "fontWeight": "400",
+          "lineHeight": "14.04px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+          "borderWidth": "0px 0px 2px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "11.7px 15px 11.7px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "100",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Giới thiệu",
+          "bounds": {
+            "x": -372.453125,
+            "y": 112.3125,
+            "width": 86.796875,
+            "height": 29.234375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.625px",
+          "fontWeight": "400",
+          "lineHeight": "17.5501px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "702px",
+          "boxShadow": "none",
+          "padding": "5.85005px 11.7px",
+          "gap": "normal",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 278.5,
+            "y": 24.078125,
+            "width": 35.09375,
+            "height": 35.09375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.625px",
+          "fontWeight": "400",
+          "lineHeight": "14.625px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 325.28125,
+            "y": 24.078125,
+            "width": 35.09375,
+            "height": 35.09375
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.625px",
+          "fontWeight": "400",
+          "lineHeight": "14.625px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(152, 23, 26)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "borderRadius": "999999px",
+          "boxShadow": "none",
+          "padding": "0.731203px 0.731203px 0px 0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "SẢN PHẨM NỔI BẬT",
+          "bounds": {
+            "x": 14.625,
+            "y": 2154.921875,
+            "width": 345.75,
+            "height": 32.40625
+          },
+          "fontFamily": "\"Beautique Display\", sans-serif",
+          "fontSize": "27.7875px",
+          "fontWeight": "400",
+          "lineHeight": "32.4189px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out",
+          "transform": "matrix(1, 0, 0, 1, 0, 100)",
+          "opacity": "0",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 14.625,
+            "y": 5445.03125,
+            "width": 345.75,
+            "height": 46.796875
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.625px",
+          "fontWeight": "700",
+          "lineHeight": "20.4751px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "702px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.1625px 23.4px",
+          "gap": "11.7px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.92495px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "button": {
+          "text": "ĐĂNG KÝ",
+          "bounds": {
+            "x": 18.53125,
+            "y": 797.609375,
+            "width": 352.9375,
+            "height": 46.796875
+          },
+          "fontFamily": "\"Google Sans Flex\"",
+          "fontSize": "14.625px",
+          "fontWeight": "700",
+          "lineHeight": "20.4751px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "702px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.1625px 23.4px",
+          "gap": "11.7px",
+          "transition": "0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.92495px",
+            "transition": "0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ],
+        "body": [
+          {
+            "familyName": "Google Sans Flex 18pt",
+            "postScriptName": "GoogleSansFlex18pt-Regular",
+            "isCustomFont": true,
+            "glyphCount": 10
+          }
+        ]
+      },
+      "scrolledHeader": {
+        "text": "VN\n\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t                                    E",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 82.34375
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.04px",
+        "fontWeight": "400",
+        "lineHeight": "14.04px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+        "borderWidth": "0px 0px 2px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "11.7px 0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "100",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "fade-right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.1s, transform 1.3s ease-in-out 0.1s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.2s, transform 1.3s ease-in-out 0.2s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out 0.3s, transform 1.3s ease-in-out 0.3s"
+          },
+          {
+            "type": "fade-up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": [
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 5000,
+              "waitForTransition": true,
+              "disableOnInteraction": false,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false,
+              "disabledOnInteraction": false
+            },
+            "speed": 1500,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 3000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          },
+          {
+            "autoplay": {
+              "enabled": true,
+              "delay": 4000,
+              "waitForTransition": true,
+              "disableOnInteraction": true,
+              "stopOnLastSlide": false,
+              "reverseDirection": false,
+              "pauseOnMouseEnter": false
+            },
+            "speed": 1000,
+            "effect": "slide"
+          }
+        ]
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 17.546875,
+          "y": 362.421875,
+          "width": 354.90625,
+          "height": 119.140625
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.04px",
+        "fontWeight": "400",
+        "lineHeight": "14.04px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "opacity 0.35s, transform 0.35s, -webkit-transform 0.35s",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "relative",
+        "zIndex": "1",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 35.09375,
+          "y": 382.890625,
+          "width": 319.8125,
+          "height": 18.65625
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "18.6666px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 73.65625,
+          "y": 428.296875,
+          "width": 233.9375,
+          "height": 20.65625
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "18.6666px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menuClosed": {
+        "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+        "bounds": {
+          "x": -390,
+          "y": 0,
+          "width": 312,
+          "height": 844
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.04px",
+        "fontWeight": "400",
+        "lineHeight": "14.04px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "0.3s ease-in-out",
+        "transform": "none",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "102",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menu": {
+        "text": "Giới thiệu\nSản phẩm\n\n\tChất chống thấm\n\tSơn ngoại thất\n\tSơn nội thất\n\tS",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 312,
+          "height": 844
+        },
+        "fontFamily": "\"Google Sans Flex\"",
+        "fontSize": "14.04px",
+        "fontWeight": "400",
+        "lineHeight": "14.04px",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "0.3s ease-in-out",
+        "transform": "none",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "102",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    },
+    {
+      "name": "minolux",
+      "viewportName": "mobile",
+      "width": 390,
+      "height": 844,
+      "url": "http://127.0.0.1:4173/",
+      "normal": {
+        "header": {
+          "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 82
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+          "borderWidth": "0px 0px 1px",
+          "borderRadius": "0px",
+          "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "sticky",
+          "zIndex": "30",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "navigation": {
+          "text": "Về MINOLUX",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14.625px",
+          "fontWeight": "400",
+          "lineHeight": "20.4751px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "none",
+          "padding": "5.85005px 11.7px",
+          "gap": "normal",
+          "transition": "color 0.3s ease-in-out, background 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "searchToggle": {
+          "text": "",
+          "bounds": {
+            "x": 298.390625,
+            "y": 22.5,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgb(242, 242, 242)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "menuToggle": {
+          "text": "",
+          "bounds": {
+            "x": 338.390625,
+            "y": 22.5,
+            "width": 36,
+            "height": 36
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(152, 23, 26)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "borderRadius": "50%",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "heading": {
+          "text": "Một khoảng xanh để thở",
+          "bounds": {
+            "x": 19.5,
+            "y": 1830.5972900390625,
+            "width": 351,
+            "height": 32.40625
+          },
+          "fontFamily": "\"Beautique Display\", Georgia, serif",
+          "fontSize": "27.7875px",
+          "fontWeight": "400",
+          "lineHeight": "32.4189px",
+          "letterSpacing": "normal",
+          "color": "rgb(25, 25, 25)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "borderColor": "rgb(25, 25, 25)",
+          "borderWidth": "0px",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "padding": "0px",
+          "gap": "normal",
+          "transition": "all",
+          "transform": "none",
+          "opacity": "1",
+          "position": "static",
+          "zIndex": "auto",
+          "before": {
+            "content": "none",
+            "opacity": "1",
+            "background": "none",
+            "inset": "auto",
+            "transition": "all"
+          }
+        },
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 19.5,
+            "y": 9267.8125,
+            "width": 257.359375,
+            "height": 48.3125
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14.625px",
+          "fontWeight": "700",
+          "lineHeight": "20.4751px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.1625px 23.4px",
+          "gap": "11.7px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.92495px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "hover": {
+        "button": {
+          "text": "KẾT NỐI CÙNG MINOLUX",
+          "bounds": {
+            "x": 19.5,
+            "y": 397.8125,
+            "width": 257.359375,
+            "height": 48.3125
+          },
+          "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+          "fontSize": "14.625px",
+          "fontWeight": "700",
+          "lineHeight": "20.4751px",
+          "letterSpacing": "normal",
+          "color": "rgb(152, 23, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127))",
+          "borderColor": "rgb(152, 23, 26)",
+          "borderWidth": "0px",
+          "borderRadius": "999px",
+          "boxShadow": "rgba(0, 0, 0, 0.08) 0px 4px 32px 0px",
+          "padding": "13.1625px 23.4px",
+          "gap": "11.7px",
+          "transition": "background 0.3s ease-in-out, color 0.3s ease-in-out, border-color 0.3s ease-in-out",
+          "transform": "none",
+          "opacity": "1",
+          "position": "relative",
+          "zIndex": "auto",
+          "before": {
+            "content": "\"\"",
+            "opacity": "0",
+            "background": "linear-gradient(67deg, rgba(243, 210, 106, 0.953), rgba(251, 246, 214, 0.984) 40.05%, rgba(208, 168, 75, 0.816) 75.29%, rgba(243, 210, 106, 0.953))",
+            "inset": "-2.92495px",
+            "transition": "opacity 0.3s ease-in-out"
+          }
+        }
+      },
+      "fonts": {
+        "heading": [
+          {
+            "familyName": "Beautique Display",
+            "postScriptName": "BeautiqueDisplay-Regular",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "body": []
+      },
+      "scrolledHeader": {
+        "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 82
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25) rgb(25, 25, 25) rgb(243, 210, 106)",
+        "borderWidth": "0px 0px 1px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.01) 0px 2px 12px 0px",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "sticky",
+        "zIndex": "30",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "motion": {
+        "reveals": [
+          {
+            "type": "right",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          },
+          {
+            "type": "up",
+            "transition": "opacity 1.3s ease-in-out, transform 1.3s ease-in-out"
+          }
+        ],
+        "sliders": []
+      },
+      "search": {
+        "text": "Bạn đang tìm kiếm điều gì?Tìm kiếm nội dung",
+        "bounds": {
+          "x": 17.546875,
+          "y": 362.421875,
+          "width": 354.890625,
+          "height": 119.140625
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "14.625px",
+        "boxShadow": "rgba(0, 0, 0, 0.2) 0px 18px 60px 0px",
+        "padding": "20.475px 17.55px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchLabel": {
+        "text": "Bạn đang tìm kiếm điều gì?",
+        "bounds": {
+          "x": 35.09375,
+          "y": 382.890625,
+          "width": 319.796875,
+          "height": 18.65625
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "18.6666px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "searchInput": {
+        "text": "",
+        "bounds": {
+          "x": 76.484375,
+          "y": 426.96875,
+          "width": 231.09375,
+          "height": 23.328125
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "21.3333px",
+        "letterSpacing": "normal",
+        "color": "rgb(152, 23, 26)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(152, 23, 26)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "1px 2px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "none",
+        "opacity": "1",
+        "position": "static",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      },
+      "menuClosed": null,
+      "menu": {
+        "text": "MINOLUXSƠN & SẮC MÀU KIẾN TRÚCVề MINOLUXSản phẩmSơn đáSơn thể thaoCâu ",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 312,
+          "height": 844
+        },
+        "fontFamily": "\"Google Sans Flex\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "color": "rgb(25, 25, 25)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(25, 25, 25)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "padding": "0px",
+        "gap": "normal",
+        "transition": "all",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "position": "fixed",
+        "zIndex": "auto",
+        "before": {
+          "content": "none",
+          "opacity": "1",
+          "background": "none",
+          "inset": "auto",
+          "transition": "all"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "font": "Google_Sans_Flex-normal-400.woff",
+    "remote": "66b426140c8bd75450d772c035a1c2671f66cef12bff229b2ba1fc02a7518594",
+    "local": "66b426140c8bd75450d772c035a1c2671f66cef12bff229b2ba1fc02a7518594",
+    "identical": true
+  },
+  {
+    "font": "Google_Sans_Flex-normal-500.woff",
+    "remote": "e1dac77aed5b994120c82126f50da9320958fb85f004b8b7d58316d56ff4dd21",
+    "local": "e1dac77aed5b994120c82126f50da9320958fb85f004b8b7d58316d56ff4dd21",
+    "identical": true
+  },
+  {
+    "font": "Google_Sans_Flex-normal-700.woff",
+    "remote": "e869235e88eb2ebd9a657676e36a3414861ce482585b73e102116b0656567af7",
+    "local": "e869235e88eb2ebd9a657676e36a3414861ce482585b73e102116b0656567af7",
+    "identical": true
+  },
+  {
+    "font": "BeautiqueDisplay-Regular.woff2",
+    "remote": "6bf3f4032b3462508264716debe306d87df0897a9128b18640e2cbfb98ad5db4",
+    "local": "6bf3f4032b3462508264716debe306d87df0897a9128b18640e2cbfb98ad5db4",
+    "identical": true
+  },
+  {
+    "font": "BeautiqueDisplay-Medium.woff2",
+    "remote": "8131eaad842747689d87b89df6708385316427b6af9dd6d14776197f961573a4",
+    "local": "8131eaad842747689d87b89df6708385316427b6af9dd6d14776197f961573a4",
+    "identical": true
+  },
+  {
+    "font": "BeautiqueDisplay-Bold.woff2",
+    "remote": "255578f1a2f5b606665d1a9ceaeee8139da27ca2fcad2420ab56fd31816deae7",
+    "local": "255578f1a2f5b606665d1a9ceaeee8139da27ca2fcad2420ab56fd31816deae7",
+    "identical": true
+  }
+]

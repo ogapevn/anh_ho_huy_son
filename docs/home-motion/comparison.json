@@ -1,0 +1,40 @@
+{
+  "comparedAt": "2026-12-24T09:15:18.731Z",
+  "method": "Pause real browser CSS transitions and sample fixed currentTime values; normalize distance to retain the supplied content layout. Tolerance 0.0001 for normalized floating-point transforms.",
+  "comparisons": [
+    {
+      "viewport": "desktop",
+      "sampledFrameCount": 10,
+      "maxTrackProgressError": 0.000002231591131107713,
+      "maxItemTransformError": 1.432436587400776e-7,
+      "maxScaleError": 0,
+      "maxRevealError": 0,
+      "maxHoverError": 0,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "viewport": "tablet",
+      "sampledFrameCount": 10,
+      "maxTrackProgressError": 0.0000024932798317056637,
+      "maxItemTransformError": 9.193864959899933e-7,
+      "maxScaleError": 0,
+      "maxRevealError": 0,
+      "maxHoverError": 0,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile",
+      "sampledFrameCount": 10,
+      "maxTrackProgressError": 0.000001047209328697285,
+      "maxItemTransformError": 4.2542169623183135e-7,
+      "maxScaleError": 0,
+      "maxRevealError": 0,
+      "maxHoverError": 0,
+      "failures": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

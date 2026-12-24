@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bảng màu | MINOLUX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- Mobile TopNavBar (Compact) -->
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full max-w-[390px] mx-auto px-space-sm py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">MINOLUX</a>
+<div class="flex items-center gap-space-sm">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+<button aria-label="Mở menu" class="p-1 text-on-surface hover:text-secondary transition-colors duration-200" id="mobileMenuBtn" type="button">
+<span class="material-symbols-outlined text-[22px]">menu</span>
+</button>
+</div>
+</div>
+<!-- Collapsible Mobile Menu -->
+<nav class="hidden bg-surface-container-low border-t border-outline-variant px-space-sm py-space-md" id="mobileMenu">
+<ul class="flex flex-col gap-space-sm">
+<li><a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a></li>
+<li><a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a></li>
+<li><a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a></li>
+<li><a class="inline-block text-label-lg font-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1" href="#">Tiện ích</a></li>
+<li><a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a></li>
+</ul>
+</nav>
+</header>
+<!-- Main Content Canvas (390px Mobile Container) -->
+<main class="w-full max-w-[390px] mx-auto px-space-sm pt-space-md pb-28">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-space-md">
+<ol class="flex items-center gap-1.5 text-label-sm font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li class="text-on-surface">Bảng màu</li>
+</ol>
+</nav>
+<!-- Editorial Header -->
+<section class="mb-space-md">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-space-xs">
+        Khám phá sắc màu MINOLUX.
+      </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Những gam màu được chắt lọc từ thổ nhưỡng, ánh sáng và kiến trúc bản địa Việt Nam, bền bỉ trước khí hậu nhiệt đới.
+      </p>
+</section>
+<!-- Search & Filter Bar -->
+<section class="mb-space-md">
+<div class="flex items-end gap-space-sm">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-0 bottom-2 text-[18px] text-outline">search</span>
+<input class="w-full pl-6 pr-2 py-1.5 bg-transparent border-0 border-b border-outline focus:border-on-surface focus:ring-0 text-body-sm font-body-sm text-on-surface placeholder:text-outline rounded-none transition-colors duration-200" id="searchInput" placeholder="Tìm theo tên hoặc mã màu..." type="text"/>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 border border-on-surface text-label-lg font-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200 rounded-none shrink-0" id="toggleFilterBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Bộ lọc</span>
+</button>
+</div>
+<!-- Collapsible Filter Panel -->
+<div class="hidden mt-space-sm p-space-sm bg-surface-container-low border border-outline-variant" id="filterPanel">
+<!-- Nhóm màu -->
+<div class="mb-space-sm">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-space-xs">Nhóm màu</p>
+<div class="flex flex-wrap gap-1.5" id="groupFilters">
+<button class="filter-chip active-chip px-2.5 py-1 border border-primary bg-primary text-on-primary text-label-sm font-label-sm rounded-none transition-colors duration-200" data-group="all" type="button">Tất cả</button>
+<button class="filter-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-group="Trung tính" type="button">Trung tính</button>
+<button class="filter-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-group="Đất &amp; Gốm" type="button">Đất &amp; Gốm</button>
+<button class="filter-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-group="Xanh rêu" type="button">Xanh rêu</button>
+<button class="filter-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-group="Lam chàm" type="button">Lam chàm</button>
+</div>
+</div>
+<!-- Bộ sưu tập cảm hứng -->
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-space-xs">Bộ sưu tập cảm hứng</p>
+<div class="flex flex-wrap gap-1.5" id="collectionFilters">
+<button class="collection-chip active-chip px-2.5 py-1 border border-primary bg-primary text-on-primary text-label-sm font-label-sm rounded-none transition-colors duration-200" data-collection="all" type="button">Tất cả</button>
+<button class="collection-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-collection="Kinh Kỳ" type="button">Kinh Kỳ</button>
+<button class="collection-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-collection="Cao Nguyên" type="button">Cao Nguyên</button>
+<button class="collection-chip px-2.5 py-1 border border-outline-variant text-on-surface-variant text-label-sm font-label-sm rounded-none hover:border-on-surface transition-colors duration-200" data-collection="Phố Cổ" type="button">Phố Cổ</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Results Count & Clear Filter -->
+<section class="flex justify-between items-center pb-space-xs mb-space-md border-b border-outline-variant">
+<span class="text-label-sm font-label-sm text-on-surface-variant" id="resultCount">Hiển thị 8 sắc màu</span>
+<button class="text-label-sm font-label-sm text-secondary border-b border-secondary pb-0.5 hover:text-on-surface hover:border-on-surface transition-colors duration-200" id="clearFilterBtn" type="button">
+        Xóa bộ lọc
+      </button>
+</section>
+<!-- 2-Column Color Swatch Grid -->
+<section class="grid grid-cols-2 gap-x-space-sm gap-y-space-md mb-space-xl" id="swatchGrid">
+<!-- Swatch items rendered via JS -->
+</section>
+<!-- Empty State -->
+<div class="hidden py-space-lg text-center border-t border-b border-outline-variant mb-space-xl" id="emptyState">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-xs">Không tìm thấy sắc màu phù hợp với bộ lọc hiện tại.</p>
+<button class="text-label-lg font-label-lg text-primary border-b border-primary pb-0.5" id="emptyResetBtn" type="button">Xem tất cả sắc màu</button>
+</div>
+<!-- Related Content -->
+<section class="pt-space-md border-t border-outline-variant">
+<p class="text-label-sm font-label-sm text-on-surface-variant mb-space-sm">Nội dung liên quan</p>
+<div class="divide-y divide-outline-variant border-b border-outline-variant">
+<a class="flex items-center justify-between py-space-sm group" href="#">
+<div>
+<span class="block text-label-sm font-label-sm text-outline mb-0.5">01 / HƯỚNG DẪN</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">Phối màu theo ánh sáng tự nhiên</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-secondary transition-colors duration-200">arrow_forward</span>
+</a>
+<a class="flex items-center justify-between py-space-sm group" href="#">
+<div>
+<span class="block text-label-sm font-label-sm text-outline mb-0.5">02 / DỊCH VỤ</span>
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">Đặt mẫu sơn thử tại nhà</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant group-hover:text-secondary transition-colors duration-200">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Compact Bottom Comparison Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-30 bg-surface-container-low border-t border-outline-variant transition-transform duration-200" id="compareBar">
+<div class="w-full max-w-[390px] mx-auto px-space-sm py-2.5 flex items-center justify-between gap-2">
+<div class="flex items-center gap-2 min-w-0">
+<div class="flex items-center gap-1.5" id="compareSwatches">
+<!-- Selected swatches injected here -->
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant truncate" id="compareText">Chọn màu để so sánh (tối đa 3)</span>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="hidden text-label-sm font-label-sm text-outline hover:text-on-surface" id="clearCompareBtn" type="button">Xóa</button>
+<button class="px-3 py-1.5 bg-primary text-on-primary text-label-sm font-label-sm disabled:bg-surface-variant disabled:text-outline rounded-none transition-colors duration-200" disabled="" id="openCompareBtn" type="button">
+          So sánh (<span id="compareCount">0</span>)
+        </button>
+</div>
+</div>
+</div>
+<!-- MINOLUX Footer -->
+<footer class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline pb-16">
+<div class="w-full max-w-[390px] mx-auto px-space-sm py-space-lg">
+<div class="mb-space-md">
+<span class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase">MINOLUX</span>
+</div>
+<ul class="grid grid-cols-2 gap-x-space-sm gap-y-space-xs mb-space-md">
+<li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Câu chuyện vùng miền</a></li>
+<li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Sắc màu &amp; không gian</a></li>
+<li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Khám phá chất liệu</a></li>
+<li><a class="text-label-sm font-label-sm text-primary dark:text-inverse-primary" href="#">Tiện ích</a></li>
+<li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Về MINOLUX</a></li>
+<li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Hệ thống chi nhánh</a></li>
+</ul>
+<p class="text-body-sm font-body-sm text-on-surface-variant border-t border-outline-variant pt-space-sm">
+        © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+      </p>
+</div>
+</footer>
+<script>
+    const colorsData = [
+      { id: "MLX-101", name: "Vôi Trắng Kinh Kỳ", hex: "#F2EFE9", group: "Trung tính", collection: "Kinh Kỳ" },
+      { id: "MLX-104", name: "Đất Nung Hội An", hex: "#B96B52", group: "Đất & Gốm", collection: "Phố Cổ" },
+      { id: "MLX-208", name: "Rêu Phong Cổ Tự", hex: "#59634E", group: "Xanh rêu", collection: "Kinh Kỳ" },
+      { id: "MLX-312", name: "Cát Vàng Ninh Thuận", hex: "#D6C3A5", group: "Trung tính", collection: "Phố Cổ" },
+      { id: "MLX-405", name: "Chàm Sapa", hex: "#435361", group: "Lam chàm", collection: "Cao Nguyên" },
+      { id: "MLX-215", name: "Lá Dứa Miền Tây", hex: "#7A846B", group: "Xanh rêu", collection: "Cao Nguyên" },
+      { id: "MLX-118", name: "Gốm Bát Tràng", hex: "#86513D", group: "Đất & Gốm", collection: "Kinh Kỳ" },
+      { id: "MLX-009", name: "Sương Sớm Đà Lạt", hex: "#DCDAD4", group: "Trung tính", collection: "Cao Nguyên" }
+    ];
+
+    let state = {
+      search: "",
+      group: "all",
+      collection: "all",
+      favorites: new Set(),
+      compare: []
+    };
+
+    const swatchGrid = document.getElementById("swatchGrid");
+    const resultCount = document.getElementById("resultCount");
+    const emptyState = document.getElementById("emptyState");
+    const searchInput = document.getElementById("searchInput");
+    const filterPanel = document.getElementById("filterPanel");
+    const toggleFilterBtn = document.getElementById("toggleFilterBtn");
+    const clearFilterBtn = document.getElementById("clearFilterBtn");
+    const emptyResetBtn = document.getElementById("emptyResetBtn");
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    const compareSwatches = document.getElementById("compareSwatches");
+    const compareText = document.getElementById("compareText");
+    const compareCount = document.getElementById("compareCount");
+    const openCompareBtn = document.getElementById("openCompareBtn");
+    const clearCompareBtn = document.getElementById("clearCompareBtn");
+
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    toggleFilterBtn.addEventListener("click", () => {
+      filterPanel.classList.toggle("hidden");
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value.trim().toLowerCase();
+      renderSwatches();
+    });
+
+    document.querySelectorAll(".filter-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-chip").forEach(b => {
+          b.classList.remove("border-primary", "bg-primary", "text-on-primary");
+          b.classList.add("border-outline-variant", "text-on-surface-variant");
+        });
+        btn.classList.remove("border-outline-variant", "text-on-surface-variant");
+        btn.classList.add("border-primary", "bg-primary", "text-on-primary");
+        state.group = btn.dataset.group;
+        renderSwatches();
+      });
+    });
+
+    document.querySelectorAll(".collection-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".collection-chip").forEach(b => {
+          b.classList.remove("border-primary", "bg-primary", "text-on-primary");
+          b.classList.add("border-outline-variant", "text-on-surface-variant");
+        });
+        btn.classList.remove("border-outline-variant", "text-on-surface-variant");
+        btn.classList.add("border-primary", "bg-primary", "text-on-primary");
+        state.collection = btn.dataset.collection;
+        renderSwatches();
+      });
+    });
+
+    function resetFilters() {
+      state.search = "";
+      state.group = "all";
+      state.collection = "all";
+      searchInput.value = "";
+      document.querySelectorAll(".filter-chip").forEach((b, i) => {
+        b.classList.toggle("border-primary", i === 0);
+        b.classList.toggle("bg-primary", i === 0);
+        b.classList.toggle("text-on-primary", i === 0);
+        b.classList.toggle("border-outline-variant", i !== 0);
+        b.classList.toggle("text-on-surface-variant", i !== 0);
+      });
+      document.querySelectorAll(".collection-chip").forEach((b, i) => {
+        b.classList.toggle("border-primary", i === 0);
+        b.classList.toggle("bg-primary", i === 0);
+        b.classList.toggle("text-on-primary", i === 0);
+        b.classList.toggle("border-outline-variant", i !== 0);
+        b.classList.toggle("text-on-surface-variant", i !== 0);
+      });
+      renderSwatches();
+    }
+
+    clearFilterBtn.addEventListener("click", resetFilters);
+    emptyResetBtn.addEventListener("click", resetFilters);
+
+    clearCompareBtn.addEventListener("click", () => {
+      state.compare = [];
+      renderCompareBar();
+      renderSwatches();
+    });
+
+    function toggleFavorite(id) {
+      if (state.favorites.has(id)) {
+        state.favorites.delete(id);
+      } else {
+        state.favorites.add(id);
+      }
+      renderSwatches();
+    }
+
+    function toggleCompare(id) {
+      const idx = state.compare.indexOf(id);
+      if (idx > -1) {
+        state.compare.splice(idx, 1);
+      } else if (state.compare.length < 3) {
+        state.compare.push(id);
+      }
+      renderCompareBar();
+      renderSwatches();
+    }
+
+    function renderCompareBar() {
+      compareCount.textContent = state.compare.length;
+      openCompareBtn.disabled = state.compare.length < 2;
+      clearCompareBtn.classList.toggle("hidden", state.compare.length === 0);
+      compareText.classList.toggle("hidden", state.compare.length > 0);
+
+      compareSwatches.innerHTML = state.compare.map(id => {
+        const item = colorsData.find(c => c.id === id);
+        return `<div class="w-6 h-6 border border-outline-variant shrink-0" style="background-color: ${item.hex};" title="${item.name}"></div>`;
+      }).join("");
+    }
+
+    function renderSwatches() {
+      const filtered = colorsData.filter(c => {
+        const matchSearch = c.name.toLowerCase().includes(state.search) || c.id.toLowerCase().includes(state.search);
+        const matchGroup = state.group === "all" || c.group === state.group;
+        const matchCollection = state.collection === "all" || c.collection === state.collection;
+        return matchSearch && matchGroup && matchCollection;
+      });
+
+      resultCount.textContent = `Hiển thị ${filtered.length} sắc màu`;
+      emptyState.classList.toggle("hidden", filtered.length > 0);
+      swatchGrid.classList.toggle("hidden", filtered.length === 0);
+
+      swatchGrid.innerHTML = filtered.map(c => {
+        const isFav = state.favorites.has(c.id);
+        const isComp = state.compare.includes(c.id);
+        return `
+          <article class="flex flex-col">
+            <div class="w-full h-28 border border-outline-variant mb-space-xs" style="background-color: ${c.hex};"></div>
+            <div class="flex items-start justify-between gap-1 mb-1">
+              <div class="min-w-0">
+                <h2 class="font-body-sm text-body-sm text-on-surface truncate">${c.name}</h2>
+                <p class="font-label-sm text-label-sm text-on-surface-variant">${c.id}</p>
+              </div>
+              <button
+                type="button"
+                onclick="toggleFavorite('${c.id}')"
+                aria-label="Lưu yêu thích ${c.name}"
+                class="p-0.5 text-on-surface-variant hover:text-secondary transition-colors duration-200 shrink-0"
+              >
+                <span class="material-symbols-outlined text-[18px]" style="${isFav ? "font-variation-settings: 'FILL' 1;" : ""}">favorite</span>
+              </button>
+            </div>
+            <button
+              type="button"
+              onclick="toggleCompare('${c.id}')"
+              class="mt-auto flex items-center gap-1.5 text-label-sm font-label-sm ${isComp ? "text-primary" : "text-on-surface-variant"} hover:text-on-surface transition-colors duration-200"
+            >
+              <span class="w-3.5 h-3.5 border ${isComp ? "border-primary bg-primary text-on-primary" : "border-on-surface"} flex items-center justify-center">
+                ${isComp ? '<span class="material-symbols-outlined text-[11px]">check</span>' : ''}
+              </span>
+              <span>So sánh</span>
+            </button>
+          </article>
+        `;
+      }).join("");
+    }
+
+    renderSwatches();
+    renderCompareBar();
+  </script>
+</body></html>

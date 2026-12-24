@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Phối màu — Bước 1: Chọn không gian | MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">MINOLUX</a>
+<nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden md:inline-block text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+<button aria-label="Mở menu" class="md:hidden text-on-surface p-1" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-7xl mx-auto px-4 md:px-margin py-space-md md:py-space-lg">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-space-md">
+<ol class="flex flex-wrap items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Mẫu nhà phối màu</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li aria-current="page" class="text-on-surface">Công cụ phối màu</li>
+</ol>
+</nav>
+<!-- Editorial Header & 3-Step Progress -->
+<section class="border-b border-outline-variant pb-space-md mb-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<div class="lg:col-span-6">
+<p class="font-label-sm text-label-sm text-secondary mb-2">CÔNG CỤ PHỐI MÀU KIẾN TRÚC</p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Chọn không gian khởi đầu
+          </h1>
+</div>
+<!-- 3-Step Progress Bar -->
+<div class="lg:col-span-6 lg:pb-1">
+<ol aria-label="Tiến trình phối màu" class="flex items-center justify-between sm:justify-end gap-3 sm:gap-6 font-label-lg text-label-lg">
+<li class="flex items-center gap-2 text-primary border-b border-primary pb-1">
+<span>1. Chọn không gian</span>
+</li>
+<li aria-hidden="true" class="w-4 sm:w-8 h-px bg-outline-variant"></li>
+<li class="flex items-center gap-2 text-outline pb-1">
+<span>2. Chọn màu</span>
+</li>
+<li aria-hidden="true" class="w-4 sm:w-8 h-px bg-outline-variant"></li>
+<li class="flex items-center gap-2 text-outline pb-1">
+<span>3. Thử phối màu</span>
+</li>
+</ol>
+</div>
+</div>
+</section>
+<!-- Filter Controls: Nội thất | Ngoại thất & Nhóm mẫu -->
+<section aria-label="Bộ lọc không gian" class="mb-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-md border-b border-outline-variant">
+<!-- Primary Toggle: Nội thất | Ngoại thất -->
+<div aria-label="Loại không gian" class="flex items-center gap-6" role="tablist">
+<button aria-selected="true" class="type-tab font-headline-sm text-headline-sm text-on-surface border-b-2 border-primary pb-1 transition-colors duration-200" data-type="interior" role="tab" type="button">
+            Nội thất
+          </button>
+<span class="text-outline-variant select-none">|</span>
+<button aria-selected="false" class="type-tab font-headline-sm text-headline-sm text-outline hover:text-on-surface pb-1 border-b-2 border-transparent transition-colors duration-200" data-type="exterior" role="tab" type="button">
+            Ngoại thất
+          </button>
+</div>
+<!-- Category Chips -->
+<div aria-label="Nhóm mẫu" class="flex flex-wrap items-center gap-2" id="category-filters" role="group">
+<!-- Populated dynamically by JS -->
+</div>
+</div>
+</section>
+<!-- Large Perspective Image Grid -->
+<section aria-label="Danh sách mẫu không gian">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-space-lg" id="space-grid">
+<!-- Card 1: Interior - Phòng khách -->
+<article aria-checked="false" class="space-card group cursor-pointer" data-category="Phòng khách" data-id="int-living-01" data-type="interior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A serene contemporary Vietnamese living room bathed in soft morning sunlight filtering through sheer linen curtains. The space features matte limewashed walls in warm ivory, a low-profile solid timber sofa with raw beige upholstery, and a handcrafted terracotta floor vase. Shot in an editorial architectural photography style with natural shadows, tactile textures, and a calm, unhurried atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzmjN0Gxayeo6ipH9kVQjBZ1eBMl6AeUomnNeGNDA18ANQbXhvUl5CPzsGz8SASEo0hxLJ4ob91Ipobbi5LPh5Di-tnWpWS7YFmyxZevpw1hz_TMOynWbI9Wf2iiZ9Ce9mdFW14irQGhYZAu3AEOslAa5I3j_LK2ZQosidRfnkIQgS-gyxGixUDdjNet6RAENnzDU98Hza9flCbxrKj9yegvAf-x4qDtxbELHP8c9e"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">PHÒNG KHÁCH · MÃ NT-01</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Không gian tiếp khách ánh sáng Bắc Bộ</h2>
+</div>
+</div>
+</article>
+<!-- Card 2: Interior - Phòng ngủ -->
+<article aria-checked="false" class="space-card group cursor-pointer" data-category="Phòng ngủ" data-id="int-bedroom-01" data-type="interior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A tranquil minimalist Vietnamese bedroom with tall wooden louvered shutters casting soft geometric light across a textured plaster wall. A low platform bed dressed in undyed organic cotton and earthy moss-toned linen sits beside a raw teak side table. Editorial architectural magazine aesthetic, warm cream and muted olive palette, flat natural lighting, deeply peaceful mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl6RKyNq5q62m7xQvOHrWeJoUBX06nqMZBlll9zRreoMyfaSQ8Hfd7JgWpnU6kz8Zua6O3oeyW4-bug4yoJb4bq-Odb0XMFWV88iv14OCX-sriM7UJlVe9NQjtyjF_v6rBRvsSt9ISYRlkK-MRz-WleFnIJOkWTIYeJO1SIurMGBh13JpoZjQqLHyupDUgvNX6YgKXj1zuGDoaEicxFEGU-SwOGW681XJLbnl4KVxS"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">PHÒNG NGỦ · MÃ NT-02</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Phòng ngủ tĩnh lặng cửa chớp gỗ</h2>
+</div>
+</div>
+</article>
+<!-- Card 3: Interior - Không gian sinh hoạt chung -->
+<article aria-checked="false" class="space-card group cursor-pointer" data-category="Không gian sinh hoạt chung" data-id="int-common-01" data-type="interior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="An open-plan Vietnamese family dining and communal living space featuring a long solid oak dining table, woven rattan chairs, and expansive matte plaster walls. Warm afternoon light enters from an adjacent courtyard garden, highlighting the tactile grain of timber and stone. Editorial interior photography, warm cream and terracotta accents, refined and honest materiality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWeaGxANjvBphn2WZEG-l-BqT1kdyQJGDE8Xy42nD0tHSBBs3FrELfnqzBxYg_h4BjTF5teQ2Pd4e-hGayuRCAkp4z4irchfOBAetRaIl8FOV7yPh-dpxM0SLAghjbF5-ijIKA5FCeJZJTpxHvW-7VOINU7CV1tti5lkvpwgKEOOvJOd6wWa6mrhp8gpcnB6PaJtfcIQgyCML9nJgVDbzyRapt_PoMo7qOfZV91lUV"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">KHÔNG GIAN SINH HOẠT CHUNG · MÃ NT-03</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Bếp và phòng ăn kết nối sân trong</h2>
+</div>
+</div>
+</article>
+<!-- Card 4: Interior - Phòng khách -->
+<article aria-checked="false" class="space-card group cursor-pointer" data-category="Phòng khách" data-id="int-living-02" data-type="interior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A high-ceilinged contemporary Vietnamese townhouse living room with a recessed reading alcove, raw concrete and limewash wall surfaces, and warm timber ceiling beams. Soft diffused daylight illuminates a minimalist ceramic sculpture and neutral linen seating. Architectural digest style photography, muted natural tones, calm and contemplative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTd4zG9YsLtnL6DDix7zIP_hE-QXt2BS8ABkFASnwSYKz6VWZXEL5nSIPXCYPFzC9y6apMjjEWQF7MMhYQ-cpvGzgYg0bG1-BmVIAeji5oslEFd7ZK0TnAwXMQFtACcVgKE-p-jf5_y2AYlzUpe_VpCZUS38MtopKqOAC9UKSQle6fDRWxYKUPGqMgdxpSy6d51A2ZONDbZRbaQJDmPBGdpRxpqovoii0eE8StuRf0"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">PHÒNG KHÁCH · MÃ NT-04</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Phòng khách thông tầng trần gỗ</h2>
+</div>
+</div>
+</article>
+<!-- Card 5: Exterior - Nhà ống (hidden initially) -->
+<article aria-checked="false" class="space-card group cursor-pointer hidden" data-category="Nhà ống" data-id="ext-townhouse-01" data-type="exterior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A modern Vietnamese narrow townhouse facade featuring clean geometric lines, breeze-block ventilation screens, and warm matte mineral-painted exterior walls. Lush tropical greenery cascades from recessed concrete planter boxes under soft overcast daylight. Editorial architectural photography, warm cream and olive-grey palette, understated urban elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6WdPbs0xdqK6F61MYJQbnMUydY_RUDhwFOin2kVkscUxfWURUelZy5NPpm_DsgE9q1Epu0tJheCKhY3GRqj2Ko7z-eDnWM42jOML8nC7bg_UKLtOwd84S1eHVlNtKDDqgTk6CjCFfwJuaLvXP5vi9I84Gz5RA9Ve7g6RZ463fSUCGiZHe_Ph0nobg5-_s9ke9Pa4WtgPLH5K8tHzL5pNSCSwQ9ke-T3m-jZpBGxmx"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">NHÀ ỐNG · MÃ NG-01</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Mặt tiền nhà phố lam gió &amp; cây xanh</h2>
+</div>
+</div>
+</article>
+<!-- Card 6: Exterior - Nhà vườn (hidden initially) -->
+<article aria-checked="false" class="space-card group cursor-pointer hidden" data-category="Nhà vườn" data-id="ext-garden-01" data-type="exterior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A single-story contemporary Vietnamese garden house with a wide overhanging terracotta-tiled roof, deep shaded veranda, and textured warm-cream exterior walls. Surrounded by mature tropical foliage and stepping stones in natural stone. Golden hour sunlight, editorial architectural magazine style, serene and grounded." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX5v4kggzIXvuDDIEqrJcsmHq780KeyISmA-dBkEohywkld2YAFs8jqA-CbgtW22_dELJKEnd5KskqjQeWAouxj7mmlu9aSko67iCvzvKLxNa3BXntCtTkFwz1dPHdGSZ3-W0m7AhsZ27Jleqhg9xgrM-IzkZm3kAXwGUymEdaO4MveMJX5D6NHupMza3VsjYFwJX6-E9RSY0XsRwlTqQfSRzcylfG--f55X64pm_j"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">NHÀ VƯỜN · MÃ NG-02</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Nhà vườn mái ngói hiên rộng</h2>
+</div>
+</div>
+</article>
+<!-- Card 7: Exterior - Biệt thự (hidden initially) -->
+<article aria-checked="false" class="space-card group cursor-pointer hidden" data-category="Biệt thự" data-id="ext-villa-01" data-type="exterior" role="radio" tabindex="0">
+<div class="relative overflow-hidden bg-surface-container-low border border-outline-variant transition-colors duration-200 card-frame">
+<img class="w-full aspect-[4/3] object-cover block" data-alt="A refined tropical modernist villa in Vietnam with expansive cantilevered terraces, natural stone plinths, and matte earthy-toned stucco facades. Framed by tranquil reflecting water and native bamboo under clear soft morning light. Editorial architectural photography, restrained luxury, tactile and timeless." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-TTKwyQoEhH0aUcEh4qi-S39nJt8fvtxIJfuaEv6dDC2p27NjfIs-zCQYeEkZUHgtDP5ejWTuvmtFtKVk4_Q3FF4VFYHEysbuyORwQl3ZuCpJI2WSh_ZpAVJNj-NE_GVrrxAUN8I7TNnj_dA9WjICUTmZ9H_cFAo-EeYNUTtgq_q7x521A8r-WT7vRZXUkrQy7YcmldYPywSSBsdLyrTGwEaVcvNwr05ut2lLMPj1"/>
+<div class="selected-badge hidden absolute top-3 right-3 w-8 h-8 bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-baseline justify-between gap-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">BIỆT THỰ · MÃ NG-03</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-1">Biệt thự nhiệt đới sân vườn</h2>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Action Bar & Disclaimer -->
+<section class="mt-space-lg pt-space-md border-t border-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-6">
+<button class="px-space-md py-3 font-label-lg text-label-lg bg-primary text-on-primary opacity-40 cursor-not-allowed transition-colors duration-200 flex items-center gap-2" disabled="" id="continue-btn" type="button">
+<span>Tiếp tục chọn màu</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<a class="font-label-lg text-label-lg text-on-surface-variant border-b border-outline-variant pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">
+          Quay lại thư viện
+        </a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md md:text-right">
+        Phối màu mang tính minh họa. Màu và hiệu ứng thực tế phụ thuộc ánh sáng, bề mặt và vật liệu hoàn thiện.
+      </p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-space-xl">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md pb-space-md border-b border-outline-variant dark:border-outline">
+<span class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase">MINOLUX</span>
+<nav aria-label="Liên kết chân trang" class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-sm font-label-sm text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-space-md">
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant">
+          © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    (function () {
+      const categoriesByType = {
+        interior: ['Tất cả', 'Phòng khách', 'Phòng ngủ', 'Không gian sinh hoạt chung'],
+        exterior: ['Tất cả', 'Nhà ống', 'Nhà vườn', 'Biệt thự']
+      };
+
+      let currentType = 'interior';
+      let currentCategory = 'Tất cả';
+      let selectedSpaceId = null;
+
+      const typeTabs = document.querySelectorAll('.type-tab');
+      const categoryContainer = document.getElementById('category-filters');
+      const cards = document.querySelectorAll('.space-card');
+      const continueBtn = document.getElementById('continue-btn');
+
+      function renderCategories() {
+        const cats = categoriesByType[currentType];
+        categoryContainer.innerHTML = '';
+        cats.forEach((cat) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const isActive = cat === currentCategory;
+          btn.textContent = cat;
+          btn.className = isActive
+            ? 'px-3 py-1.5 font-label-sm text-label-sm border border-primary-container bg-primary-container text-on-primary-container transition-colors duration-200'
+            : 'px-3 py-1.5 font-label-sm text-label-sm border border-outline-variant text-on-surface-variant hover:border-primary hover:text-on-surface transition-colors duration-200';
+          btn.addEventListener('click', () => {
+            currentCategory = cat;
+            renderCategories();
+            filterCards();
+          });
+          categoryContainer.appendChild(btn);
+        });
+      }
+
+      function filterCards() {
+        cards.forEach((card) => {
+          const matchesType = card.dataset.type === currentType;
+          const matchesCat = currentCategory === 'Tất cả' || card.dataset.category === currentCategory;
+          if (matchesType && matchesCat) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+
+      function updateSelectionUI() {
+        cards.forEach((card) => {
+          const frame = card.querySelector('.card-frame');
+          const badge = card.querySelector('.selected-badge');
+          const isSelected = card.dataset.id === selectedSpaceId;
+          card.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+          if (isSelected) {
+            frame.classList.remove('border-outline-variant');
+            frame.classList.add('border-primary', 'ring-1', 'ring-primary');
+            badge.classList.remove('hidden');
+          } else {
+            frame.classList.remove('border-primary', 'ring-1', 'ring-primary');
+            frame.classList.add('border-outline-variant');
+            badge.classList.add('hidden');
+          }
+        });
+
+        if (selectedSpaceId) {
+          continueBtn.disabled = false;
+          continueBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+          continueBtn.classList.add('hover:bg-primary-container', 'cursor-pointer');
+        } else {
+          continueBtn.disabled = true;
+          continueBtn.classList.add('opacity-40', 'cursor-not-allowed');
+          continueBtn.classList.remove('hover:bg-primary-container', 'cursor-pointer');
+        }
+      }
+
+      typeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          currentType = tab.dataset.type;
+          currentCategory = 'Tất cả';
+          typeTabs.forEach((t) => {
+            const active = t.dataset.type === currentType;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active) {
+              t.classList.remove('text-outline', 'border-transparent');
+              t.classList.add('text-on-surface', 'border-primary');
+            } else {
+              t.classList.remove('text-on-surface', 'border-primary');
+              t.classList.add('text-outline', 'border-transparent');
+            }
+          });
+          renderCategories();
+          filterCards();
+        });
+      });
+
+      cards.forEach((card) => {
+        const selectCard = () => {
+          selectedSpaceId = card.dataset.id;
+          updateSelectionUI();
+        };
+        card.addEventListener('click', selectCard);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectCard();
+          }
+        });
+      });
+
+      renderCategories();
+      filterCards();
+    })();
+  </script>
+</body></html>

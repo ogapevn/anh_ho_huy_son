@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TÊN THƯƠNG HIỆU — Tạp chí Kiến trúc &amp; Sắc màu Đương đại</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface": "#1c1c18",
+            "surface-container-highest": "#e5e2dc",
+            "primary-fixed-dim": "#c0cab1",
+            "on-tertiary-container": "#d9dcd4",
+            "inverse-primary": "#c0cab1",
+            "outline-variant": "#c6c7bd",
+            "background": "#fcf9f3",
+            "surface-container-high": "#ebe8e2",
+            "on-tertiary-fixed-variant": "#444842",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "tertiary-container": "#5d615b",
+            "on-secondary": "#ffffff",
+            "tertiary": "#454944",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "on-tertiary": "#ffffff",
+            "primary-container": "#59634e",
+            "surface-container": "#f0eee8",
+            "secondary-fixed": "#ffdbcf",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#151e0e",
+            "inverse-surface": "#31312d",
+            "on-primary": "#ffffff",
+            "primary": "#414b38",
+            "on-tertiary-fixed": "#191d18",
+            "on-error": "#ffffff",
+            "on-secondary-fixed": "#351003",
+            "secondary-container": "#ffb9a0",
+            "surface-dim": "#dcdad4",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#dce6cc",
+            "on-background": "#1c1c18",
+            "secondary": "#86513d",
+            "surface-bright": "#fcf9f3",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "surface-variant": "#e5e2dc",
+            "on-secondary-container": "#7a4733",
+            "surface-container-low": "#f6f3ed",
+            "on-primary-fixed-variant": "#404a36",
+            "surface-tint": "#58624d",
+            "tertiary-fixed": "#e0e4dc",
+            "inverse-on-surface": "#f3f0ea",
+            "error-container": "#ffdad6",
+            "surface": "#fcf9f3",
+            "outline": "#76786f",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-xs": "0.5rem",
+            "space-lg": "3rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-xl": "5rem",
+            "margin": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": [
+              "Be Vietnam Pro"
+            ],
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "label-sm": [
+              "Be Vietnam Pro"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "body-md": [
+              "Be Vietnam Pro"
+            ],
+            "headline-md": [
+              "Playfair Display"
+            ],
+            "label-lg": [
+              "Be Vietnam Pro"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "body-sm": [
+              "Be Vietnam Pro"
+            ]
+          },
+          "fontSize": {
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.1em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-sm": [
+              "22px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "0em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "0em",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "400"
+              }
+            ],
+            "label-lg": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "letterSpacing": "0.01em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .editorial-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .editorial-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0.3);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .editorial-link:hover::after {
+      transform: scaleX(1);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TOP NAVIGATION BAR -->
+<header class="sticky top-0 z-50 w-full bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<nav aria-label="Điều hướng chính" class="flex justify-between items-center w-full px-8 max-w-7xl mx-auto py-5">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface tracking-tight font-bold" href="#">
+        TÊN THƯƠNG HIỆU
+      </a>
+<ul class="hidden md:flex items-center gap-10">
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 pb-1" href="#cau-chuyen-sac-mau">
+            Câu chuyện sắc màu
+          </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 pb-1" href="#khong-gian-song">
+            Không gian sống
+          </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 pb-1" href="#dau-an-vung-mien">
+            Dấu ấn vùng miền
+          </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200 pb-1" href="#ve-thuong-hieu">
+            Về thương hiệu
+          </a>
+</li>
+</ul>
+</nav>
+</header>
+<main>
+<!-- SECTION 1 — MỞ ĐẦU -->
+<section class="w-full pt-8 pb-space-xl px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-12 gap-gutter items-end">
+<div class="col-span-12 lg:col-span-7">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-4">TẠP CHÍ KIẾN TRÚC &amp; SẮC MÀU</p>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+            Mỗi sắc màu,<br/>một cảm giác thuộc về.
+          </h1>
+</div>
+<div class="col-span-12 lg:col-span-4 lg:col-start-9 pb-2">
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+            Khám phá những câu chuyện về màu sắc, kiến trúc và cách chúng ta tìm thấy mình trong một không gian.
+          </p>
+<div class="flex items-center justify-between border-t border-outline-variant pt-4">
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#dinh-vi">
+              Bắt đầu khám phá
+            </a>
+<a aria-label="Cuộn xuống" class="text-on-surface-variant hover:text-primary transition-colors" href="#dinh-vi">
+<span class="material-symbols-outlined text-lg">arrow_downward</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-10 w-full">
+<div class="w-full aspect-[16/9] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A serene contemporary Vietnamese living room bathed in soft morning natural light, featuring warm limewashed neutral walls, handcrafted raw timber furniture, and natural stone flooring. The architecture emphasizes quiet minimalism, open courtyard greenery visible through floor-to-ceiling wooden frames, and a calm editorial magazine aesthetic in warm cream and olive-grey tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjEnNrfnw-Zb6_ZkWYypT_a9a3xBTql_cUhQuC3gO0owctwikZrFwSkIufQGnHr6oaN9bjiHN9iCUIFpsBWqNSkwCws23u-jP9AXNE9p6PzT2D1BM6vPvWrJZ3yQaQcix5HuULn2datUtIe827sSUQt5wJ5XVLSeir5T5O8TjptP5ZuVftJzmfSyYGsVVPLXthOKVunokHO_Kw99btumBUWbR_m0vuLjJAk1ICNYhk"/>
+</div>
+<div class="flex justify-between items-center mt-space-xs border-b border-outline-variant pb-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant">00. KHỞI ĐIỂM — ÁNH SÁNG VÀ BỀ MẶT</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Không gian nhà ở đương đại tại Hội An</span>
+</div>
+</div>
+</section>
+<!-- SECTION 2 — GỢI MỞ ĐỊNH VỊ -->
+<section class="w-full bg-surface-container-low py-space-xl border-y border-outline-variant" id="dinh-vi">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-gutter items-start">
+<div class="col-span-12 lg:col-span-5">
+<span class="font-label-sm text-label-sm text-secondary block mb-4">ĐỊNH VỊ CHẤT LIỆU</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">
+              Mỗi vùng đất có một nhịp sống.<br/>Mỗi khí hậu cần một cách thấu hiểu.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+              Từ ánh sáng, độ ẩm đến những mùa nắng mưa, chúng tôi tìm hiểu điều kiện sống của từng vùng để phát triển chất liệu sơn phù hợp.
+            </p>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#dau-an-vung-mien">
+              Khám phá dấu ấn vùng miền →
+            </a>
+<div class="mt-12 w-full lg:w-4/5">
+<div class="aspect-[4/3] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Macro close-up photograph of a tactile limewashed architectural wall surface in warm stone beige, showing subtle mineral grain, matte texture, and soft raking sunlight casting gentle shadows. Editorial minimalism aesthetic with honest raw materiality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm2EcPy0sVxGVs79B5ye45LR4F_f3u8z_0DDSyPno7h2w1OAFh9SMTu7MKvdLIlMBDsi0PRYcfMLXm-jr7r6dr-jIZUfBrsjR6bjzbODuAve544Y13IWk8_k36xIM7P4F_jNteWu6OB1W99-7bq4YuIMQ4qZJJvy7YCk4QVfzHVHJosVfzYTBdczE6SVqoNLa_8q3MIQDx2gKo00ctpyXeM_zKwkgTAgJrj_ynuXjq"/>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-space-xs">
+                Bề mặt vôi khoáng mờ — Thở cùng độ ẩm tự nhiên
+              </p>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 lg:col-start-7 mt-8 lg:mt-0">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Contemporary Vietnamese tropical courtyard house framed by lush native foliage, terracotta roof tiles, and earthy neutral-toned exterior walls weathered gracefully by sun and rain. Soft overcast daylight, calm architectural photography in warm cream, moss green, and terracotta tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVSgQ6PllDvosbP54NcRg_vaGjRDYzlju_NIYzUwVwZGGydFk4q_c9QKZdsP8J85v5i5AzlAopJxTaE7ZGPehSFjMHs_YIw6PLJcZkssOGrej5wxRd2D4p3hAMTEN8DJeMKzApDsaua-rXDZHm1RoRZ6o4mlLs5Koauz5EJr87oDDzS_mxZLp0CYc2jtDm6-xt6aQ-V5rtH3wm56YIMGqbAa4hGYdMfBZqtZ-C_fRV"/>
+</div>
+<div class="flex justify-between items-baseline mt-space-xs border-b border-outline-variant pb-3">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kiến trúc thích ứng khí hậu nhiệt đới gió mùa</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">HUẾ, VIỆT NAM</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3 — MỘT SẮC MÀU, NHIỀU LIÊN TƯỞNG -->
+<section class="w-full py-space-xl max-w-7xl mx-auto px-8" id="cau-chuyen-sac-mau">
+<div class="flex flex-col md:flex-row md:items-end justify-between border-b border-outline-variant pb-6 mb-12">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-2">CÂU CHUYỆN SẮC MÀU</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Một khoảng xanh để thở</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary mt-2 md:mt-0">CHUYÊN ĐỀ NỔI BẬT</span>
+</div>
+<!-- Hierarchical Editorial Layout -->
+<div class="grid grid-cols-12 gap-gutter items-start">
+<!-- Large Main Image -->
+<div class="col-span-12 lg:col-span-7">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Atmospheric nature photograph of moss-covered river stones beside a tranquil mountain stream in northern Vietnam, surrounded by filtered forest light and cool mist. Rich organic moss green, slate grey, and earthy neutral tones, serene editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPWIgXGIIM6A5KDtys92C_NvwQj5J8daSYZlzGrWcfdrwMTFwnBfxkRlbhFAXs_CgEf57_FWpmEyuy6oKzM5lmIKafRkU6biIeSSimUpskoaB85zILJUtOCMT8xO-ODT9C0CtJwNP3IchXrMuun5NCr47FfVlawBSVIWPxnAej9A90OxF9A9CGUDj3sUQw0ws3BtoZT8U1yeUUS3YCARUrVgQ8u4DCrGxJxcxVI7UR"/>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-space-xs">
+            CẢM HỨNG TỰ NHIÊN — Rêu phong bên suối nguồn Yên Tử
+          </p>
+</div>
+<!-- Right Column: Smaller Interior Image + Swatches + Story Text -->
+<div class="col-span-12 lg:col-span-4 lg:col-start-9 flex flex-col justify-between">
+<div>
+<div class="aspect-[3/2] overflow-hidden bg-surface-container mb-8">
+<img class="w-full h-full object-cover" data-alt="Quiet Vietnamese reading room interior featuring deep moss-green matte painted walls, a low dark timber bench, and a ceramic vase with dried branches. Soft diffused afternoon light enters through a slatted wooden window, evoking stillness and tactile warmth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZUA5xNmWlJrwRrq0LiHC_tXuIKRxkR0f7diqCqAwVOeSSrMObQvQbWoakO-RmWD7Xl--HGpKYNRcrRBrrtgnDNMgv3GXzOBxlWR_CYr93a4DcZs2YkZQV44AA19Ev5NQ9DhIJuK_uXk7KpfWPXJaS5FklpiigCSkXluwSLQP6qfe0g8uX0GjlAzO3d-LgpOpgCXnypDG3UEnLQCjHePvJQoTpQDhMclO__s89HVbZ"/>
+</div>
+<!-- 3 Pigment Swatches -->
+<div class="mb-8">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-3">BẢNG SẮC ĐỘ LIÊN TƯỞNG</span>
+<div class="grid grid-cols-3 gap-4">
+<div>
+<div class="w-full h-16 bg-primary-container"></div>
+<p class="font-label-sm text-label-sm text-on-surface mt-2">XANH RÊU</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">M-04</p>
+</div>
+<div>
+<div class="w-full h-16 bg-tertiary-container"></div>
+<p class="font-label-sm text-label-sm text-on-surface mt-2">XÁM ĐÁ</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">S-12</p>
+</div>
+<div>
+<div class="w-full h-16 bg-surface-container-low border border-outline-variant"></div>
+<p class="font-label-sm text-label-sm text-on-surface mt-2">TRẮNG NGÀ</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">W-01</p>
+</div>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+              Có những sắc xanh khiến nhịp sống dường như chậm lại. Như bóng cây bên hiên, như một khoảng mát giữa ngày dài.
+            </p>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+              Đọc câu chuyện →
+            </a>
+</div>
+</div>
+</div>
+<!-- 2 Secondary Stories Below -->
+<div class="grid grid-cols-12 gap-gutter mt-space-xl pt-12 border-t border-outline-variant">
+<div class="col-span-12 md:col-span-6 grid grid-cols-12 gap-6 items-center">
+<div class="col-span-5 aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Warm terracotta and raw clay architectural wall texture illuminated by golden late-afternoon sun, paired with handcrafted ceramic vessels on a timber ledge. Tactile Vietnamese architectural minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPsGY5Oq_3LvsOIO2oiMois6dRR2YXVkq_X5556g5hrlfGi-sUW8BCuAgr0lFehnZ_LpbRoQWDlWFSgUBoNqWwKHOhK71U6l_rs9YyPARVlGqNGS3BWO7abAiNzUqk0jbq7hAb-UdDAklxkMPr5uNRhzFtkQygzAWn5C9M5ElKANWvR_ENAItaCgae0sej_bHmwUnZ50R6J11_I9RubUWqIY9r8o4Ji8G7XbF1eZaL"/>
+</div>
+<div class="col-span-7">
+<span class="font-label-sm text-label-sm text-secondary block mb-2">CÂU CHUYỆN 02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Hơi ấm của đất</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              Sắc đất nung giữ lại nắng chiều, mang cảm giác an trú vào từng bức tường gạch mộc.
+            </p>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+              Đọc tiếp →
+            </a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6 grid grid-cols-12 gap-6 items-center mt-8 md:mt-0">
+<div class="col-span-5 aspect-square overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Minimalist sunlit corridor with warm ivory limewashed walls, casting crisp geometric shadows from a wooden louver window onto a pale terrazzo floor. Calm architectural photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChUI8ZO6B05snu8rqb2QWTo5EhFfrNO_yui5v_LztPdwis_ZLDkgA9K-EBtaKsW2IMwn2mpwDMQT8tHVOvBRxzYWsSiXDT-8NlT0zNnOZpfYn1ic6OV92mZn08KCvEuX9OAS8oyxkBDs_5ciIjWO-Wczpj_3IfEN2ixBNrT8LfLZ3XrSrVDcKhE_inGUmtUzvRkinKbUrfiO7TZQkGqg2F4FP7pL1VKzJjopMwsKye"/>
+</div>
+<div class="col-span-7">
+<span class="font-label-sm text-label-sm text-secondary block mb-2">CÂU CHUYỆN 03</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Ánh sáng trên nền trắng ngà</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              Khi bề mặt tường trở thành tấm phông lặng lẽ để nắng sớm và bóng đổ tự do đối thoại.
+            </p>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+              Đọc tiếp →
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4 — KHÔNG GIAN BẠN MUỐN TRỞ VỀ -->
+<section class="w-full bg-surface-container-low py-space-xl border-t border-outline-variant" id="khong-gian-song">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-gutter mb-14">
+<div class="col-span-12 lg:col-span-6">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-3">KHÔNG GIAN SỐNG</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+              Bạn muốn trở về<br/>một không gian như thế nào?
+            </h2>
+</div>
+</div>
+<!-- Magazine Asymmetric Grid for 4 Spaces -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Space 1 -->
+<article class="col-span-12 lg:col-span-7 mb-12 lg:mb-16">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Airy Vietnamese living room opening directly onto a lush tropical garden courtyard, featuring soft sage-grey matte walls, low linen seating, and natural stone paving. Gentle morning light, editorial architecture photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_KguiydW74YaVCOxy1MHEs4og6Hny1SlEkq3CLQqqQop0UVb61tNxUln4GtxF4m_ZuxZ6FPsW7yj2RUZ3HpPKUlOM9cYnH42njbG6Tzs-hbFihxz_D9yShg-L-sV_t-UErUPe_UrUKD9-qbWM1SqFXXkcs376BclIAweVproTckgldMgvBFXOZNq4zIDho0XCd1Yyza3KXh-4nqhTt-FFXrSLHTn6LkHGXEPKpezJ"/>
+</div>
+<div class="mt-4 flex flex-col md:flex-row md:items-baseline justify-between gap-2 border-b border-outline-variant pb-4">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">PHÒNG KHÁCH</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Phòng khách mở ra khu vườn</h3>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link shrink-0" href="#">
+                Khám phá không gian →
+              </a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+              Nơi ranh giới giữa trong và ngoài mờ đi, để hương cây lá ùa vào cùng ánh sáng ban mai.
+            </p>
+</article>
+<!-- Space 2 -->
+<article class="col-span-12 lg:col-span-4 lg:col-start-9 mb-12 lg:mb-16 lg:mt-16">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Serene minimalist bedroom with warm off-white limewashed walls, natural undyed linen bedding, and a handcrafted rattan pendant lamp. Soft diffused daylight creates a restful, unhurried sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH2IV9RtIXavyEJq95Hzom991bdF25BDSmeZkPT723ZVWa4RUu8ilz-7WWRASYtw9pwWl5Xw63kjV2BKPv1NoKb4JNuSG0krjJ0-Oe66D-kD8U2qaUjeEltiy0X81Kj6uwQBQXG1rRK2mJufVbf8DW3w1dkJsJ9N8Y0AQh0eQWv2QTrX8-X0I0zHSpnbyC25RmvdO6dxSY6Smx_Jdwvm75FefL39fRktUSlJp1iTpi"/>
+</div>
+<div class="mt-4 border-b border-outline-variant pb-4">
+<span class="font-label-sm text-label-sm text-secondary block mb-1">PHÒNG NGỦ</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Phòng ngủ với sắc trắng ấm</h3>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+                Khám phá không gian →
+              </a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+              Sự tĩnh lặng dịu dàng ôm lấy giấc ngủ, không chói gắt, chỉ còn lại hơi thở nhẹ nhàng.
+            </p>
+</article>
+<!-- Space 3 -->
+<article class="col-span-12 lg:col-span-5 mb-12 lg:mb-0">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Cozy architectural reading nook painted in warm earthy terracotta-brown, furnished with a vintage wooden armchair, stacked art books, and a small brass reading lamp. Intimate, grounded, and tactile atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3DpJoOgBgtamZnn9FN_dhuxogDAN7sbPykl7d6lcLxnec456Yh2xPKG1yGVRoBoI1KT7Dv2NEjvt5tVJMLnm6l-U5gIQ-1E07SCVQZdpDWOEpw_nZMFt3AA8mGNbte7_x_xsjwleI6GNC5E-Q--DeHUkLgVe-lAYFROTXKWOrv0le9J-8XNqUZAVnJjVKa5TPmN31NVIbJZrYpOG_oylvsQaymHIwwAILPhUeStRC"/>
+</div>
+<div class="mt-4 border-b border-outline-variant pb-4">
+<span class="font-label-sm text-label-sm text-secondary block mb-1">GÓC THƯ GIÃN</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Góc đọc sách màu đất</h3>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+                Khám phá không gian →
+              </a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+              Một khoảng lùi ấm áp để trò chuyện cùng những trang sách vào những buổi chiều mưa.
+            </p>
+</article>
+<!-- Space 4 -->
+<article class="col-span-12 lg:col-span-6 lg:col-start-7 lg:mt-12">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern Vietnamese house facade bathed in warm golden-hour afternoon sunlight, featuring textured sand-beige mineral plaster walls, deep timber eaves, and dramatic diagonal shadows. Editorial architecture photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAf5ekkc0EZCKwceV4QCmS5rM-FfmY3xuW9ujbkZsJq8TPyh_bia6Ku5qtO-ewd-SS6KYhNOblzx5JFUjH7FVBaTeVeHkvccYaeqX7hX_Inp2fHzxalm4Ec6qaFnyqUEj_HOsoauC0K58wlEsDPeyQWsTMKIufDFaQpfP_yaJA4DQVx_5i6Fa9WHK_Dq3TphgBNdYaSy0AvqoNXg872h-11FbtAeemehqqFeW4n612"/>
+</div>
+<div class="mt-4 flex flex-col md:flex-row md:items-baseline justify-between gap-2 border-b border-outline-variant pb-4">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">MẶT TIỀN</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Mặt tiền trong ánh nắng chiều</h3>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link shrink-0" href="#">
+                Khám phá không gian →
+              </a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">
+              Dáng vẻ điềm tĩnh đón nắng gió, ghi dấu thời gian qua từng vệt sáng xiên qua hiên nhà.
+            </p>
+</article>
+</div>
+</div>
+</section>
+<!-- SECTION 5 — DẤU ẤN VÙNG MIỀN (Dark Rhythm Shift) -->
+<section class="w-full bg-inverse-surface text-inverse-on-surface py-space-xl" id="dau-an-vung-mien">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-gutter mb-16 border-b border-outline pb-10">
+<div class="col-span-12 lg:col-span-7">
+<span class="font-label-sm text-label-sm text-inverse-primary block mb-4">DẤU ẤN VÙNG MIỀN</span>
+<h2 class="font-headline-lg text-headline-lg text-inverse-on-surface">
+              Cùng một ngôi nhà,<br/>khác những mùa đi qua.
+            </h2>
+</div>
+<div class="col-span-12 lg:col-span-4 lg:col-start-9 flex items-end">
+<p class="font-body-md text-body-md text-surface-variant">
+              Khí hậu Việt Nam trải dài qua nhiều sắc thái khắc nghiệt. Chất liệu tường tốt không chống lại tự nhiên, mà học cách thích nghi bền bỉ.
+            </p>
+</div>
+</div>
+<!-- 3 Chapters -->
+<div class="space-y-16">
+<!-- Chapter 01 -->
+<div class="grid grid-cols-12 gap-gutter items-center border-b border-outline pb-12">
+<div class="col-span-12 lg:col-span-2">
+<span class="font-headline-lg text-headline-lg text-inverse-primary">01</span>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<h3 class="font-headline-md text-headline-md text-inverse-on-surface mb-3">Những ngày nồm ẩm</h3>
+<p class="font-body-md text-body-md text-surface-variant mb-6">
+                Khi không khí miền Bắc đặc quánh hơi nước, bề mặt tường cần khả năng thoát ẩm tự nhiên để giữ không gian khô ráo, không nấm mốc.
+              </p>
+<a class="font-label-lg text-label-lg text-inverse-primary hover:text-secondary-fixed-dim transition-colors duration-200 editorial-link" href="#">
+                Đọc chi tiết →
+              </a>
+</div>
+<div class="col-span-12 lg:col-span-5 lg:col-start-8">
+<div class="aspect-[16/10] overflow-hidden bg-tertiary">
+<img class="w-full h-full object-cover" data-alt="Misty northern Vietnamese courtyard house in early spring, damp stone steps, dark timber pillars, and soft breathable limewashed walls staying dry and serene amidst humid morning fog. Moody editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpXDfSWFLakah0JSRfuiMsI6sJsxX20Mqj8ZZSh7fYLpQaMOcswTP-7jL7L92XFLzh3K8LaZ94ts8pFRi4lGZdhlD5stLGw2TU_p3T2dvoLmQm2LivkPSxvGw5VQhoOScwvYucqrWRgw1fS6d2hW-pdRDN90DhJM2l4qri6PYDo8cRmdSSCPJXf95lL3a1kB-zoOQmaFWCu1lTQ4CAAtvmQ_qATdoTdwx1wxHTzylh"/>
+</div>
+</div>
+</div>
+<!-- Chapter 02 -->
+<div class="grid grid-cols-12 gap-gutter items-center border-b border-outline pb-12">
+<div class="col-span-12 lg:col-span-2">
+<span class="font-headline-lg text-headline-lg text-inverse-primary">02</span>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<h3 class="font-headline-md text-headline-md text-inverse-on-surface mb-3">Miền nhiều nắng và gió</h3>
+<p class="font-body-md text-body-md text-surface-variant mb-6">
+                Dưới cái nắng rát và gió Lào miền Trung, sắc màu cần độ bền khoáng chất để không bạc phếch, giữ vẻ điềm đạm qua nhiều năm tháng.
+              </p>
+<a class="font-label-lg text-label-lg text-inverse-primary hover:text-secondary-fixed-dim transition-colors duration-200 editorial-link" href="#">
+                Đọc chi tiết →
+              </a>
+</div>
+<div class="col-span-12 lg:col-span-5 lg:col-start-8">
+<div class="aspect-[16/10] overflow-hidden bg-tertiary">
+<img class="w-full h-full object-cover" data-alt="Sun-drenched coastal architectural wall in central Vietnam, warm sand-ochre mineral finish withstanding intense midday sun and sea breeze, casting sharp shadows under a clear sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6rLp0cDxIX6-89ReaUxZW7YTiqTPLZjvu1uYDVLS7wzqCULJrE41Fvr_GRm0Xu_5y8GC2yHrA8W4NCl_ssh0_x_ii5tmHSGPkPGm3ptcEPfePpnErb142VvtabkP1GMugEmgfN7Q4GzlHEwpT-0pdlfNTi2KCGXC2VkriE0xASlP6ZiWiDPGsdDwtVLnxz958I7lMB3gO3w5fy8NKsk4kngV8Z0xQv9lr1zNrpphY"/>
+</div>
+</div>
+</div>
+<!-- Chapter 03 -->
+<div class="grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-2">
+<span class="font-headline-lg text-headline-lg text-inverse-primary">03</span>
+</div>
+<div class="col-span-12 lg:col-span-4">
+<h3 class="font-headline-md text-headline-md text-inverse-on-surface mb-3">Nhịp sống trong khí hậu nóng ẩm</h3>
+<p class="font-body-md text-body-md text-surface-variant mb-6">
+                Hai mùa mưa nắng rõ rệt phương Nam đòi hỏi lớp sơn vừa dịu mắt trước nắng trưa, vừa dễ dàng làm sạch sau những cơn mưa rào.
+              </p>
+<a class="font-label-lg text-label-lg text-inverse-primary hover:text-secondary-fixed-dim transition-colors duration-200 editorial-link" href="#">
+                Đọc chi tiết →
+              </a>
+</div>
+<div class="col-span-12 lg:col-span-5 lg:col-start-8">
+<div class="aspect-[16/10] overflow-hidden bg-tertiary">
+<img class="w-full h-full object-cover" data-alt="Contemporary tropical veranda in southern Vietnam during a quiet afternoon, featuring cool olive-grey exterior walls, deep overhanging eaves, and lush monsoon-washed greenery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT_Ksaxobh91kxRRYbx8Nqmb6e9AZeypcqn6yvLYWI5NN-lpzWq6aNXDAXfOv1B9jLDOOIRnMkz3S_qcKl9RGb2ZM-GCwb-6Hc_291f2QHT0ey5LTVSzlV4eGIRoTH8DKa9yP-z8cdrfeDUOy04uXA-1yNoM0ZbEY9H1QxMFopcSXcng59jeKVU1JGg_1EFJtOpX9nNvTdwIpHUDfSqCOKS5ZuI3Zz2gC0TEqqlWC7"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6 — TRIẾT LÝ CHẤT LIỆU -->
+<section class="w-full bg-surface-container-high py-space-xl border-b border-outline-variant" id="ve-thuong-hieu">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-6 grid grid-cols-12 gap-6">
+<div class="col-span-7 aspect-[3/4] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Quiet architectural material research studio in Vietnam, with a long raw timber table displaying stone pigment samples, ceramic bowls, and painted plaster boards under soft north-facing window light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA3tGOXzMBicgB73iAaBu4qkUv9HkNMmxY1q4kV6QD3-_1r2S1kYytuAOGKsCVuUNgBrcCDRI1HhyByHV-HPhB4Dgj8h7rpa3aB-DkaYqnfoHjXsMJAMlE9G2fHn3lJagX5rq0DzOfgzEOikasGDM4kHRXoCSYCarOfSKsJAudil1aWJiHmKMi8eB9GgXqbCwknsUbWKPFk3ys0BJYC8Lb0sYHfWqNR9hpWlFJYNAy"/>
+</div>
+<div class="col-span-5 aspect-[3/4] overflow-hidden bg-surface-container mt-12">
+<img class="w-full h-full object-cover" data-alt="Extreme close-up of natural mineral paint pigment and fine lime plaster texture on a sample board, showing subtle tactile grain and matte olive-stone coloration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-XGkdb11WJNXWi414tVMzPWBNupbKxEXVjbFY7f1kWZXl1T_ie3zK2jQY_RgiULGBCFeVCxhDzobONx8RFB8ZW2Z3C1DJ-_lQnh7S-oy-XKiU7V2yhbvZ77eRctFb7TZXS3TTKV1dNHAIMmgjE3pV-dfZgTXh54KlS8iM3Gqel2brHFd69EOcrImJHh38sVrmrgaFxjeM4h-17ODcdCS9QIUOlrN731DRM0IXjw3R"/>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 lg:col-start-8 mt-8 lg:mt-0">
+<span class="font-label-sm text-label-sm text-secondary block mb-4">TRIẾT LÝ CHẤT LIỆU</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">
+              Thấu hiểu nơi chốn,<br/>bắt đầu từ chất liệu.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+              Chúng tôi không xem sơn chỉ là lớp phủ màu bên ngoài. Mỗi công thức được nghiên cứu từ khoáng chất tự nhiên, thử nghiệm trực tiếp dưới nắng, gió và độ ẩm bản địa để trở thành một phần cấu trúc bền vững của ngôi nhà.
+            </p>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-200 editorial-link" href="#">
+              Về thương hiệu →
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7 — TIẾP TỤC CÂU CHUYỆN -->
+<section class="w-full py-space-xl max-w-7xl mx-auto px-8">
+<div class="mb-10">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-2">ĐỌC TIẾP</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Tiếp tục câu chuyện</h2>
+</div>
+<div class="grid grid-cols-12 gap-gutter">
+<a class="col-span-12 md:col-span-6 group block" href="#cau-chuyen-sac-mau">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" data-alt="Minimalist architectural gallery hallway with soft morning light grazing textured warm-grey walls, creating a contemplative and unhurried atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxGZUNQmonxVbfjU0AEnU49tusnF-KM-dypECRo0GKmfM_0oi88nVVZr8vdneXY6NZv96kTlQjZmQ6aDptUjWLJAObWHa1DbW_4gYXNb7bVnNQSYkV0SNTD1H0_liXGHKhMjxSAbDgl9q75zWiwkBOcU9OHlmJnSNXl-4fzQk49szVite_U7Z05CmGelVl_WtXIs6QpLm8q25tJsoYjmhqxMtxtuudKTTQfmtTrG6-"/>
+</div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">TẬP SAN SẮC MÀU</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+            Khám phá toàn bộ câu chuyện sắc màu →
+          </h3>
+</a>
+<a class="col-span-12 md:col-span-6 group block mt-8 md:mt-0" href="#khong-gian-song">
+<div class="aspect-[16/10] overflow-hidden bg-surface-container mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" data-alt="Contemporary Vietnamese courtyard home at dusk, warm interior light glowing softly against natural stone and earthy-toned walls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKUDGwSKj3G3vJFQtZ1FKfn-py4Hc4ArmoZz-hbA6L8jVKZkt7tRACJWCQOuFsWcR_Qx6XBOOh0olU8cSw7sTW8n71U8P5ChMHXvGyIpIlo5HOuwJ3JvqhduSXvnqN8KuapRUmIGIbt5z23WEiF3hiOP_f47nQ65F6AxrhABInXfvCsOsB5eT9SoQ_B8JMlMrYwqQbUEjN6cTaxHFirXme5royfq8_n3uGvyP-1MVg"/>
+</div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">THƯ VIỆN CÔNG TRÌNH</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+            Xem các không gian sống tiêu biểu →
+          </h3>
+</a>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full px-8 max-w-7xl mx-auto py-12 flex flex-col md:flex-row justify-between items-start gap-8">
+<!-- Brand & Positioning -->
+<div class="max-w-sm">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface block mb-3" href="#">
+          TÊN THƯƠNG HIỆU
+        </a>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant mb-6">
+          Thương hiệu sơn kiến trúc nghiên cứu sắc màu và chất liệu bề mặt thích ứng với khí hậu và đời sống đương đại Việt Nam.
+        </p>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant space-y-1">
+<p>Email: lienhe@tenthuonghieu.vn <span class="font-label-sm text-label-sm">(thông tin mẫu cần thay thế)</span></p>
+<p>Xưởng mẫu: 12 Đường Kiến Trúc, Quận 3, TP. Hồ Chí Minh <span class="font-label-sm text-label-sm">(thông tin mẫu cần thay thế)</span></p>
+</div>
+</div>
+<!-- Links & Copyright -->
+<div class="flex flex-col md:items-end justify-between gap-8">
+<ul class="flex flex-wrap gap-x-8 gap-y-3">
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#cau-chuyen-sac-mau">
+              Câu chuyện sắc màu
+            </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#khong-gian-song">
+              Không gian sống
+            </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#dau-an-vung-mien">
+              Dấu ấn vùng miền
+            </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#ve-thuong-hieu">
+              Về thương hiệu
+            </a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-surface-variant font-body-sm text-body-sm hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">
+              Chính sách bảo mật
+            </a>
+</li>
+</ul>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">
+          © 2025 TÊN THƯƠNG HIỆU. Bảo lưu mọi quyền.
+        </p>
+</div>
+</div>
+</footer>
+</body></html>

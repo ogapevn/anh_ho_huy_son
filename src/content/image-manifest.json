@@ -1,0 +1,272 @@
+{
+  "bedroom.jpg": {
+    "src": "/images/optimized/bedroom-512.webp",
+    "srcSet": "/images/optimized/bedroom-320.webp 320w, /images/optimized/bedroom-480.webp 480w, /images/optimized/bedroom-512.webp 512w",
+    "width": 512,
+    "height": 318
+  },
+  "blueprint.jpg": {
+    "src": "/images/optimized/blueprint-512.webp",
+    "srcSet": "/images/optimized/blueprint-320.webp 320w, /images/optimized/blueprint-480.webp 480w, /images/optimized/blueprint-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "brick-corridor.jpg": {
+    "src": "/images/optimized/brick-corridor-512.webp",
+    "srcSet": "/images/optimized/brick-corridor-320.webp 320w, /images/optimized/brick-corridor-480.webp 480w, /images/optimized/brick-corridor-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "coast-terrace.jpg": {
+    "src": "/images/optimized/coast-terrace-512.webp",
+    "srcSet": "/images/optimized/coast-terrace-320.webp 320w, /images/optimized/coast-terrace-480.webp 480w, /images/optimized/coast-terrace-512.webp 512w",
+    "width": 512,
+    "height": 318
+  },
+  "coast-wall.jpg": {
+    "src": "/images/optimized/coast-wall-512.webp",
+    "srcSet": "/images/optimized/coast-wall-320.webp 320w, /images/optimized/coast-wall-480.webp 480w, /images/optimized/coast-wall-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "coast.jpg": {
+    "src": "/images/optimized/coast-512.webp",
+    "srcSet": "/images/optimized/coast-320.webp 320w, /images/optimized/coast-480.webp 480w, /images/optimized/coast-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "corridor.jpg": {
+    "src": "/images/optimized/corridor-512.webp",
+    "srcSet": "/images/optimized/corridor-320.webp 320w, /images/optimized/corridor-480.webp 480w, /images/optimized/corridor-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "courtyard.jpg": {
+    "src": "/images/optimized/courtyard-512.webp",
+    "srcSet": "/images/optimized/courtyard-320.webp 320w, /images/optimized/courtyard-480.webp 480w, /images/optimized/courtyard-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "evening-house.jpg": {
+    "src": "/images/optimized/evening-house-512.webp",
+    "srcSet": "/images/optimized/evening-house-320.webp 320w, /images/optimized/evening-house-480.webp 480w, /images/optimized/evening-house-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "facade.jpg": {
+    "src": "/images/optimized/facade-512.webp",
+    "srcSet": "/images/optimized/facade-320.webp 320w, /images/optimized/facade-480.webp 480w, /images/optimized/facade-512.webp 512w",
+    "width": 512,
+    "height": 318
+  },
+  "footer-mask.png": {
+    "src": "/images/optimized/footer-mask-640.webp",
+    "srcSet": "/images/optimized/footer-mask-320.webp 320w, /images/optimized/footer-mask-480.webp 480w, /images/optimized/footer-mask-640.webp 640w, /images/optimized/footer-mask-1280.webp 1280w, /images/optimized/footer-mask-1920.webp 1920w",
+    "width": 1920,
+    "height": 844
+  },
+  "forest.jpg": {
+    "src": "/images/optimized/forest-512.webp",
+    "srcSet": "/images/optimized/forest-320.webp 320w, /images/optimized/forest-480.webp 480w, /images/optimized/forest-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "gallery.jpg": {
+    "src": "/images/optimized/gallery-512.webp",
+    "srcSet": "/images/optimized/gallery-320.webp 320w, /images/optimized/gallery-480.webp 480w, /images/optimized/gallery-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "green-room.jpg": {
+    "src": "/images/optimized/green-room-512.webp",
+    "srcSet": "/images/optimized/green-room-320.webp 320w, /images/optimized/green-room-480.webp 480w, /images/optimized/green-room-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "hero.jpg": {
+    "src": "/images/optimized/hero-512.webp",
+    "srcSet": "/images/optimized/hero-320.webp 320w, /images/optimized/hero-480.webp 480w, /images/optimized/hero-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "highland.jpg": {
+    "src": "/images/optimized/highland-512.webp",
+    "srcSet": "/images/optimized/highland-320.webp 320w, /images/optimized/highland-480.webp 480w, /images/optimized/highland-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "humid-house.jpg": {
+    "src": "/images/optimized/humid-house-512.webp",
+    "srcSet": "/images/optimized/humid-house-320.webp 320w, /images/optimized/humid-house-480.webp 480w, /images/optimized/humid-house-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "lime-texture.jpg": {
+    "src": "/images/optimized/lime-texture-512.webp",
+    "srcSet": "/images/optimized/lime-texture-320.webp 320w, /images/optimized/lime-texture-480.webp 480w, /images/optimized/lime-texture-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "living.jpg": {
+    "src": "/images/optimized/living-512.webp",
+    "srcSet": "/images/optimized/living-320.webp 320w, /images/optimized/living-480.webp 480w, /images/optimized/living-512.webp 512w",
+    "width": 512,
+    "height": 318
+  },
+  "loft.jpg": {
+    "src": "/images/optimized/loft-512.webp",
+    "srcSet": "/images/optimized/loft-320.webp 320w, /images/optimized/loft-480.webp 480w, /images/optimized/loft-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "moodboard.jpg": {
+    "src": "/images/optimized/moodboard-512.webp",
+    "srcSet": "/images/optimized/moodboard-320.webp 320w, /images/optimized/moodboard-480.webp 480w, /images/optimized/moodboard-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "pigment.jpg": {
+    "src": "/images/optimized/pigment-512.webp",
+    "srcSet": "/images/optimized/pigment-320.webp 320w, /images/optimized/pigment-480.webp 480w, /images/optimized/pigment-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "reading.jpg": {
+    "src": "/images/optimized/reading-512.webp",
+    "srcSet": "/images/optimized/reading-320.webp 320w, /images/optimized/reading-480.webp 480w, /images/optimized/reading-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "showroom.jpg": {
+    "src": "/images/optimized/showroom-512.webp",
+    "srcSet": "/images/optimized/showroom-320.webp 320w, /images/optimized/showroom-480.webp 480w, /images/optimized/showroom-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "space-bedroom-clean.jpg": {
+    "src": "/images/optimized/space-bedroom-clean-512.webp",
+    "srcSet": "/images/optimized/space-bedroom-clean-320.webp 320w, /images/optimized/space-bedroom-clean-480.webp 480w, /images/optimized/space-bedroom-clean-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "space-bedroom.jpg": {
+    "src": "/images/optimized/space-bedroom-512.webp",
+    "srcSet": "/images/optimized/space-bedroom-320.webp 320w, /images/optimized/space-bedroom-480.webp 480w, /images/optimized/space-bedroom-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "space-coastal.jpg": {
+    "src": "/images/optimized/space-coastal-512.webp",
+    "srcSet": "/images/optimized/space-coastal-320.webp 320w, /images/optimized/space-coastal-480.webp 480w, /images/optimized/space-coastal-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "space-dining.jpg": {
+    "src": "/images/optimized/space-dining-512.webp",
+    "srcSet": "/images/optimized/space-dining-320.webp 320w, /images/optimized/space-dining-480.webp 480w, /images/optimized/space-dining-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "space-garden.jpg": {
+    "src": "/images/optimized/space-garden-512.webp",
+    "srcSet": "/images/optimized/space-garden-320.webp 320w, /images/optimized/space-garden-480.webp 480w, /images/optimized/space-garden-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "space-living.jpg": {
+    "src": "/images/optimized/space-living-512.webp",
+    "srcSet": "/images/optimized/space-living-320.webp 320w, /images/optimized/space-living-480.webp 480w, /images/optimized/space-living-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "space-townhouse.jpg": {
+    "src": "/images/optimized/space-townhouse-512.webp",
+    "srcSet": "/images/optimized/space-townhouse-320.webp 320w, /images/optimized/space-townhouse-480.webp 480w, /images/optimized/space-townhouse-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "sports-court.png": {
+    "src": "/images/optimized/sports-court-640.webp",
+    "srcSet": "/images/optimized/sports-court-320.webp 320w, /images/optimized/sports-court-480.webp 480w, /images/optimized/sports-court-640.webp 640w, /images/optimized/sports-court-1280.webp 1280w, /images/optimized/sports-court-1376.webp 1376w",
+    "width": 1376,
+    "height": 768
+  },
+  "sports.jpg": {
+    "src": "/images/optimized/sports-512.webp",
+    "srcSet": "/images/optimized/sports-320.webp 320w, /images/optimized/sports-480.webp 480w, /images/optimized/sports-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "stone-texture.png": {
+    "src": "/images/optimized/stone-texture-640.webp",
+    "srcSet": "/images/optimized/stone-texture-320.webp 320w, /images/optimized/stone-texture-480.webp 480w, /images/optimized/stone-texture-640.webp 640w, /images/optimized/stone-texture-1200.webp 1200w",
+    "width": 1200,
+    "height": 896
+  },
+  "stone-villa.png": {
+    "src": "/images/optimized/stone-villa-640.webp",
+    "srcSet": "/images/optimized/stone-villa-320.webp 320w, /images/optimized/stone-villa-480.webp 480w, /images/optimized/stone-villa-640.webp 640w, /images/optimized/stone-villa-1200.webp 1200w",
+    "width": 1200,
+    "height": 896
+  },
+  "stone.jpg": {
+    "src": "/images/optimized/stone-512.webp",
+    "srcSet": "/images/optimized/stone-320.webp 320w, /images/optimized/stone-480.webp 480w, /images/optimized/stone-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "studio.jpg": {
+    "src": "/images/optimized/studio-512.webp",
+    "srcSet": "/images/optimized/studio-320.webp 320w, /images/optimized/studio-480.webp 480w, /images/optimized/studio-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "surface.jpg": {
+    "src": "/images/optimized/surface-512.webp",
+    "srcSet": "/images/optimized/surface-320.webp 320w, /images/optimized/surface-480.webp 480w, /images/optimized/surface-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "swatches.jpg": {
+    "src": "/images/optimized/swatches-512.webp",
+    "srcSet": "/images/optimized/swatches-320.webp 320w, /images/optimized/swatches-480.webp 480w, /images/optimized/swatches-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "terracotta.jpg": {
+    "src": "/images/optimized/terracotta-512.webp",
+    "srcSet": "/images/optimized/terracotta-320.webp 320w, /images/optimized/terracotta-480.webp 480w, /images/optimized/terracotta-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "urban.jpg": {
+    "src": "/images/optimized/urban-512.webp",
+    "srcSet": "/images/optimized/urban-320.webp 320w, /images/optimized/urban-480.webp 480w, /images/optimized/urban-512.webp 512w",
+    "width": 512,
+    "height": 286
+  },
+  "veranda.jpg": {
+    "src": "/images/optimized/veranda-512.webp",
+    "srcSet": "/images/optimized/veranda-320.webp 320w, /images/optimized/veranda-480.webp 480w, /images/optimized/veranda-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "villa.jpg": {
+    "src": "/images/optimized/villa-512.webp",
+    "srcSet": "/images/optimized/villa-320.webp 320w, /images/optimized/villa-480.webp 480w, /images/optimized/villa-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "visualizer-villa.jpg": {
+    "src": "/images/optimized/visualizer-villa-512.webp",
+    "srcSet": "/images/optimized/visualizer-villa-320.webp 320w, /images/optimized/visualizer-villa-480.webp 480w, /images/optimized/visualizer-villa-512.webp 512w",
+    "width": 512,
+    "height": 279
+  },
+  "wood-detail.jpg": {
+    "src": "/images/optimized/wood-detail-512.webp",
+    "srcSet": "/images/optimized/wood-detail-320.webp 320w, /images/optimized/wood-detail-480.webp 480w, /images/optimized/wood-detail-512.webp 512w",
+    "width": 512,
+    "height": 279
+  }
+}

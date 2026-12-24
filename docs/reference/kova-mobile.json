@@ -1,0 +1,57 @@
+{
+  "capturedAt": "2026-12-24T08:28:03.372Z",
+  "width": 390,
+  "height": 844,
+  "measurements": [
+    {
+      "selector": ".global-header",
+      "width": 390,
+      "height": 82.34375,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.04px",
+      "color": "rgb(25, 25, 25)",
+      "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".container",
+      "width": 382.1875,
+      "height": 680.421875,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.04px",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".heading-1",
+      "width": 352.9375,
+      "height": 162.03125,
+      "font": "\"Beautique Display\", sans-serif",
+      "fontSize": "27.7875px",
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    },
+    {
+      "selector": ".btn",
+      "width": 352.9375,
+      "height": 46.796875,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.625px",
+      "color": "rgb(152, 23, 26)",
+      "background": "rgba(0, 0, 0, 0) linear-gradient(90deg, rgb(245, 217, 127), rgb(248, 238, 184) 50%, rgb(245, 217, 127)) repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "702px"
+    },
+    {
+      "selector": "body",
+      "width": 390,
+      "height": 6384.734375,
+      "font": "\"Google Sans Flex\"",
+      "fontSize": "14.04px",
+      "color": "rgb(25, 25, 25)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "radius": "0px"
+    }
+  ]
+}

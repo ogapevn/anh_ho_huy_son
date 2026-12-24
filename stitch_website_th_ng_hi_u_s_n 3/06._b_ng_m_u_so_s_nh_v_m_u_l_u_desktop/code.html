@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>So sánh sắc độ &amp; Màu đã lưu — MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<header class="w-full bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">
+        MINOLUX
+      </a>
+<nav class="hidden lg:flex items-center gap-space-md">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-lg font-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden md:inline-block text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">
+          Hệ thống chi nhánh
+        </a>
+<button aria-label="Menu" class="lg:hidden p-space-xs text-on-surface" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-space-sm md:px-margin py-space-lg md:py-space-xl">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-space-md">
+<ol class="flex flex-wrap items-center gap-space-xs text-label-sm font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Trang chủ</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Tiện ích</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Bảng màu</a></li>
+<li aria-hidden="true" class="text-outline">/</li>
+<li class="text-on-surface">So sánh &amp; Màu đã lưu</li>
+</ol>
+</nav>
+<!-- Page Title & Intro -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter pb-space-lg border-b border-outline-variant">
+<div class="lg:col-span-8">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+          So sánh sắc độ &amp; Màu đã lưu.
+        </h1>
+</div>
+<div class="lg:col-span-4 flex items-end">
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Đặt các sắc độ cạnh nhau dưới ánh sáng tự nhiên để cảm nhận sự chuyển biến tinh tế của bề mặt và độ ấm trước khi chọn mẫu thực tế.
+        </p>
+</div>
+</section>
+<!-- Tab Switcher & Action Bar -->
+<section class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm py-space-md border-b border-outline-variant">
+<div aria-label="Chuyển đổi chế độ xem" class="flex items-center gap-space-md" role="tablist">
+<button aria-controls="panel-compare" aria-selected="true" class="font-label-lg text-label-lg text-primary border-b border-primary pb-1 transition-colors duration-200" id="tab-compare" role="tab">
+          So sánh màu (<span id="compare-count">4</span>)
+        </button>
+<span aria-hidden="true" class="text-outline-variant">|</span>
+<button aria-controls="panel-saved" aria-selected="false" class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pb-1 transition-colors duration-200" id="tab-saved" role="tab">
+          Màu đã lưu (<span id="saved-count">6</span>)
+        </button>
+</div>
+<div class="flex items-center justify-end" id="compare-actions">
+<button class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" id="btn-clear-all" type="button">
+<span class="material-symbols-outlined text-body-md">delete_sweep</span>
+<span>Xóa tất cả</span>
+</button>
+</div>
+</section>
+<!-- Panel 1: So sánh màu (4 columns) -->
+<section aria-labelledby="tab-compare" class="py-space-lg" id="panel-compare" role="tabpanel">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter" id="compare-grid">
+<!-- Swatch 1: Rêu Đá Vùng Cao -->
+<article class="compare-card flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="relative w-full h-64 bg-primary">
+<button aria-label="Xóa Rêu Đá Vùng Cao khỏi so sánh" class="btn-remove-compare absolute top-space-sm right-space-sm w-8 h-8 flex items-center justify-center bg-surface text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-body-md">close</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-baseline justify-between gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Rêu Đá Vùng Cao</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MN-402</span>
+</div>
+<div class="pt-space-xs border-t border-outline-variant space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Nhóm màu:</span> Xanh Rêu
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Bộ sưu tập:</span> Cao Nguyên Đá
+                </p>
+</div>
+</div>
+<a class="w-full text-center py-space-xs px-space-sm border border-on-surface font-label-lg text-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Thử trên mẫu nhà
+            </a>
+</div>
+</article>
+<!-- Swatch 2: Đất Nung Hội An -->
+<article class="compare-card flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="relative w-full h-64 bg-secondary">
+<button aria-label="Xóa Đất Nung Hội An khỏi so sánh" class="btn-remove-compare absolute top-space-sm right-space-sm w-8 h-8 flex items-center justify-center bg-surface text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-body-md">close</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-baseline justify-between gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Đất Nung Hội An</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MN-218</span>
+</div>
+<div class="pt-space-xs border-t border-outline-variant space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Nhóm màu:</span> Đất Nung
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Bộ sưu tập:</span> Phố Cổ Hội An
+                </p>
+</div>
+</div>
+<a class="w-full text-center py-space-xs px-space-sm border border-on-surface font-label-lg text-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Thử trên mẫu nhà
+            </a>
+</div>
+</article>
+<!-- Swatch 3: Xanh Lam Biển Sớm -->
+<article class="compare-card flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="relative w-full h-64 bg-tertiary-container">
+<button aria-label="Xóa Xanh Lam Biển Sớm khỏi so sánh" class="btn-remove-compare absolute top-space-sm right-space-sm w-8 h-8 flex items-center justify-center bg-surface text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-body-md">close</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-baseline justify-between gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Xanh Lam Biển Sớm</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MN-509</span>
+</div>
+<div class="pt-space-xs border-t border-outline-variant space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Nhóm màu:</span> Xanh Lam Trầm
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Bộ sưu tập:</span> Duyên Hải Miền Trung
+                </p>
+</div>
+</div>
+<a class="w-full text-center py-space-xs px-space-sm border border-on-surface font-label-lg text-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Thử trên mẫu nhà
+            </a>
+</div>
+</article>
+<!-- Swatch 4: Kem Vôi Cổ -->
+<article class="compare-card flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="relative w-full h-64 bg-surface-container-high border-b border-outline-variant">
+<button aria-label="Xóa Kem Vôi Cổ khỏi so sánh" class="btn-remove-compare absolute top-space-sm right-space-sm w-8 h-8 flex items-center justify-center bg-surface text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" type="button">
+<span class="material-symbols-outlined text-body-md">close</span>
+</button>
+</div>
+<div class="p-space-md flex flex-col flex-grow justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-baseline justify-between gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Kem Vôi Cổ</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MN-104</span>
+</div>
+<div class="pt-space-xs border-t border-outline-variant space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Nhóm màu:</span> Trung Tính Ấm
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="text-on-surface">Bộ sưu tập:</span> Kiến Trúc Đông Dương
+                </p>
+</div>
+</div>
+<a class="w-full text-center py-space-xs px-space-sm border border-on-surface font-label-lg text-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+              Thử trên mẫu nhà
+            </a>
+</div>
+</article>
+</div>
+<!-- Empty State (hidden by default) -->
+<div class="hidden py-space-xl text-center border border-outline-variant bg-surface-container-low" id="compare-empty">
+<p class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Chưa có màu nào trong danh sách so sánh.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Hãy chọn tối đa 4 sắc độ từ Bảng màu MINOLUX để đối chiếu trực tiếp.</p>
+<a class="inline-block py-space-xs px-space-md border border-on-surface font-label-lg text-label-lg text-on-surface hover:bg-on-surface hover:text-surface transition-colors duration-200" href="#">
+          Khám phá Bảng màu
+        </a>
+</div>
+</section>
+<!-- Panel 2: Màu đã lưu (6 items, hidden by default) -->
+<section aria-labelledby="tab-saved" class="hidden py-space-lg" id="panel-saved" role="tabpanel">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-primary"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Rêu Đá Vùng Cao</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-402 · Cao Nguyên Đá</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-secondary"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Đất Nung Hội An</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-218 · Phố Cổ Hội An</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-tertiary-container"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Xanh Lam Biển Sớm</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-509 · Duyên Hải Miền Trung</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-surface-container-high border-b border-outline-variant"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Kem Vôi Cổ</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-104 · Kiến Trúc Đông Dương</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-primary-container"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Lá Thông Đà Lạt</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-415 · Cao Nguyên Lâm Viên</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+<article class="flex flex-col border border-outline-variant bg-surface-container-low">
+<div class="w-full h-48 bg-secondary-fixed-dim"></div>
+<div class="p-space-md flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Gốm Nung Bát Tràng</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">MN-204 · Đồng Bằng Sông Hồng</p>
+</div>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">Xem</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Disclaimer Note -->
+<section class="py-space-md border-t border-b border-outline-variant">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Màu hiển thị có thể khác màu thực tế do màn hình, ánh sáng và bề mặt. Vui lòng đối chiếu mẫu màu thực.
+        </p>
+</div>
+</section>
+<!-- Related Content Block -->
+<section class="pt-space-xl">
+<div class="flex items-baseline justify-between mb-space-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Nội dung liên quan</h2>
+<a class="font-label-lg text-label-lg text-primary border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-colors duration-200" href="#">
+          Xem tất cả tiện ích
+        </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<a class="md:col-span-7 group block" href="#">
+<div class="overflow-hidden mb-space-xs">
+<img class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-[1.02]" data-alt="A serene Vietnamese contemporary courtyard house featuring limewashed walls in muted moss green and warm terracotta accents under soft morning sunlight. The architectural photography is shot in an editorial minimalism style with natural shadows, raw timber details, and a calm, tactile atmosphere matching a warm cream and olive palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsl19IBBO9YjpdDwa6k_rL5yUzj6yx7KijS75xeGHRE-avDTXQ_ZCdZ3KpcyApvgzY7WMEzbWh3eiO3iYqDTj60zf43g8AcSDiEApyFtaMHhgtUX66wq61PzinWIIYNFdc5DcFRncx4LHszpTnbK0myEss-Ns7edOX3iPgWnA3iAWGvy22tQmSwRfEZdQVVZH7K2I2VmV9pBL5DJp1w6gzVOYP169UrCf6xWJJMH2P"/>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-1">01 · Không gian thực tế</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">
+            Thử sắc độ trực tiếp trên các mẫu kiến trúc Việt Nam
+          </h3>
+</a>
+<a class="md:col-span-5 group block" href="#">
+<div class="overflow-hidden mb-space-xs">
+<img class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-[1.02]" data-alt="Close-up editorial photograph of handmade mineral paint swatches and raw pigment stones arranged neatly on a warm cream linen surface. Soft diffused natural window light highlights the matte, chalky texture of moss green, terracotta clay, and antique limestone pigments in a refined minimalist composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2AWu1f8k_Yf5f8XRYqJb1hfY8wZglYMZySjwP5-IHdGEJuubF-z3WFujlJqKMIYCv2b21GqL0afwKwhw0_5eHXwrhM3wHgDGAJxMeqlri9RB43prRNSJm5C01gEqJPNn8xsOEQVqv84BOTJuAbRumYKoFGflWHnpOHxu1WeGv_6tS8iBt-RTX6dpkZXuJEgtEodTpkxi1nhkIaepfgvKNdtdvQAZKEI_EKNTAyYdn"/>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-1">02 · Trải nghiệm vật liệu</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors duration-200">
+            Đặt bộ mẫu màu sơn thực tế cho công trình của bạn
+          </h3>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md pb-space-md border-b border-outline-variant dark:border-outline">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">
+          MINOLUX
+        </a>
+<nav class="flex flex-wrap gap-x-space-md gap-y-space-xs">
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="text-label-sm font-label-sm text-primary dark:text-inverse-primary transition-colors duration-200" href="#">Tiện ích</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-space-md">
+<p class="text-body-sm font-body-sm text-on-surface-variant dark:text-surface-variant">
+          © 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    (function () {
+      const tabCompare = document.getElementById('tab-compare');
+      const tabSaved = document.getElementById('tab-saved');
+      const panelCompare = document.getElementById('panel-compare');
+      const panelSaved = document.getElementById('panel-saved');
+      const compareActions = document.getElementById('compare-actions');
+      const compareGrid = document.getElementById('compare-grid');
+      const compareEmpty = document.getElementById('compare-empty');
+      const compareCount = document.getElementById('compare-count');
+      const btnClearAll = document.getElementById('btn-clear-all');
+
+      function switchTab(activeTab) {
+        if (activeTab === 'compare') {
+          tabCompare.setAttribute('aria-selected', 'true');
+          tabCompare.className = 'font-label-lg text-label-lg text-primary border-b border-primary pb-1 transition-colors duration-200';
+          tabSaved.setAttribute('aria-selected', 'false');
+          tabSaved.className = 'font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pb-1 transition-colors duration-200';
+          panelCompare.classList.remove('hidden');
+          panelSaved.classList.add('hidden');
+          compareActions.classList.remove('hidden');
+        } else {
+          tabSaved.setAttribute('aria-selected', 'true');
+          tabSaved.className = 'font-label-lg text-label-lg text-primary border-b border-primary pb-1 transition-colors duration-200';
+          tabCompare.setAttribute('aria-selected', 'false');
+          tabCompare.className = 'font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pb-1 transition-colors duration-200';
+          panelSaved.classList.remove('hidden');
+          panelCompare.classList.add('hidden');
+          compareActions.classList.add('hidden');
+        }
+      }
+
+      tabCompare.addEventListener('click', () => switchTab('compare'));
+      tabSaved.addEventListener('click', () => switchTab('saved'));
+
+      function updateCompareState() {
+        const cards = compareGrid.querySelectorAll('.compare-card');
+        compareCount.textContent = cards.length;
+        if (cards.length === 0) {
+          compareGrid.classList.add('hidden');
+          compareEmpty.classList.remove('hidden');
+          btnClearAll.classList.add('hidden');
+        }
+      }
+
+      compareGrid.addEventListener('click', (e) => {
+        const removeBtn = e.target.closest('.btn-remove-compare');
+        if (removeBtn) {
+          const card = removeBtn.closest('.compare-card');
+          if (card) {
+            card.remove();
+            updateCompareState();
+          }
+        }
+      });
+
+      btnClearAll.addEventListener('click', () => {
+        compareGrid.innerHTML = '';
+        updateCompareState();
+      });
+    })();
+  </script>
+</body></html>

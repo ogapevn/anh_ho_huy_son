@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Phối màu — Bước 2: Chọn màu | MINOLUX</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e5e2dc",
+            "outline-variant": "#c6c7bd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#d9dcd4",
+            "surface-container-low": "#f6f3ed",
+            "surface-bright": "#fcf9f3",
+            "inverse-on-surface": "#f3f0ea",
+            "secondary": "#86513d",
+            "secondary-container": "#ffb9a0",
+            "on-surface": "#1c1c18",
+            "outline": "#76786f",
+            "surface-dim": "#dcdad4",
+            "error": "#ba1a1a",
+            "background": "#fcf9f3",
+            "tertiary-fixed-dim": "#c4c8c0",
+            "surface-tint": "#58624d",
+            "on-primary-container": "#d4dfc4",
+            "on-secondary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "on-background": "#1c1c18",
+            "tertiary-container": "#5d615b",
+            "on-tertiary-fixed": "#191d18",
+            "primary-fixed": "#dce6cc",
+            "tertiary-fixed": "#e0e4dc",
+            "surface-container-highest": "#e5e2dc",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c0cab1",
+            "primary": "#414b38",
+            "secondary-fixed": "#ffdbcf",
+            "primary-container": "#59634e",
+            "on-tertiary-fixed-variant": "#444842",
+            "on-secondary-container": "#7a4733",
+            "surface": "#fcf9f3",
+            "primary-fixed-dim": "#c0cab1",
+            "on-secondary-fixed": "#351003",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#6a3a27",
+            "secondary-fixed-dim": "#fcb69d",
+            "on-surface-variant": "#454840",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#404a36",
+            "inverse-surface": "#31312d",
+            "surface-container-high": "#ebe8e2",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#151e0e",
+            "tertiary": "#454944",
+            "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "5rem",
+            "space-xs": "0.5rem",
+            "space-md": "1.5rem",
+            "space-sm": "1rem",
+            "space-lg": "3rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "label-lg": ["Be Vietnam Pro"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "display-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-sm": ["Be Vietnam Pro"],
+            "body-lg": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-md": ["Playfair Display"],
+            "label-sm": ["Be Vietnam Pro"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline w-full sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-margin py-space-sm">
+<a class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase" href="#">MINOLUX</a>
+<nav class="hidden lg:flex items-center gap-space-lg">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary border-b border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#">Tiện ích</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+</nav>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-block font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+<button aria-label="Menu" class="lg:hidden text-on-surface p-1" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-margin py-space-lg">
+<!-- Breadcrumb & 3-Step Progress Bar -->
+<section class="border-b border-outline-variant pb-space-md mb-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div>
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant mb-space-xs">
+<a class="hover:text-secondary transition-colors" href="#">Trang chủ</a>
+<span>/</span>
+<a class="hover:text-secondary transition-colors" href="#">Tiện ích</a>
+<span>/</span>
+<span class="text-on-surface">Phối màu không gian</span>
+</nav>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            Phối màu — Bước 2: Chọn màu
+          </h1>
+</div>
+<!-- 3-Step Progress Indicator -->
+<ol aria-label="Tiến trình phối màu" class="flex flex-wrap items-center gap-space-sm md:gap-space-md">
+<li class="flex items-center gap-2 text-primary">
+<span class="w-5 h-5 flex items-center justify-center bg-primary text-on-primary">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-label-lg text-label-lg">1. Chọn không gian</span>
+</li>
+<span class="text-outline-variant hidden sm:inline">—</span>
+<li class="flex items-center gap-2 text-on-surface border-b border-primary pb-1">
+<span class="w-5 h-5 flex items-center justify-center border border-primary text-primary font-label-sm text-label-sm">2</span>
+<span class="font-label-lg text-label-lg">2. Chọn màu</span>
+</li>
+<span class="text-outline-variant hidden sm:inline">—</span>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="w-5 h-5 flex items-center justify-center border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">3</span>
+<span class="font-label-lg text-label-lg">3. Thử phối màu</span>
+</li>
+</ol>
+</div>
+</section>
+<!-- Selected Colors Strip (Top Action Bar) -->
+<section class="bg-surface-container-low border border-outline-variant p-space-md mb-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex-1">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface">
+              Dải màu đã chọn cho phương án (<span id="selected-count">3</span>/4 màu)
+            </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden sm:inline">
+              Mẫu không gian: Phòng khách Indochine ánh sáng tự nhiên
+            </span>
+</div>
+<!-- 4-Slot Swatch Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm" id="selected-strip">
+<!-- Populated by JS -->
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-sm shrink-0 pt-2 lg:pt-0">
+<a class="px-space-md py-3 border border-on-surface text-on-surface font-label-lg text-label-lg hover:bg-on-surface hover:text-surface transition-colors duration-200 text-center" href="#">
+            Quay lại
+          </a>
+<button class="px-space-md py-3 bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors duration-200 flex items-center gap-2" id="start-btn" type="button">
+<span>Bắt đầu phối màu</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Quick-Select Row: Suggested Palettes & Saved Favorites -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg mb-space-lg pb-space-lg border-b border-outline-variant">
+<!-- Bảng màu gợi ý cho mẫu này -->
+<div class="lg:col-span-7">
+<div class="flex items-baseline justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Bảng màu gợi ý cho mẫu này</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chọn nhanh 1 bộ 3–4 màu</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Suggested Palette 1 -->
+<button class="text-left border border-outline-variant p-space-sm bg-surface hover:border-primary transition-colors duration-200 group" onclick="applySuggestedPalette(['ML-012', 'ML-104', 'ML-208'])" type="button">
+<div class="flex h-10 w-full mb-space-xs">
+<span class="flex-1" style="background-color: #EAE5DB;"></span>
+<span class="flex-1" style="background-color: #59634E;"></span>
+<span class="flex-1" style="background-color: #AE725C;"></span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Hòa quyện Đất &amp; Rêu</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Áp dụng</span>
+</div>
+</button>
+<!-- Suggested Palette 2 -->
+<button class="text-left border border-outline-variant p-space-sm bg-surface hover:border-primary transition-colors duration-200 group" onclick="applySuggestedPalette(['ML-005', 'ML-302', 'ML-215', 'ML-109'])" type="button">
+<div class="flex h-10 w-full mb-space-xs">
+<span class="flex-1" style="background-color: #F6F3ED;"></span>
+<span class="flex-1" style="background-color: #8E9484;"></span>
+<span class="flex-1" style="background-color: #C79A7E;"></span>
+<span class="flex-1" style="background-color: #3B4234;"></span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">Nắng sớm Hội An</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Áp dụng</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Màu yêu thích đã lưu -->
+<div class="lg:col-span-5">
+<div class="flex items-baseline justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Màu yêu thích đã lưu</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nhấn để thêm</span>
+</div>
+<div class="grid grid-cols-4 gap-space-xs" id="favorites-row">
+<!-- Populated by JS -->
+</div>
+</div>
+</section>
+<!-- Main Color Explorer: Search, Filters & Compact Swatch Grid -->
+<section>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-md">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-1">Thư viện sắc màu MINOLUX</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chọn tối đa 4 sắc độ để thử nghiệm trực tiếp trên bề mặt tường.</p>
+</div>
+<!-- Search Input -->
+<div class="w-full md:w-72 relative">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-0 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full bg-transparent border-0 border-b border-outline pl-7 pr-2 py-2 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:ring-0 focus:border-on-surface" id="color-search" placeholder="Tìm theo tên hoặc mã màu..." type="text"/>
+</div>
+</div>
+<!-- Filter Chips: Color Groups & Inspiration Collections -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-md mb-space-md border-b border-outline-variant">
+<div class="flex flex-wrap items-center gap-2" id="group-filters">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-1">Nhóm màu:</span>
+<button class="filter-chip active px-3 py-1.5 border border-primary bg-primary text-on-primary font-label-sm text-label-sm transition-colors" data-group="all" type="button">Tất cả</button>
+<button class="filter-chip px-3 py-1.5 border border-outline-variant text-on-surface hover:border-on-surface font-label-sm text-label-sm transition-colors" data-group="cream" type="button">Vôi &amp; Kem ấm</button>
+<button class="filter-chip px-3 py-1.5 border border-outline-variant text-on-surface hover:border-on-surface font-label-sm text-label-sm transition-colors" data-group="green" type="button">Xanh rêu &amp; Lá</button>
+<button class="filter-chip px-3 py-1.5 border border-outline-variant text-on-surface hover:border-on-surface font-label-sm text-label-sm transition-colors" data-group="earth" type="button">Đất &amp; Terracotta</button>
+<button class="filter-chip px-3 py-1.5 border border-outline-variant text-on-surface hover:border-on-surface font-label-sm text-label-sm transition-colors" data-group="neutral" type="button">Xám đá &amp; Trung tính</button>
+</div>
+<div class="flex items-center gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant shrink-0" for="collection-filter">Bộ sưu tập:</label>
+<select class="bg-transparent border-0 border-b border-outline py-1 pr-6 pl-1 font-body-sm text-body-sm text-on-surface focus:ring-0 focus:border-on-surface" id="collection-filter">
+<option value="all">Tất cả bộ sưu tập</option>
+<option value="hoian">Hội An Nắng Sớm</option>
+<option value="dalat">Rừng Thông Đà Lạt</option>
+<option value="phusa">Phù Sa Đồng Bằng</option>
+</select>
+</div>
+</div>
+<!-- Compact Color Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-x-space-sm gap-y-space-md" id="color-grid">
+<!-- Populated by JS -->
+</div>
+<div class="hidden py-space-lg text-center border border-outline-variant bg-surface-container-low" id="empty-state">
+<p class="font-body-md text-body-md text-on-surface-variant">Không tìm thấy sắc màu phù hợp với bộ lọc hiện tại.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline w-full mt-space-xl">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-lg">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-space-md pb-space-md border-b border-outline-variant dark:border-outline">
+<span class="text-headline-md font-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest uppercase">MINOLUX</span>
+<nav class="flex flex-wrap gap-x-space-md gap-y-space-xs">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Câu chuyện vùng miền</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Sắc màu &amp; không gian</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Khám phá chất liệu</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-inverse-primary hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Tiện ích</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Về MINOLUX</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Hệ thống chi nhánh</a>
+</nav>
+</div>
+<div class="pt-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© 2025 MINOLUX. Phát triển chất liệu sơn phù hợp với khí hậu từng vùng miền.</p>
+</div>
+</div>
+</footer>
+<!-- Interactive Color Selection Logic -->
+<script>
+    const colorCatalog = [
+      { code: "ML-005", name: "Vôi Trắng Ngà", hex: "#F6F3ED", group: "cream", collection: "hoian", fav: true },
+      { code: "ML-012", name: "Kem Cát Nắng", hex: "#EAE5DB", group: "cream", collection: "hoian", fav: false },
+      { code: "ML-018", name: "Lụa Mộc", hex: "#DFD7C8", group: "cream", collection: "phusa", fav: false },
+      { code: "ML-104", name: "Rêu Phong Cổ", hex: "#59634E", group: "green", collection: "dalat", fav: true },
+      { code: "ML-109", name: "Thông Đêm", hex: "#3B4234", group: "green", collection: "dalat", fav: false },
+      { code: "ML-115", name: "Lá Non", hex: "#8B967E", group: "green", collection: "dalat", fav: false },
+      { code: "ML-208", name: "Đất Nung Hội An", hex: "#AE725C", group: "earth", collection: "hoian", fav: true },
+      { code: "ML-215", name: "Gạch Chàm", hex: "#C79A7E", group: "earth", collection: "hoian", fav: false },
+      { code: "ML-221", name: "Phù Sa Đỏ", hex: "#86513D", group: "earth", collection: "phusa", fav: false },
+      { code: "ML-302", name: "Đá Cuội Mờ", hex: "#8E9484", group: "neutral", collection: "dalat", fav: true },
+      { code: "ML-309", name: "Tro Bếp", hex: "#66685E", group: "neutral", collection: "phusa", fav: false },
+      { code: "ML-314", name: "Than Chì Nhẹ", hex: "#292D28", group: "neutral", collection: "dalat", fav: false }
+    ];
+
+    let selectedCodes = ["ML-012", "ML-104", "ML-208"];
+    let activeGroup = "all";
+    let activeCollection = "all";
+    let searchQuery = "";
+
+    function renderSelectedStrip() {
+      const strip = document.getElementById("selected-strip");
+      const countEl = document.getElementById("selected-count");
+      countEl.textContent = selectedCodes.length;
+      strip.innerHTML = "";
+
+      for (let i = 0; i < 4; i++) {
+        const code = selectedCodes[i];
+        if (code) {
+          const item = colorCatalog.find(c => c.code === code);
+          strip.innerHTML += `
+            <div class="flex items-center justify-between border border-outline-variant bg-surface p-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="w-7 h-7 shrink-0 border border-outline-variant" style="background-color: ${item.hex};"></span>
+                <div class="min-w-0">
+                  <p class="font-label-sm text-label-sm text-on-surface-variant truncate">${item.code}</p>
+                  <p class="font-body-sm text-body-sm text-on-surface truncate">${item.name}</p>
+                </div>
+              </div>
+              <button type="button" onclick="toggleColor('${item.code}')" class="text-on-surface-variant hover:text-error p-1 shrink-0" aria-label="Bỏ màu ${item.name}">
+                <span class="material-symbols-outlined text-[16px]">close</span>
+              </button>
+            </div>
+          `;
+        } else {
+          strip.innerHTML += `
+            <div class="flex items-center justify-center border border-dashed border-outline-variant bg-surface-bright p-2 h-[54px]">
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Ô màu ${i + 1}</span>
+            </div>
+          `;
+        }
+      }
+    }
+
+    function renderFavorites() {
+      const favContainer = document.getElementById("favorites-row");
+      const favs = colorCatalog.filter(c => c.fav);
+      favContainer.innerHTML = favs.map(c => {
+        const isSelected = selectedCodes.includes(c.code);
+        return `
+          <button type="button" onclick="toggleColor('${c.code}')" class="text-left group">
+            <div class="h-12 w-full border ${isSelected ? 'border-2 border-primary' : 'border-outline-variant'} relative" style="background-color: ${c.hex};">
+              ${isSelected ? '<span class="absolute top-1 right-1 w-4 h-4 bg-primary text-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[12px]">check</span></span>' : ''}
+            </div>
+            <p class="font-label-sm text-label-sm text-on-surface-variant mt-1 truncate">${c.code}</p>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("color-grid");
+      const empty = document.getElementById("empty-state");
+
+      const filtered = colorCatalog.filter(c => {
+        const matchGroup = activeGroup === "all" || c.group === activeGroup;
+        const matchCol = activeCollection === "all" || c.collection === activeCollection;
+        const matchSearch = !searchQuery || c.name.toLowerCase().includes(searchQuery) || c.code.toLowerCase().includes(searchQuery);
+        return matchGroup && matchCol && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      grid.innerHTML = filtered.map(c => {
+        const isSelected = selectedCodes.includes(c.code);
+        return `
+          <button type="button" onclick="toggleColor('${c.code}')" class="text-left group focus:outline-none">
+            <div class="h-24 w-full border ${isSelected ? 'border-2 border-primary' : 'border-outline-variant group-hover:border-on-surface'} relative transition-colors" style="background-color: ${c.hex};">
+              ${isSelected ? `
+                <span class="absolute top-2 right-2 px-1.5 py-0.5 bg-primary text-on-primary font-label-sm text-label-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[12px]">check</span>
+                  Đã chọn
+                </span>
+              ` : ''}
+            </div>
+            <div class="mt-space-xs">
+              <p class="font-label-sm text-label-sm text-on-surface-variant">${c.code}</p>
+              <p class="font-body-sm text-body-sm text-on-surface group-hover:text-primary">${c.name}</p>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function toggleColor(code) {
+      if (selectedCodes.includes(code)) {
+        selectedCodes = selectedCodes.filter(c => c !== code);
+      } else {
+        if (selectedCodes.length >= 4) {
+          selectedCodes.shift();
+        }
+        selectedCodes.push(code);
+      }
+      renderSelectedStrip();
+      renderFavorites();
+      renderGrid();
+    }
+
+    function applySuggestedPalette(codes) {
+      selectedCodes = codes.slice(0, 4);
+      renderSelectedStrip();
+      renderFavorites();
+      renderGrid();
+    }
+
+    document.querySelectorAll(".filter-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-chip").forEach(b => {
+          b.classList.remove("bg-primary", "text-on-primary", "border-primary");
+          b.classList.add("border-outline-variant", "text-on-surface");
+        });
+        btn.classList.add("bg-primary", "text-on-primary", "border-primary");
+        btn.classList.remove("border-outline-variant", "text-on-surface");
+        activeGroup = btn.dataset.group;
+        renderGrid();
+      });
+    });
+
+    document.getElementById("collection-filter").addEventListener("change", (e) => {
+      activeCollection = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById("color-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderGrid();
+    });
+
+    renderSelectedStrip();
+    renderFavorites();
+    renderGrid();
+  </script>
+</body></html>

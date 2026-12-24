@@ -1,0 +1,323 @@
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 45px;
+  align-items: start;
+}
+.groupFilter {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+.groupFilter > span {
+  display: block;
+  margin-bottom: 12px;
+}
+.resultCount {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 22px 0;
+}
+.resultCount > a {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--primary);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 35px 25px;
+}
+.swatch {
+  position: relative;
+  aspect-ratio: 1.25;
+  border: 1px solid #00000006;
+  transition: box-shadow 0.2s;
+}
+.swatch > a {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+.swatch:hover {
+  box-shadow: inset 0 0 0 2px #0002;
+}
+.favorite {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  background: #ffffffdd;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #625b55;
+}
+.favorite[aria-pressed='true'] {
+  color: var(--primary);
+}
+.cardCaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  align-items: start;
+}
+.cardCaption h2 {
+  font-size: 19px;
+  margin: 0 0 6px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+.cardCaption > div > span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+.compareCheck {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 10px;
+  white-space: nowrap;
+  padding-top: 5px;
+  cursor: pointer;
+}
+.compareCheck input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--primary);
+}
+.compareTray {
+  position: sticky;
+  bottom: 16px;
+  z-index: 15;
+  margin-top: 35px;
+  background: #fff;
+  padding: 18px 22px;
+  box-shadow: 0 5px 35px #00000014;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #ebdcc7;
+  border-radius: 8px;
+}
+.compareTray > span {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.compareTray > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+}
+.compareTray > div > button {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  cursor: pointer;
+  background: #faf9f6;
+  border: 1px solid var(--line);
+  font-size: 10px;
+  padding: 7px 9px;
+  color: var(--text);
+}
+.compareTray > div > button > i {
+  display: block;
+  width: 13px;
+  height: 13px;
+}
+.compareTray > div > button > span {
+  font-size: 15px;
+}
+.compareTray :global(.button) {
+  font-size: 12px;
+  min-height: 40px;
+  padding: 10px 20px;
+}
+.compareTray :global(.text-button) {
+  font-size: 11px;
+  white-space: nowrap;
+}
+.detailGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+.detailSwatch {
+  height: 470px;
+  border: 1px solid #0001;
+}
+.detailGrid h2 {
+  font-size: 40px;
+  margin: 12px 0 20px;
+}
+.detailGrid > div > p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.detailGrid :global(.button-group) {
+  margin: 25px 0;
+}
+.comparisonGrid {
+  display: grid;
+  gap: 25px;
+}
+.comparisonGrid > div {
+  position: relative;
+}
+.comparisonSwatch {
+  height: 390px;
+  border: 1px solid #0001;
+}
+.removeComparison {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #fff;
+  border: 0;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 23px;
+  color: var(--primary);
+  cursor: pointer;
+}
+.comparisonGrid h2 {
+  font-size: 25px;
+  margin: 20px 0 8px;
+}
+.comparisonGrid p {
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+.comparisonGrid small {
+  color: var(--muted);
+}
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px 18px;
+  }
+  .filters {
+    gap: 25px;
+    grid-template-columns: 1fr 1.3fr;
+  }
+  .compareCheck span {
+    display: none;
+  }
+  .compareTray {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .compareTray > div {
+    flex-basis: 55%;
+  }
+  .compareTray :global(.button) {
+    margin-left: auto;
+  }
+  .detailGrid {
+    gap: 35px;
+  }
+  .detailSwatch {
+    height: 410px;
+  }
+  .comparisonSwatch {
+    height: 300px;
+  }
+  .comparisonGrid {
+    gap: 15px;
+  }
+  .comparisonGrid h2 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 576px) {
+  .filters {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .groupFilter {
+    padding: 25px 0 20px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 16px;
+  }
+  .cardCaption h2 {
+    font-size: 17px;
+  }
+  .cardCaption {
+    margin-top: 12px;
+  }
+  .favorite {
+    right: 8px;
+    top: 8px;
+    width: 28px;
+    height: 28px;
+  }
+  .swatch {
+    aspect-ratio: 1;
+  }
+  .resultCount {
+    gap: 12px;
+    font-size: 11px;
+  }
+  .compareTray {
+    padding: 13px;
+    gap: 10px;
+    bottom: 8px;
+    margin-top: 25px;
+  }
+  .compareTray > div {
+    display: none;
+  }
+  .compareTray > span {
+    font-size: 11px;
+  }
+  .compareTray :global(.text-button) {
+    margin-left: auto;
+  }
+  .compareTray :global(.button) {
+    width: 100%;
+    justify-content: center;
+  }
+  .detailGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .detailSwatch {
+    height: 320px;
+  }
+  .detailGrid h2 {
+    font-size: 32px;
+  }
+  .detailGrid > div > p {
+    font-size: 14px;
+  }
+  .comparisonGrid {
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .comparisonSwatch {
+    height: 220px;
+  }
+  .comparisonGrid h2 {
+    font-size: 21px;
+  }
+  .comparisonGrid p {
+    font-size: 10px;
+  }
+}
