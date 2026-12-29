@@ -1,21 +1,24 @@
 import { colors, findColor, findSpace } from '../../content/catalog'
-import type { PaintColor, SavedScheme } from '../../content/types'
+import type { PaintColor, SavedScheme, SpaceTemplate } from '../../content/types'
 import { isRecord, normalizeSearch } from '../../services/storage'
 
 export const MAX_COMPARE = 4
 export const EMPTY_CODES: string[] = []
 export const EMPTY_SCHEMES: SavedScheme[] = []
 
-export function validColorCodes(value: unknown): value is string[] {
+export function validColorCodes(value: unknown, data: PaintColor[] = colors): value is string[] {
   return (
     Array.isArray(value) &&
-    value.length <= colors.length &&
-    value.every((code) => typeof code === 'string' && Boolean(findColor(code))) &&
+    value.length <= data.length &&
+    value.every((code) => typeof code === 'string' && data.some((color) => color.code === code)) &&
     new Set(value).size === value.length
   )
 }
 
-export function validSchemes(value: unknown): value is SavedScheme[] {
+export function validSchemes(
+  value: unknown,
+  data?: { colors: PaintColor[]; spaces: SpaceTemplate[] },
+): value is SavedScheme[] {
   return (
     Array.isArray(value) &&
     value.length <= 50 &&
@@ -33,14 +36,19 @@ export function validSchemes(value: unknown): value is SavedScheme[] {
         !isRecord(item.colors)
       )
         return false
-      const space = findSpace(item.spaceId)
+      const space = data
+        ? data.spaces.find((space) => space.id === item.spaceId)
+        : findSpace(item.spaceId)
       const assignments = item.colors
       return Boolean(
         space &&
         Object.keys(assignments).length === space.zones.length &&
         space.zones.every((zone) => {
           const code = assignments[zone.id]
-          return typeof code === 'string' && Boolean(findColor(code))
+          return (
+            typeof code === 'string' &&
+            (data ? data.colors.some((color) => color.code === code) : Boolean(findColor(code)))
+          )
         }),
       )
     }) &&
@@ -51,9 +59,11 @@ export function validSchemes(value: unknown): value is SavedScheme[] {
 export function toggleCompare(
   current: string[],
   code: string,
+  data: PaintColor[] = colors,
 ): { codes: string[]; error?: string } {
   if (current.includes(code)) return { codes: current.filter((item) => item !== code) }
-  if (!findColor(code)) return { codes: current, error: 'Màu không tồn tại.' }
+  if (!data.some((color) => color.code === code))
+    return { codes: current, error: 'Màu không tồn tại.' }
   if (current.length >= MAX_COMPARE)
     return {
       codes: current,
@@ -72,9 +82,10 @@ export function filterColors(data: PaintColor[], query: string, group: string, c
   )
 }
 
-export function parseCompareCodes(value: string | null) {
-  return [...new Set((value || '').split(',').filter((code) => Boolean(findColor(code))))].slice(
-    0,
-    MAX_COMPARE,
-  )
+export function parseCompareCodes(value: string | null, data: PaintColor[] = colors) {
+  return [
+    ...new Set(
+      (value || '').split(',').filter((code) => data.some((color) => color.code === code)),
+    ),
+  ].slice(0, MAX_COMPARE)
 }

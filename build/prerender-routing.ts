@@ -31,7 +31,8 @@ export function prerenderRouting(): Plugin {
           response.end('Invalid URL')
           return
         }
-        if (!extname(page.path)) request.url = `/index.html${page.query}`
+        if (!page.path.startsWith('/api/') && !extname(page.path))
+          request.url = `/index.html${page.query}`
         next()
       })
     },
@@ -51,7 +52,11 @@ export function prerenderRouting(): Plugin {
         const file = resolve(directory, `.${page.path}`, 'index.html')
         if (existsSync(file))
           request.url = `/${relative(directory, file).split(sep).join('/')}${page.query}`
-        else if (/^\/(bao-hanh\/phieu|phoi-mau\/phuong-an)\//.test(page.path))
+        else if (
+          /^\/(bao-hanh\/phieu|phoi-mau\/phuong-an)\//.test(page.path) ||
+          page.path === '/admin' ||
+          page.path.startsWith('/admin/')
+        )
           request.url = `/app-shell.html${page.query}`
         else {
           request.url = '/404.html'

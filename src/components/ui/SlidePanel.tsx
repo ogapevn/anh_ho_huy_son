@@ -46,7 +46,14 @@ export function SlidePanel({
     }
   }, [expanded])
   return (
-    <div ref={ref} id={id} className={className} hidden>
+    <div
+      ref={ref}
+      id={id}
+      className={className}
+      hidden
+      data-cms-node="components.ui.SlidePanel.1"
+      data-cms-instance="root"
+    >
       {children}
     </div>
   )

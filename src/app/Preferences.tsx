@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useContent, useContentPreview } from '../content/content-context'
 import type { PropsWithChildren } from 'react'
 import {
   EMPTY_CODES,
@@ -13,8 +14,18 @@ import { PreferencesContext } from './preferences-context'
 import type { Preferences } from './preferences-context'
 
 export function PreferencesProvider({ children }: PropsWithChildren) {
-  const favorites = usePersistentState('minolux.favorites', EMPTY_CODES, validColorCodes)
-  const schemes = usePersistentState('minolux.schemes', EMPTY_SCHEMES, validSchemes)
+  const { catalog } = useContent()
+  const prefix = useContentPreview() ? 'minolux.preview' : 'minolux'
+  const favorites = usePersistentState(
+    `${prefix}.favorites`,
+    EMPTY_CODES,
+    (value): value is string[] => validColorCodes(value, catalog.colors),
+  )
+  const schemes = usePersistentState(
+    `${prefix}.schemes`,
+    EMPTY_SCHEMES,
+    (value): value is import('../content/types').SavedScheme[] => validSchemes(value, catalog),
+  )
   const [compare, setCompare] = useState<string[]>([])
   const [notice, setNotice] = useState('')
   const [hiddenWarning, setHiddenWarning] = useState('')
@@ -30,7 +41,7 @@ export function PreferencesProvider({ children }: PropsWithChildren) {
         current.includes(code) ? current.filter((item) => item !== code) : [...current, code],
       ),
     toggleComparison: (code) => {
-      const next = toggleCompare(compare, code)
+      const next = toggleCompare(compare, code, catalog.colors)
       setCompare(next.codes)
       if (next.error) setNotice(next.error)
     },
@@ -40,7 +51,7 @@ export function PreferencesProvider({ children }: PropsWithChildren) {
       schemes.setValue(next)
       try {
         setNotice(
-          writeStored(window.localStorage, 'minolux.schemes', next) ||
+          writeStored(window.localStorage, `${prefix}.schemes`, next) ||
             'Đã lưu phương án trên thiết bị này.',
         )
       } catch {

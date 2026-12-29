@@ -79,3 +79,9 @@ npm run format:check
 Khi thêm trang nội dung, đăng ký route trong `src/App.tsx` và metadata/prerender trong `src/app/metadata.ts`. Khi bổ sung ảnh, đặt ảnh gốc vào `public/images/`, chạy `npm run assets:optimize`, dùng `Picture` hoặc `imageUrl` thay cho hotlink.
 
 Chưa thực hiện deploy tới tên miền thật trong phiên triển khai; thư mục `dist/` là bản có thể đưa lên staging để kiểm tra trước phát hành.
+
+## Admin và Vercel
+
+`/admin` dùng Vercel Functions tại `/api/admin`, cấu hình route/header trong `vercel.json`. Build còn tạo bundle server `.admin-server/` cho API preview local; không phục vụ thư mục này như tài nguyên công khai. Trang admin chỉ ghi Git sau khi đăng nhập/cấu hình server đầy đủ; xem [hướng dẫn admin](admin.md). Website tĩnh vẫn dùng `dist/`, nhưng chức năng admin xuất bản cần hosting Functions hoặc bridge local đi kèm.
+
+Trước khi mở xuất bản thật, cấu hình GitHub OAuth, ID admin, token repository và production origin trong Vercel. Thông tin bí mật nằm ở server env, không phải `VITE_*`. Build marker `/.well-known/minolux-build.json` và header no-store dùng để xác nhận đúng commit đã chạy trên production.

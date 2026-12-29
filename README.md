@@ -14,6 +14,7 @@ npm run format:check
 npm run preview -- --port 4173
 ```
 
+- Sửa trực tiếp `/admin`: đăng nhập GitHub rồi chuột phải vào chữ, ảnh, nút hoặc khối trên website để chỉnh ngay tại chỗ; có hoàn tác/làm lại và xuất bản source GitHub để Vercel triển khai. Cần cấu hình server theo [hướng dẫn admin](docs/admin.md); khi chưa cấu hình chỉ xem thử giao diện, không ghi Git.
 - Bảng màu: tìm không dấu, lọc bằng URL, lưu yêu thích, so sánh tối đa 4 sắc độ.
 - Phối màu: chọn không gian → chọn bảng màu → áp dụng theo vùng, hoàn tác/làm lại, xem trước/sau, lưu phương án và xuất PNG.
 - Tính sơn: nhập diện tích hoặc suy ra từ sàn, định mức tùy chỉnh, số lớp, hao hụt, bao/thùng, lưu và tải kết quả.
@@ -30,7 +31,8 @@ Tài liệu:
 - [Kế hoạch gốc](docs/website-implementation-plan.md)
 - [Báo cáo bàn giao và kết quả kiểm tra](docs/delivery-report.md)
 - [Hướng dẫn triển khai](docs/deployment.md)
-- [Hợp đồng API](docs/api-contract.md)
+- [Hợp đồng API công khai](docs/api-contract.md)
+- [Thiết lập và sử dụng admin trên Vercel](docs/admin.md)
 - [Ma trận 37 màn thiết kế](docs/design-inventory.json)
 - [Nguồn tài nguyên](docs/asset-manifest.json)
 - [Kết quả tối ưu ảnh](docs/image-optimization.json)

@@ -1,0 +1,30 @@
+{
+  "calculator": {
+    "mode": "direct",
+    "area": 100,
+    "floors": 1,
+    "wallFactor": 3.5,
+    "openings": 0,
+    "ceiling": false,
+    "coats": 2,
+    "coverage": 10,
+    "primerCoverage": 10,
+    "wastePercent": 10,
+    "packageLiters": 18,
+    "putty": false,
+    "puttyRate": 1.2,
+    "bagKg": 40
+  },
+  "banner": {
+    "delay": 5000,
+    "duration": 900
+  },
+  "theme": {
+    "productDesktop": 500,
+    "productTablet": 350,
+    "productMobile": 240,
+    "sceneDesktop": 230,
+    "sceneTablet": 170,
+    "sceneMobile": 116
+  }
+}

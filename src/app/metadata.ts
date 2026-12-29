@@ -1,5 +1,6 @@
+import { defaultContent } from '../content/managed-content'
+import type { ManagedContent } from '../content/managed-schema'
 import { branches, colors, imageUrl, products, regions, spaces, stories } from '../content/catalog'
-import { site } from '../content/site'
 
 export interface PageMetadata {
   title: string
@@ -8,77 +9,20 @@ export interface PageMetadata {
   image?: string
   notFound?: boolean
 }
-const staticPages: Record<string, PageMetadata> = {
-  '/': {
-    title: site.tagline,
-    description: site.description,
-    image: imageUrl('visualizer-villa'),
-  },
-  '/vung-mien': {
-    title: 'Câu chuyện vùng miền',
-    description: 'Khám phá sắc màu và kiến trúc ven biển, đồng bằng, đô thị và vùng cao.',
-  },
-  '/cau-chuyen': {
-    title: 'Cảm hứng & câu chuyện sắc màu',
-    description: 'Câu chuyện nơi chốn, ánh sáng và những chất liệu thân thuộc.',
-  },
-  '/san-pham': {
-    title: 'Khám phá chất liệu',
-    description: 'Cảm hứng và ứng dụng cho sơn đá, sơn thể thao cùng MINOLUX.',
-  },
-  '/bang-mau': {
-    title: 'Bảng màu kiến trúc',
-    description: 'Khám phá, tìm kiếm và so sánh những sắc độ lấy cảm hứng từ nơi chốn.',
-  },
-  '/bang-mau/so-sanh': {
-    title: 'So sánh sắc màu',
-    description: 'Đặt những sắc độ bạn yêu thích cạnh nhau.',
-    noindex: true,
-  },
-  '/mau-da-luu': {
-    title: 'Bộ sưu tập đã lưu',
-    description: 'Màu sắc và phương án phối màu lưu trên thiết bị của bạn.',
-    noindex: true,
-  },
-  '/phoi-mau': {
-    title: 'Mẫu nhà phối màu',
-    description: 'Thử màu theo vùng trên những phối cảnh nội thất và ngoại thất.',
-  },
-  '/tinh-luong-son': {
-    title: 'Tính lượng sơn',
-    description: 'Ước tính vật tư từ diện tích, số lớp, định mức và quy cách đóng gói bạn nhập.',
-  },
-  '/chi-nhanh': {
-    title: 'Hệ thống chi nhánh',
-    description: 'Kết nối nơi chốn, vật liệu và những câu chuyện địa phương.',
-  },
-  '/bao-hanh': {
-    title: 'Tra cứu bảo hành',
-    description: 'Xác thực trước khi xem hồ sơ và yêu cầu hỗ trợ bảo hành.',
-    noindex: true,
-  },
-  '/ve-minolux': {
-    title: 'Về MINOLUX',
-    description: 'Cảm hứng đến từ nơi chốn. Chất liệu được phát triển để thích nghi.',
-  },
-  '/lien-he': {
-    title: 'Kết nối & tư vấn',
-    description: 'Chia sẻ nhu cầu về sắc màu, chất liệu và không gian sống.',
-  },
-  '/chinh-sach-bao-mat': {
-    title: 'Thông tin & quyền riêng tư',
-    description: 'Thông tin về dữ liệu lưu cục bộ, biểu mẫu và hồ sơ bảo hành.',
-  },
-  '/tim-kiem': {
-    title: 'Tìm kiếm',
-    description: 'Tìm màu sắc, vật liệu và câu chuyện bạn quan tâm.',
-    noindex: true,
-  },
-}
+const staticPages: Record<string, PageMetadata> = defaultContent.seo
 
-export function getMetadata(pathname: string): PageMetadata {
+export function getMetadata(
+  pathname: string,
+  content: ManagedContent = defaultContent,
+): PageMetadata {
+  const { colors, products, regions, spaces, stories, branches } = content.catalog
   const path = pathname.replace(/\/$/, '') || '/'
-  if (staticPages[path]) return staticPages[path]
+  if (path === '/admin' || path.startsWith('/admin/'))
+    return { title: 'Quản trị nội dung', description: 'Quản trị website MINOLUX', noindex: true }
+  if (content.seo[path]) {
+    const meta = content.seo[path]
+    return { ...meta, image: meta.image ? imageUrl(meta.image) : undefined }
+  }
   for (const region of regions)
     if (path === `/vung-mien/${region.slug}`)
       return { title: region.title, description: region.intro }

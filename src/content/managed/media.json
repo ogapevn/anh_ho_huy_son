@@ -1,0 +1,337 @@
+{
+  "bedroom.jpg": {
+    "width": 512,
+    "height": 318,
+    "alt": ""
+  },
+  "blueprint.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "brick-corridor.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "coast-terrace.jpg": {
+    "width": 512,
+    "height": 318,
+    "alt": ""
+  },
+  "coast-wall.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "coast.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "corridor.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "courtyard.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "evening-house.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "facade.jpg": {
+    "width": 512,
+    "height": 318,
+    "alt": ""
+  },
+  "footer-mask.png": {
+    "width": 1920,
+    "height": 844,
+    "alt": ""
+  },
+  "forest.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "gallery.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "green-room.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "hero-bucket-decorative.png": {
+    "width": 1254,
+    "height": 1254,
+    "alt": ""
+  },
+  "hero-bucket-sports.png": {
+    "width": 1254,
+    "height": 1254,
+    "alt": ""
+  },
+  "hero-bucket-stone.png": {
+    "width": 1254,
+    "height": 1254,
+    "alt": ""
+  },
+  "hero-kitchen.png": {
+    "width": 1122,
+    "height": 1402,
+    "alt": ""
+  },
+  "hero-stone-facade.png": {
+    "width": 1122,
+    "height": 1402,
+    "alt": ""
+  },
+  "hero-stone-lobby.png": {
+    "width": 1122,
+    "height": 1402,
+    "alt": ""
+  },
+  "hero-tennis.png": {
+    "width": 1376,
+    "height": 768,
+    "alt": ""
+  },
+  "hero.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "highland.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "humid-house.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "lime-texture.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "living.jpg": {
+    "width": 512,
+    "height": 318,
+    "alt": ""
+  },
+  "loft.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "minolux-bucket-268.webp": {
+    "width": 1280,
+    "height": 1280,
+    "alt": ""
+  },
+  "minolux-bucket-269.webp": {
+    "width": 1280,
+    "height": 1280,
+    "alt": ""
+  },
+  "minolux-bucket-272.webp": {
+    "width": 1280,
+    "height": 1280,
+    "alt": ""
+  },
+  "minolux-bucket-621.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-786.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-808.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-811.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-813.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-815.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-822.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-825.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-827.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-829.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-832.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "minolux-bucket-834.webp": {
+    "width": 1920,
+    "height": 1920,
+    "alt": ""
+  },
+  "moodboard.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "pigment.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "reading.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "showroom.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "space-bedroom-clean.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "space-bedroom.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "space-coastal.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "space-dining.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "space-garden.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "space-living.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "space-townhouse.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "sports-court.png": {
+    "width": 1376,
+    "height": 768,
+    "alt": ""
+  },
+  "sports.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "stone-texture.png": {
+    "width": 1200,
+    "height": 896,
+    "alt": ""
+  },
+  "stone-villa.png": {
+    "width": 1200,
+    "height": 896,
+    "alt": ""
+  },
+  "stone.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "studio.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "surface.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "swatches.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "terracotta.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "urban.jpg": {
+    "width": 512,
+    "height": 286,
+    "alt": ""
+  },
+  "veranda.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "villa.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "visualizer-villa.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  },
+  "wood-detail.jpg": {
+    "width": 512,
+    "height": 279,
+    "alt": ""
+  }
+}

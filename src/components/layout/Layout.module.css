@@ -30,6 +30,10 @@
   font-size: 32px;
   letter-spacing: 1px;
   font-weight: 700;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .logo span {
   font-size: 8px;
@@ -47,6 +51,8 @@
   background: #fff;
   margin-bottom: -10px;
   min-width: 178px;
+  flex-shrink: 1;
+  max-width: min(260px, calc(100vw - 175px));
 }
 .desktopNav {
   display: flex;
@@ -109,6 +115,7 @@
 }
 .actions {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 8px;
 }

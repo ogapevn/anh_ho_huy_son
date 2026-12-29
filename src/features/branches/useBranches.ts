@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
-import { branches } from '../../content/catalog'
+import { useCatalog, useSite } from '../../content/content-context'
 import imageManifest from '../../content/image-manifest.json' with { type: 'json' }
 import type { Branch } from '../../content/types'
-import { site } from '../../content/site'
 import { ApiError, requestJson } from '../../services/api'
 import { isRecord } from '../../services/storage'
 
@@ -28,6 +27,8 @@ export function isBranch(value: unknown): value is Branch {
 }
 
 export function useBranches(slug?: string) {
+  const { branches } = useCatalog()
+  const site = useSite()
   const path = slug ? `/branches/${encodeURIComponent(slug)}` : '/branches'
   const [version, setVersion] = useState(0)
   const [response, setResponse] = useState<{
@@ -58,7 +59,7 @@ export function useBranches(slug?: string) {
           })
       })
     return () => controller.abort()
-  }, [path, slug, version])
+  }, [path, slug, version, site.apiUrl])
   const current = response?.key === path && response.version === version ? response : undefined
   return {
     data: site.apiUrl

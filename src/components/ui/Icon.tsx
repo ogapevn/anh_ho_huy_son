@@ -32,9 +32,11 @@ export function Icon({ name, ...props }: SVGProps<SVGSVGElement> & { name: IconN
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
+      data-cms-node="components.ui.Icon.2"
+      data-cms-instance="root"
       {...props}
     >
-      <path d={paths[name]} />
+      <path d={paths[name]} data-cms-node="components.ui.Icon.1" data-cms-instance="root" />
     </svg>
   )
 }

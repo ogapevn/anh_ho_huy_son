@@ -1,5 +1,5 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { resolve, sep } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const { render, getMetadata, prerenderRoutes, site } = await import(
@@ -22,6 +22,23 @@ await writeFile(
   'dist/app-shell.html',
   template.replace('<!--page-meta-->', '<meta name="robots" content="noindex, nofollow" />'),
 )
+await mkdir('dist/admin', { recursive: true })
+await writeFile(
+  'dist/admin/index.html',
+  template
+    .replace(/<title>.*?<\/title>/, '<title>Quản trị nội dung | MINOLUX</title>')
+    .replace('<!--page-meta-->', '<meta name="robots" content="noindex, nofollow" />'),
+)
+await mkdir('dist/.well-known', { recursive: true })
+await writeFile(
+  'dist/.well-known/minolux-build.json',
+  JSON.stringify({
+    sha: /^[a-f0-9]{40}$/i.test(process.env.VERCEL_GIT_COMMIT_SHA || '')
+      ? process.env.VERCEL_GIT_COMMIT_SHA
+      : null,
+    environment: process.env.VERCEL_ENV || 'local',
+  }) + '\n',
+)
 if (site.origin) {
   const url = new URL(site.origin)
   if (
@@ -35,6 +52,14 @@ if (site.origin) {
     throw new Error('VITE_SITE_URL must be an HTTP(S) origin without credentials, a path or query.')
 }
 for (const route of [...prerenderRoutes, '/404']) {
+  const outputRoot = resolve('dist')
+  const path = resolve(outputRoot, `.${route}`)
+  if (
+    !/^\/(?:[\w-]+(?:\/[\w-]+)*)?$/.test(route) ||
+    (path !== outputRoot && !path.startsWith(outputRoot + sep)) ||
+    /^\/(?:api|admin|assets)(?:\/|$)/.test(route)
+  )
+    throw new Error('Invalid prerender output route')
   const metadata = getMetadata(route)
   const title = `${metadata.title} | ${site.name}`
   const html = await render(route)
@@ -55,7 +80,6 @@ for (const route of [...prerenderRoutes, '/404']) {
       `<meta name="description" content="${escape(metadata.description)}" /><meta name="robots" content="${metadata.noindex || !site.origin ? 'noindex, nofollow' : 'index, follow'}" />${canonical}${openGraph}${extraStyles}`,
     )
     .replace('<div id="root"></div>', `<div id="root" data-route="${escape(route)}">${html}</div>`)
-  const path = route === '/' ? 'dist' : `dist${route}`
   await mkdir(path, { recursive: true })
   await writeFile(`${path}/index.html`, document)
   if (route === '/404') await writeFile('dist/404.html', document)
@@ -72,7 +96,7 @@ await writeFile('dist/sitemap.xml', sitemap)
 await writeFile(
   'dist/robots.txt',
   site.origin
-    ? `User-agent: *\nDisallow: /bao-hanh\nDisallow: /mau-da-luu\nDisallow: /phoi-mau/phuong-an/\nSitemap: ${site.origin}/sitemap.xml\n`
+    ? `User-agent: *\nDisallow: /admin\nDisallow: /api/admin\nDisallow: /bao-hanh\nDisallow: /mau-da-luu\nDisallow: /phoi-mau/phuong-an/\nSitemap: ${site.origin}/sitemap.xml\n`
     : 'User-agent: *\nDisallow: /\n',
 )
 const connectOrigin = site.apiUrl

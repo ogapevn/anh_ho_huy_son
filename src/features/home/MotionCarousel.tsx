@@ -1,3 +1,5 @@
+import { editorInstance } from '../../content/editor-instance'
+import { useCopy } from '../../content/content-context'
 import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react'
@@ -16,6 +18,8 @@ export function MotionCarousel({
   variant: 'products' | 'spaces' | 'stories'
   label: string
 }) {
+  const copyText = useCopy()
+
   const instance = useRef<SwiperInstance | null>(null)
   const reducedMotion = usePageMotion()?.reducedMotion ?? true
   const [paused, setPaused] = useState(false)
@@ -40,7 +44,9 @@ export function MotionCarousel({
       className={`home-card-carousel home-card-carousel-${variant}`}
       data-home-carousel={variant}
       aria-label={label}
-      aria-roledescription="trình chiếu"
+      aria-roledescription={copyText('features.home.MotionCarousel.3')}
+      data-cms-node="features.home.MotionCarousel.8"
+      data-cms-instance="root"
     >
       <Swiper
         modules={[Autoplay, Pagination]}
@@ -72,6 +78,8 @@ export function MotionCarousel({
                 aria-hidden={initialized ? !isVisible : index >= items.length}
                 inert={initialized ? !isVisible : index >= items.length}
                 data-original={index < items.length ? 'true' : 'false'}
+                data-cms-node="features.home.MotionCarousel.1"
+                data-cms-instance={editorInstance(item)}
               >
                 {item.content}
               </div>
@@ -79,32 +87,59 @@ export function MotionCarousel({
           </SwiperSlide>
         ))}
       </Swiper>
-      <div className="home-carousel-controls">
+      <div
+        className="home-carousel-controls"
+        data-cms-node="features.home.MotionCarousel.7"
+        data-cms-instance="root"
+      >
         <button
           type="button"
           className="icon-button"
-          aria-label={`${label}: trước`}
+          aria-label={copyText('features.home.MotionCarousel.extra1').replaceAll(
+            '{0}',
+            String(label),
+          )}
           disabled={edges.first}
           onClick={() => instance.current?.slidePrev()}
+          data-cms-node="features.home.MotionCarousel.3"
+          data-cms-instance="root"
         >
-          <Icon name="chevron" style={{ transform: 'rotate(180deg)' }} width={16} />
+          <Icon
+            name="chevron"
+            style={{ transform: 'rotate(180deg)' }}
+            width={16}
+            data-cms-node="features.home.MotionCarousel.2"
+            data-cms-instance="root"
+          />
         </button>
         <button
           type="button"
           className="icon-button"
-          aria-label={`${label}: tiếp theo`}
+          aria-label={copyText('features.home.MotionCarousel.extra2').replaceAll(
+            '{0}',
+            String(label),
+          )}
           disabled={edges.last}
           onClick={() => instance.current?.slideNext()}
+          data-cms-node="features.home.MotionCarousel.5"
+          data-cms-instance="root"
         >
-          <Icon name="chevron" width={16} />
+          <Icon
+            name="chevron"
+            width={16}
+            data-cms-node="features.home.MotionCarousel.4"
+            data-cms-instance="root"
+          />
         </button>
         <button
           type="button"
           className="icon-button"
           disabled={reducedMotion}
-          aria-label={`${paused ? 'Phát' : 'Tạm dừng'} ${label}`}
+          aria-label={`${paused ? copyText('features.home.MotionCarousel.2') : copyText('features.home.MotionCarousel.1')} ${label}`}
           aria-pressed={paused || reducedMotion}
           onClick={() => setPaused((value) => !value)}
+          data-cms-node="features.home.MotionCarousel.6"
+          data-cms-instance="root"
         >
           {paused || reducedMotion ? '▷' : 'Ⅱ'}
         </button>

@@ -1,11 +1,13 @@
+import { useSite } from '../../content/content-context'
 import { useEffect, useState } from 'react'
 import type { PropsWithChildren } from 'react'
-import { site } from '../../content/site'
 import { DemoWarrantyService, RemoteWarrantyService } from './service'
 import type { WarrantyService } from './service'
 import { WarrantyContext } from './warranty-context'
 
 export function WarrantyProvider({ children }: PropsWithChildren) {
+  const site = useSite()
+
   const [service] = useState<WarrantyService>(() =>
     site.apiUrl ? new RemoteWarrantyService() : new DemoWarrantyService(),
   )

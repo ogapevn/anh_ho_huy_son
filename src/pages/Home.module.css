@@ -1,9 +1,9 @@
 /* A centered product stage with receding architectural scenes. */
 .hero {
   --hero-accent: #a73d2a;
-  --hero-product-size: 500px;
+  --hero-product-size: min(var(--hero-product-desktop, 500px), 52vw);
   --hero-card-width: max(130px, 12vw);
-  --hero-card-height: 230px;
+  --hero-card-height: var(--hero-scene-desktop, 230px);
   --hero-card-step: calc(var(--hero-card-width) * 0.76);
   position: relative;
   isolation: isolate;
@@ -42,7 +42,11 @@
 .heroStage {
   position: relative;
   width: 100%;
-  height: clamp(480px, 37vw, 550px);
+  height: max(
+    clamp(480px, 37vw, 550px),
+    calc(var(--hero-product-size) + 40px),
+    calc(var(--hero-card-height) + 60px)
+  );
   margin: 0 auto;
 }
 .heroHalo {
@@ -192,23 +196,23 @@
 }
 @media (max-width: 900px) {
   .hero {
-    --hero-product-size: 350px;
+    --hero-product-size: min(var(--hero-product-tablet, 350px), 58vw);
     --hero-card-width: clamp(100px, 13vw, 130px);
-    --hero-card-height: 170px;
+    --hero-card-height: var(--hero-scene-tablet, 170px);
     padding-top: 28px;
   }
   .heroTitle {
     font-size: 38px;
   }
   .heroStage {
-    height: 400px;
+    height: max(400px, calc(var(--hero-product-size) + 40px), calc(var(--hero-card-height) + 60px));
   }
 }
 @media (max-width: 576px) {
   .hero {
-    --hero-product-size: clamp(200px, 62vw, 240px);
+    --hero-product-size: min(var(--hero-product-mobile, 240px), 70vw);
     --hero-card-width: 68px;
-    --hero-card-height: 116px;
+    --hero-card-height: var(--hero-scene-mobile, 116px);
     padding: 25px 0 24px;
   }
   .heroHeader {
@@ -226,7 +230,7 @@
     line-height: 1.12;
   }
   .heroStage {
-    height: 280px;
+    height: max(280px, calc(var(--hero-product-size) + 40px), calc(var(--hero-card-height) + 60px));
   }
   .heroSpace {
     border-width: 3px;
@@ -340,7 +344,7 @@
   object-fit: cover;
 }
 .storyGrid > div > img {
-  height: 280px;
+  height: max(280px, calc(var(--hero-product-size) + 40px), calc(var(--hero-card-height) + 60px));
   object-fit: cover;
   margin-bottom: 25px;
 }
@@ -677,7 +681,7 @@
     grid-template-columns: 0.2fr 1fr 1fr 0.2fr;
   }
   .productImage {
-    height: 280px;
+    height: max(280px, calc(var(--hero-product-size) + 40px), calc(var(--hero-card-height) + 60px));
   }
   .productCard h3 {
     font-size: 25px;

@@ -1,12 +1,18 @@
+import { editorInstance } from '../../content/editor-instance'
+import {
+  useHero,
+  useSite,
+  useCatalog,
+  useContent,
+  useContentPreview,
+} from '../../content/content-context'
+import { useCopy } from '../../content/content-context'
 import { useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules'
 import type { Swiper as SwiperInstance } from 'swiper'
-import { heroCategories, heroSlides } from '../../content/home-hero'
-import { site } from '../../content/site'
-import { imageInfo } from '../../content/catalog'
 import { Picture } from '../../components/content/Shared'
 import { bannerOptions, getTextTone } from './motion'
 import { heroBucketAtStep, heroStepForIndex } from './hero-sequence'
@@ -49,20 +55,34 @@ function positionScenes(swiper: SwiperInstance) {
 }
 
 export function HeroCarousel() {
+  const { categories: heroCategories, slides: heroSlides } = useHero()
+  const site = useSite()
+  const { imageInfo } = useCatalog()
+  const { settings } = useContent()
+
+  const copyText = useCopy()
+
   const [step, setStep] = useState(0)
   const active = ((step % heroSlides.length) + heroSlides.length) % heroSlides.length
   const [paused, setPaused] = useState(false)
   const [initialized, setInitialized] = useState(false)
   const instance = useRef<SwiperInstance | null>(null)
-  const reducedMotion = usePageMotion()?.reducedMotion ?? true
+  const contentPreview = useContentPreview()
+  const reducedMotion = (usePageMotion()?.reducedMotion ?? true) || contentPreview
   const slide = heroSlides[active]
   const category = heroCategories[slide.category]
-  const bucket = heroBucketAtStep(step)
+  const bucket = heroBucketAtStep(step, heroSlides, heroCategories)
   const lightText = getTextTone(slide.background) === 'light'
-  const heroStyle: CSSProperties & { '--hero-accent': string } = {
+  const heroStyle: CSSProperties & Record<`--${string}`, string> = {
     backgroundColor: slide.background,
     color: lightText ? '#FFFFFF' : '#292B27',
     '--hero-accent': lightText ? '#F9F3E2' : category.accent,
+    '--hero-product-desktop': `${settings.theme.productDesktop}px`,
+    '--hero-product-tablet': `${settings.theme.productTablet}px`,
+    '--hero-product-mobile': `${settings.theme.productMobile}px`,
+    '--hero-scene-desktop': `${settings.theme.sceneDesktop}px`,
+    '--hero-scene-tablet': `${settings.theme.sceneTablet}px`,
+    '--hero-scene-mobile': `${settings.theme.sceneMobile}px`,
   }
 
   useEffect(() => {
@@ -83,13 +103,14 @@ export function HeroCarousel() {
   return (
     <section
       className={styles.hero}
+      data-cms-background={JSON.stringify(['hero', 'slides', active, 'background'])}
       data-home-hero
       data-hero-category={slide.category}
       data-hero-slide={active}
       data-autoplay={paused || reducedMotion ? 'paused' : 'playing'}
       style={heroStyle}
-      aria-label="Không gian ứng dụng sơn MINOLUX"
-      aria-roledescription="trình chiếu"
+      aria-label={copyText('features.home.HeroCarousel.9')}
+      aria-roledescription={copyText('features.home.HeroCarousel.10')}
       aria-describedby="home-hero-instructions"
       aria-keyshortcuts="ArrowLeft ArrowRight Space"
       tabIndex={0}
@@ -106,9 +127,18 @@ export function HeroCarousel() {
           setPaused((value) => !value)
         }
       }}
+      data-cms-node="features.home.HeroCarousel.13"
+      data-cms-instance="root"
+      data-cms-aria-label={'["copy","features.home.HeroCarousel.9"]'}
     >
-      <p id="home-hero-instructions" className="sr-only">
-        Vuốt để đổi không gian, hoặc dùng phím mũi tên trái, phải; phím cách để tạm dừng hoặc phát.
+      <p
+        id="home-hero-instructions"
+        className="sr-only"
+        data-cms-node="features.home.HeroCarousel.1"
+        data-cms-instance="root"
+        data-cms-text={'[["copy","features.home.HeroCarousel.1"]]'}
+      >
+        {copyText('features.home.HeroCarousel.1')}
       </p>
       <button
         className={styles.heroPause}
@@ -116,26 +146,51 @@ export function HeroCarousel() {
         disabled={reducedMotion}
         aria-label={
           reducedMotion
-            ? 'Tự chuyển đã tắt theo cài đặt giảm chuyển động'
+            ? copyText('features.home.HeroCarousel.6')
             : paused
-              ? 'Phát trình chiếu'
-              : 'Tạm dừng trình chiếu'
+              ? copyText('features.home.HeroCarousel.5')
+              : copyText('features.home.HeroCarousel.4')
         }
         aria-pressed={paused || reducedMotion}
         onClick={() => setPaused((value) => !value)}
+        data-cms-node="features.home.HeroCarousel.2"
+        data-cms-instance="root"
       >
-        {paused || reducedMotion ? 'Phát trình chiếu' : 'Tạm dừng trình chiếu'}
+        {paused || reducedMotion
+          ? copyText('features.home.HeroCarousel.3')
+          : copyText('features.home.HeroCarousel.2')}
       </button>
 
-      <div className={styles.heroStage} data-hero-stage>
-        <div className={styles.heroHalo} aria-hidden="true" />
-        <div className={styles.heroOrbit} aria-hidden="true" />
+      <div
+        className={styles.heroStage}
+        data-hero-stage
+        data-cms-node="features.home.HeroCarousel.9"
+        data-cms-instance="root"
+      >
+        <div
+          className={styles.heroHalo}
+          aria-hidden="true"
+          data-cms-node="features.home.HeroCarousel.3"
+          data-cms-instance="root"
+        />
+        <div
+          className={styles.heroOrbit}
+          aria-hidden="true"
+          data-cms-node="features.home.HeroCarousel.4"
+          data-cms-instance="root"
+        />
         <Swiper
           {...bannerOptions}
+          autoplay={{
+            delay: settings.banner.delay,
+            disableOnInteraction: false,
+            waitForTransition: true,
+            pauseOnMouseEnter: false,
+          }}
           modules={[Autoplay]}
           className="home-hero-swiper"
           watchSlidesProgress
-          speed={reducedMotion ? 0 : bannerOptions.speed}
+          speed={reducedMotion ? 0 : settings.banner.duration}
           onSwiper={(swiper) => {
             instance.current = swiper
             positionScenes(swiper)
@@ -144,7 +199,7 @@ export function HeroCarousel() {
           }}
           onRealIndexChange={(swiper) => {
             const nextIndex = swiper.realIndex
-            setStep((current) => heroStepForIndex(current, nextIndex))
+            setStep((current) => heroStepForIndex(current, nextIndex, heroSlides))
           }}
           onSetTranslate={positionScenes}
           onSetTransition={(swiper, duration) => {
@@ -163,7 +218,11 @@ export function HeroCarousel() {
                 {({ isActive }) => {
                   const selected = initialized ? isActive : index === 0
                   return (
-                    <div className="home-banner-item">
+                    <div
+                      className="home-banner-item"
+                      data-cms-node="features.home.HeroCarousel.6"
+                      data-cms-instance={editorInstance(item)}
+                    >
                       <Link
                         to={heroCategories[item.category].to}
                         className={styles.heroSpace}
@@ -172,18 +231,26 @@ export function HeroCarousel() {
                         data-hero-preview={!selected || undefined}
                         tabIndex={selected ? 0 : -1}
                         aria-hidden={!selected}
-                        aria-label={`Khám phá ${item.title.toLocaleLowerCase('vi')}`}
+                        aria-label={copyText('features.home.HeroCarousel.extra1').replaceAll(
+                          '{0}',
+                          String(item.title.toLocaleLowerCase('vi')),
+                        )}
                         onClick={(event) => {
                           if (selected) return
                           event.preventDefault()
                           instance.current?.slideToLoop(index)
                         }}
+                        data-cms-node="features.home.HeroCarousel.14"
+                        data-cms-instance={editorInstance(item)}
                       >
                         <Picture
+                          data-cms-image={JSON.stringify(['hero', 'slides', index, 'image'])}
                           name={item.image}
                           alt={item.alt}
                           sizes={sizes}
                           priority={index === 0}
+                          data-cms-node="features.home.HeroCarousel.5"
+                          data-cms-instance={editorInstance(item)}
                         />
                       </Link>
                     </div>
@@ -192,24 +259,67 @@ export function HeroCarousel() {
               </SwiperSlide>
             )
           })}
-          <div className={styles.heroProduct} data-hero-product slot="container-end">
-            <Link to={category.to} className={styles.heroBucket}>
+          <div
+            className={styles.heroProduct}
+            data-hero-product
+            slot="container-end"
+            data-cms-node="features.home.HeroCarousel.8"
+            data-cms-instance="root"
+          >
+            <Link
+              to={category.to}
+              className={styles.heroBucket}
+              data-cms-node="features.home.HeroCarousel.15"
+              data-cms-instance="root"
+            >
               <Picture
+                data-cms-image={JSON.stringify([
+                  'hero',
+                  'categories',
+                  slide.category,
+                  'buckets',
+                  category.buckets.indexOf(bucket),
+                  'image',
+                ])}
                 key={bucket.image}
                 name={bucket.image}
                 className={styles.heroProductImage}
-                alt={`Thùng sơn ${bucket.name}`}
+                alt={copyText('features.home.HeroCarousel.extra2').replaceAll(
+                  '{0}',
+                  String(bucket.name),
+                )}
                 sizes="(max-width: 576px) 240px, (max-width: 900px) 350px, 500px"
                 priority
+                data-cms-node="features.home.HeroCarousel.7"
+                data-cms-instance="root"
               />
             </Link>
           </div>
         </Swiper>
       </div>
 
-      <header className={styles.heroHeader}>
-        <p className={styles.heroEyebrow}>SẮC MÀU / CHẤT LIỆU / KHÔNG GIAN</p>
-        <h1 className={styles.heroTitle}>Minolux - {site.tagline.toLocaleLowerCase('vi')}</h1>
+      <header
+        className={styles.heroHeader}
+        data-cms-node="features.home.HeroCarousel.12"
+        data-cms-instance="root"
+      >
+        <p
+          className={styles.heroEyebrow}
+          data-cms-node="features.home.HeroCarousel.10"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","features.home.HeroCarousel.7"]]'}
+        >
+          {copyText('features.home.HeroCarousel.7')}
+        </p>
+        <h1
+          className={styles.heroTitle}
+          data-cms-node="features.home.HeroCarousel.11"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","features.home.HeroCarousel.8"]]'}
+        >
+          {copyText('features.home.HeroCarousel.8')}
+          {site.tagline.toLocaleLowerCase('vi')}
+        </h1>
       </header>
     </section>
   )
