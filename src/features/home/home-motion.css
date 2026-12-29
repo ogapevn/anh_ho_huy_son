@@ -2,24 +2,27 @@
   overflow: clip;
 }
 .home-hero-swiper.swiper {
+  /* Let the product blend with the hero background outside Swiper. */
+  z-index: auto;
+  /* Reserve loop buffers; the scene rail still fills the stage through overflow. */
+  width: min(100%, calc(var(--hero-card-step) * 5));
+  height: 100%;
   overflow: visible;
-  clip-path: inset(-100vw -100vw -100vw 0);
 }
 .home-hero-swiper .swiper-slide {
-  width: calc((100% - 24px) / 2);
+  width: var(--hero-card-step);
+  height: 100%;
 }
 .home-hero-swiper .home-banner-item {
   position: relative;
-  transform: scale(0.85) translateX(-28%);
-  transform-origin: top center;
-  transition: all 0.3s ease-in-out;
+  height: 100%;
+  perspective: 1400px;
 }
-.home-hero-swiper .swiper-slide-next .home-banner-item {
-  transform: scale(0.85) translateX(-9%);
-}
-.home-hero-swiper .swiper-slide-active .home-banner-item,
-.home-hero-swiper:not(.swiper-initialized) .swiper-slide:first-child .home-banner-item {
-  transform: scale(1) translate(0);
+.home-hero-swiper:not(.swiper-initialized) .swiper-slide {
+  position: absolute;
+  left: 50%;
+  margin-left: calc(var(--hero-card-step) / -2);
+  transform: translateX(calc(var(--hero-relative) * var(--hero-card-step)));
 }
 .home-card-carousel {
   --home-columns: 2;
@@ -90,9 +93,6 @@
   color: var(--primary);
 }
 @media (max-width: 1024px) {
-  .home-hero-swiper .swiper-slide {
-    width: calc((100% - 3px) / 1.25);
-  }
   .home-card-carousel {
     --home-gap: 24px;
   }

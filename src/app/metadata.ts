@@ -10,9 +10,9 @@ export interface PageMetadata {
 }
 const staticPages: Record<string, PageMetadata> = {
   '/': {
-    title: 'Sắc màu từ nơi chốn',
+    title: site.tagline,
     description: site.description,
-    image: imageUrl('stone-villa.png'),
+    image: imageUrl('visualizer-villa'),
   },
   '/vung-mien': {
     title: 'Câu chuyện vùng miền',

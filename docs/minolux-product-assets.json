@@ -1,0 +1,247 @@
+{
+  "fetchedAt": "2026-12-29T05:18:27.663Z",
+  "source": "https://minolux.com.vn/wp-json/wc/store/v1/products?per_page=100",
+  "products": [
+    {
+      "productId": 1738,
+      "name": "SƠN PHỦ MÀU SÂN THỂ THAO CAO CẤP MINOLUX PREMIUM COLOR",
+      "category": "sports",
+      "sourcePage": "https://minolux.com.vn/son-phu-mau-san-the-thao-cao-cap-minolux-premium-color/",
+      "image": {
+        "imageId": 272,
+        "file": "minolux-bucket-272.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/z7377296882874_a5c4ec7610b3241527d053760ef4f357.webp",
+        "sourceName": "Sơn lót đệm đen thể thao Minolux",
+        "sourceAlt": "Thùng Sơn lót đệm đen thể thao Minolux giảm chấn sân Pickleball Tennis",
+        "width": 1280,
+        "height": 1280,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1737,
+      "name": "SƠN LÓT ĐỆM ĐEN SÂN THỂ THAO MINOLUX PREMIUM ALKALINE",
+      "category": "sports",
+      "sourcePage": "https://minolux.com.vn/chong-lot-dem-den-san-the-thao-minolux-premium-alkaline/",
+      "image": {
+        "imageId": 269,
+        "file": "minolux-bucket-269.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/z7377296848189_d7b21ec844fed33f50e616d132193c76.webp",
+        "sourceName": "Sơn lót đệm đen thể thao Minolux",
+        "sourceAlt": "Thùng Sơn lót đệm đen thể thao Minolux giảm chấn sân Pickleball Tennis",
+        "width": 1280,
+        "height": 1280,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1736,
+      "name": "CHỐNG THẤM BITUM SÂN THỂ THAO TRÊN NỀN ASPHALT MINOLUX PREMIUM BITUM",
+      "category": "sports",
+      "sourcePage": "https://minolux.com.vn/chong-tham-bitum-san-the-thao-tren-nen-asphalt-minolux-premium-bitum/",
+      "image": {
+        "imageId": 268,
+        "file": "minolux-bucket-268.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/z7377296843830_75b9cf241095dab40f7d95b589b0dea6.webp",
+        "sourceName": "Bitum chống thấm ngược Minolux",
+        "sourceAlt": "Thùng Bitum chống thấm ngược Minolux chuyên dụng nền Asphalt",
+        "width": 1280,
+        "height": 1280,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1735,
+      "name": "SƠN GIẢ ĐÁ VƯƠNG MIỆN CAO CẤP MINOLUX STONE",
+      "category": "stone",
+      "sourcePage": "https://minolux.com.vn/son-gia-da-vuong-mien-cao-cap-minolux-stone/",
+      "image": {
+        "imageId": 811,
+        "file": "minolux-bucket-811.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-da-duyet-son-da-1.webp",
+        "sourceName": "Sơn đá Vương Miện Minolux",
+        "sourceAlt": "Thùng Sơn đá Vương Miện Minolux bề mặt vân đá sang trọng quyền quý",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1734,
+      "name": "SƠN GIẢ ĐÁ HOA CƯƠNG CAO CẤP MINOLUX STONE",
+      "category": "stone",
+      "sourcePage": "https://minolux.com.vn/son-gia-da-hoa-cuong-cao-cap-minolux-stone/",
+      "image": {
+        "imageId": 808,
+        "file": "minolux-bucket-808.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-da-duyet-son-da.webp",
+        "sourceName": "Sơn đá hoa cương Minolux",
+        "sourceAlt": "Thùng Sơn đá hoa cương Minolux bền đẹp sang trọng như đá tự nhiên",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1733,
+      "name": "CHẤT CHỐNG THẤM ĐA NĂNG CAO CẤP MINOLUX WATERPROOFING",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/chat-chong-tham-da-nang-cao-cap-minolux-waterproofing/",
+      "image": {
+        "imageId": 834,
+        "file": "minolux-bucket-834.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-chong-tham-da-nang.webp",
+        "sourceName": "Minolux Waterproofing Chất chống thấm đa năng",
+        "sourceAlt": "Thùng Chất chống thấm đa năng Minolux Waterproofing kháng nước tuyệt đối",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1732,
+      "name": "SƠN CHỐNG THẤM MÀU CAO CẤP MINOLUX WATERPROOFING",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-chong-tham-mau-cao-cap-minolux-waterproofing/",
+      "image": {
+        "imageId": 832,
+        "file": "minolux-bucket-832.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-chong-tham-mau-cao-cap.webp",
+        "sourceName": "Minolux Waterproofing Sơn chống thấm màu cao cấp",
+        "sourceAlt": "Thùng Sơn chống thấm màu cao cấp Minolux Waterproofing kháng nước bền màu",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1731,
+      "name": "SƠN PHỦ BÁN BÓNG NỘI THẤT CAO CẤP MINOLUX GLOSSY NANO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-phu-ban-bong-noi-that-cao-cap-minolux-glossy-nano/",
+      "image": {
+        "imageId": 829,
+        "file": "minolux-bucket-829.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-ban-bong-ngoai-that-cao-cap.webp",
+        "sourceName": "Minolux Glossy Pro Sơn phủ bán bóng ngoại thất",
+        "sourceAlt": "Thùng Sơn phủ bán bóng ngoại thất cao cấp Minolux Glossy Pro",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1730,
+      "name": "SƠN LÓT KHÁNG KIỀM NỘI THẤT SIÊU CAO CẤP MINOLUX SEALER PRO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-lot-khang-kiem-noi-that-sieu-cao-cap-minolux-sealer-pro/",
+      "image": {
+        "imageId": 822,
+        "file": "minolux-bucket-822.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-lot-khang-kiem-noi-that-sieu-cao-cap.webp",
+        "sourceName": "Minolux Sealer Pro Sơn lót kháng kiềm nội thất",
+        "sourceAlt": "Thùng Sơn lót kháng kiềm nội thất siêu cao cấp Minolux Sealer Pro",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1729,
+      "name": "SƠN LÓT KHÁNG KIỀM NGOẠI THẤT SIÊU CAO CẤP MINOLUX SEALER NANO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-lot-khang-kiem-ngoai-that-sieu-cao-cap-minolux-sealer-nano/",
+      "image": {
+        "imageId": 621,
+        "file": "minolux-bucket-621.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-lot-khang-kiem-ngoai-that-sieu-cao-cap-1.webp",
+        "sourceName": "Sơn lót kháng kiềm ngoại thất siêu cao cấp",
+        "sourceAlt": "Sơn lót kháng kiềm ngoại thất siêu cao cấp Minolux",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1728,
+      "name": "SƠN PHỦ BÁN BÓNG NGOẠI THẤT CAO CẤP MINOLUX GLOSSY PRO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-phu-ban-bong-ngoai-that-cao-cap-minolux-glossy-pro/",
+      "image": {
+        "imageId": 829,
+        "file": "minolux-bucket-829.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-ban-bong-ngoai-that-cao-cap.webp",
+        "sourceName": "Minolux Glossy Pro Sơn phủ bán bóng ngoại thất",
+        "sourceAlt": "Thùng Sơn phủ bán bóng ngoại thất cao cấp Minolux Glossy Pro",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1727,
+      "name": "SƠN PHỦ BÓNG NỘI THẤT SIÊU CAO CẤP MINOLUX SATIN NANO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-phu-bong-noi-that-sieu-cao-cap-minolux-satin-nano/",
+      "image": {
+        "imageId": 825,
+        "file": "minolux-bucket-825.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-phu-bong-noi-that-sieu-cao-cap.webp",
+        "sourceName": "Minolux Satin Nano Sơn phủ bóng nội thất",
+        "sourceAlt": "Thùng Sơn phủ bóng nội thất siêu cao cấp Minolux Satin Nano",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    },
+    {
+      "productId": 1726,
+      "name": "SƠN PHỦ NGOẠI THẤT SIÊU BÓNG CAO CẤP MINOLUX SUPER GLOSSY PRO",
+      "category": "decorative",
+      "sourcePage": "https://minolux.com.vn/son-phu-ngoai-that-sieu-bong-cao-cap-minolux-super-glossy-pro/",
+      "image": {
+        "imageId": 786,
+        "file": "minolux-bucket-786.webp",
+        "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-son-phu-ngoai-that-sieu-bong-cao-cap-1.webp",
+        "sourceName": "Minolux Super Glossy Pro Sơn phủ ngoại thất siêu bóng",
+        "sourceAlt": "Thùng Sơn phủ ngoại thất siêu bóng cao cấp Minolux Super Glossy Pro",
+        "width": 1920,
+        "height": 1920,
+        "hasAlpha": false
+      }
+    }
+  ],
+  "supplementarySource": "https://minolux.com.vn/wp-json/wp/v2/media?per_page=100&search=thung&_fields=id,title,alt_text,source_url",
+  "supplementaryImages": [
+    {
+      "imageId": 827,
+      "file": "minolux-bucket-827.webp",
+      "sourceUrl": "https://minolux.com.vn/wp-content/uploads/Vo-thung-son-phu-ban-bong-noi-that-sieu-cao-cap.webp",
+      "sourceName": "Minolux Satin Nano Sơn phủ bóng nội thất",
+      "sourceAlt": "Thùng Sơn phủ bóng nội thất siêu cao cấp Minolux Satin Nano",
+      "width": 1920,
+      "height": 1920,
+      "hasAlpha": false
+    },
+    {
+      "imageId": 813,
+      "file": "minolux-bucket-813.webp",
+      "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-da-duyet-son-da-2.webp",
+      "sourceName": "Sơn đá Gốm Minolux",
+      "sourceAlt": "Thùng Sơn đá Gốm Minolux bề mặt vân gốm đá nghệ thuật độc bản",
+      "width": 1920,
+      "height": 1920,
+      "hasAlpha": false
+    },
+    {
+      "imageId": 815,
+      "file": "minolux-bucket-815.webp",
+      "sourceUrl": "https://minolux.com.vn/wp-content/uploads/vo-thung-da-duyet-son-da-3.webp",
+      "sourceName": "Sơn đá Ngọc Thạch Minolux",
+      "sourceAlt": "Thùng Sơn đá Ngọc Thạch Minolux bề mặt dày dặn bóng sâu như đá ngọc",
+      "width": 1920,
+      "height": 1920,
+      "hasAlpha": false
+    }
+  ]
+}

@@ -7,7 +7,7 @@ const manifest = {}
 let originalBytes = 0
 let optimizedBytes = 0
 for (const file of (await readdir('public/images')).sort()) {
-  if (!/\.(png|jpe?g)$/i.test(file)) continue
+  if (!/\.(png|jpe?g|webp)$/i.test(file)) continue
   const input = `public/images/${file}`
   const source = sharp(input)
   const { width, height } = await source.metadata()

@@ -27,11 +27,7 @@ export function Footer() {
         <div className={styles.footerGrid}>
           <div>
             <Logo />
-            <p>
-              Cảm hứng đến từ nơi chốn.
-              <br />
-              Chất liệu được phát triển để thích nghi.
-            </p>
+            <p>{site.tagline}.</p>
             <Link to="/ve-minolux" className={styles.footerTextLink}>
               Tìm hiểu về MINOLUX <Icon name="arrow" width={16} />
             </Link>
@@ -66,7 +62,7 @@ export function Footer() {
           </div>
         </div>
         <div className={styles.copyright}>
-          <span>© 2026 MINOLUX. Sắc màu từ nơi chốn.</span>
+          <span>© 2026 MINOLUX. {site.tagline}.</span>
           <span>Kiến trúc · Chất liệu · Cuộc sống</span>
         </div>
       </div>

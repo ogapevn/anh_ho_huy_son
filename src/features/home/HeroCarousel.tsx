@@ -1,200 +1,213 @@
 import { useEffect, useRef, useState } from 'react'
+import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay } from 'swiper/modules'
 import type { Swiper as SwiperInstance } from 'swiper'
-import { colors } from '../../content/catalog'
+import { heroCategories, heroSlides } from '../../content/home-hero'
+import { site } from '../../content/site'
+import { imageInfo } from '../../content/catalog'
 import { Picture } from '../../components/content/Shared'
-import { Icon } from '../../components/ui/Icon'
-import { bannerOptions, getTextTone } from './motion'
+import { bannerOptions } from './motion'
+import { heroBucketAtStep, heroStepForIndex } from './hero-sequence'
 import { usePageMotion } from '../../components/ui/motion-context'
 import styles from '../../pages/Home.module.css'
 
-const slides = [
-  {
-    image: 'stone-villa.png',
-    side: 'courtyard',
-    title: 'Mỗi sắc màu,\nmột cảm giác thuộc về.',
-    code: 'MLX-402',
-    to: '/cau-chuyen/mot-khoang-xanh-de-tho',
-    background: '#F9F3E2',
-  },
-  {
-    image: 'coast',
-    side: 'coast-terrace',
-    title: 'Từ nơi chốn,\nmở ra nguồn cảm hứng.',
-    code: 'MLX-508',
-    to: '/vung-mien/ven-bien',
-    background: '#4E7449',
-  },
-  {
-    image: 'highland',
-    side: 'forest',
-    title: 'Cùng thiên nhiên,\nviết tiếp chuyện nhà.',
-    code: 'MLX-701',
-    to: '/vung-mien/vung-cao',
-    background: '#CDE1CF',
-  },
-  {
-    image: 'green-room',
-    side: 'living',
-    title: 'Một khoảng xanh\nđể thở.',
-    code: 'MLX-402',
-    to: '/cau-chuyen/mot-khoang-xanh-de-tho',
-    background: '#FFCF77',
-  },
-  {
-    image: 'reading',
-    side: 'urban',
-    title: 'Góc nhỏ,\nmột khoảng bình yên.',
-    code: 'MLX-101',
-    to: '/cau-chuyen/goc-nho-mot-khoang-rieng',
-    background: '#ADE2D5',
-  },
-]
+function sceneStyle(relative: number) {
+  const depth = Math.max(0, Math.abs(relative - 0.5) - 0.5)
+  const side = Math.max(-1, Math.min(1, (relative - 0.5) * 2))
+  return {
+    '--hero-relative': relative,
+    '--hero-gap-progress': Math.max(0, Math.min(1, relative)),
+    '--hero-scene-scale': Math.max(0.62, 1 - depth * 0.11),
+    '--hero-scene-y': `${Math.min(depth, 4) * 8}px`,
+    '--hero-scene-angle': `${side * (2.5 + Math.min(depth, 3) * 0.75)}deg`,
+    '--hero-scene-opacity': Math.max(0.45, 1 - depth * 0.14),
+    zIndex: 100 - Math.round(depth * 10),
+  } satisfies CSSProperties & Record<`--${string}`, string | number>
+}
+
+function positionScenes(swiper: SwiperInstance) {
+  const spacing = typeof swiper.params.spaceBetween === 'number' ? swiper.params.spaceBetween : 0
+  swiper.slides.forEach((element, index) => {
+    const offset = swiper.slidesGrid[index]
+    const step = swiper.slidesSizesGrid[index] + spacing
+    if (!Number.isFinite(offset) || !Number.isFinite(step) || step <= 0) return
+    // The active scene sits left of the bucket; the next scene sits right.
+    // Intermediate scenes pass behind it while the entire rail moves together.
+    const rawRelative = (offset + swiper.translate) / step
+    const count = swiper.slides.length
+    const relative = rawRelative - Math.floor((rawRelative + count / 2) / count) * count
+    // Keep wrapped slides on the nearest side even while Swiper reorders its loop.
+    element.style.transform = `translateX(${(relative - rawRelative) * step}px)`
+    const style = sceneStyle(relative)
+    for (const [property, value] of Object.entries(style)) {
+      if (property === 'zIndex') element.style.zIndex = String(value)
+      else element.style.setProperty(property, String(value))
+    }
+  })
+}
 
 export function HeroCarousel() {
-  const [active, setActive] = useState(0)
+  const [step, setStep] = useState(0)
+  const active = ((step % heroSlides.length) + heroSlides.length) % heroSlides.length
   const [paused, setPaused] = useState(false)
+  const [initialized, setInitialized] = useState(false)
   const instance = useRef<SwiperInstance | null>(null)
   const reducedMotion = usePageMotion()?.reducedMotion ?? true
-  const slide = slides[active]
-  const featuredColor = colors.find((color) => color.code === slide.code)!
+  const slide = heroSlides[active]
+  const category = heroCategories[slide.category]
+  const bucket = heroBucketAtStep(step)
+  const heroStyle: CSSProperties & { '--hero-accent': string } = {
+    backgroundColor: category.background,
+    '--hero-accent': category.accent,
+  }
+
   useEffect(() => {
     const swiper = instance.current
     if (!swiper || swiper.destroyed) return
-    if (paused || reducedMotion) swiper.autoplay.stop()
-    else swiper.autoplay.start()
+    if (paused || reducedMotion) {
+      swiper.autoplay.stop()
+      if (reducedMotion && swiper.animating) {
+        // CSS removes motion immediately; release Swiper's pending transition too.
+        swiper.translateTo(swiper.translate, 0, false)
+        swiper.wrapperEl.dispatchEvent(
+          new TransitionEvent('transitionend', { propertyName: 'transform' }),
+        )
+      }
+    } else swiper.autoplay.start()
   }, [paused, reducedMotion])
+
   return (
     <section
       className={styles.hero}
       data-home-hero
-      data-text-tone={getTextTone(slide.background)}
-      style={{ backgroundColor: slide.background }}
-      aria-label="Cảm hứng MINOLUX"
+      data-hero-category={slide.category}
+      data-hero-slide={active}
+      data-autoplay={paused || reducedMotion ? 'paused' : 'playing'}
+      style={heroStyle}
+      aria-label="Không gian ứng dụng sơn MINOLUX"
       aria-roledescription="trình chiếu"
+      aria-describedby="home-hero-instructions"
+      aria-keyshortcuts="ArrowLeft ArrowRight Space"
+      tabIndex={0}
+      onKeyDown={(event) => {
+        if (event.target !== event.currentTarget) return
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault()
+          instance.current?.slidePrev()
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault()
+          instance.current?.slideNext()
+        } else if (event.key === ' ' && !reducedMotion) {
+          event.preventDefault()
+          setPaused((value) => !value)
+        }
+      }}
     >
-      <div className="container">
-        <div className={styles.heroTopline}>
-          <span>MINOLUX · SẮC MÀU TỪ NƠI CHỐN</span>
-          <span>KIẾN TRÚC / CHẤT LIỆU / CUỘC SỐNG</span>
-        </div>
-        <div className={styles.heroGrid}>
-          <div className={styles.heroLeft}>
-            <Link to={slide.to} tabIndex={-1} aria-hidden="true">
-              <Picture
-                name={slide.side}
-                alt=""
-                sizes="(max-width: 576px) 40vw, (max-width: 1024px) 30vw, 16vw"
-                priority
-              />
-            </Link>
-            <h1>{slide.title}</h1>
-            <Link className={styles.heroLink} to={slide.to}>
-              Khám phá câu chuyện
-              <Icon name="arrow" width={18} />
-            </Link>
-          </div>
-          <div className={styles.heroTrack}>
-            <Swiper
-              {...bannerOptions}
-              modules={[Autoplay]}
-              className="home-hero-swiper"
-              watchSlidesProgress
-              speed={reducedMotion ? 0 : bannerOptions.speed}
-              onSwiper={(swiper) => {
-                instance.current = swiper
-                if (reducedMotion || paused) swiper.autoplay.stop()
-              }}
-              onSlideChangeTransitionStart={(swiper) => setActive(swiper.realIndex)}
-            >
-              {slides.map((item, index) => (
-                <SwiperSlide key={item.image}>
-                  {({ isActive }) => (
+      <p id="home-hero-instructions" className="sr-only">
+        Vuốt để đổi không gian, hoặc dùng phím mũi tên trái, phải; phím cách để tạm dừng hoặc phát.
+      </p>
+      <button
+        className={styles.heroPause}
+        type="button"
+        disabled={reducedMotion}
+        aria-label={
+          reducedMotion
+            ? 'Tự chuyển đã tắt theo cài đặt giảm chuyển động'
+            : paused
+              ? 'Phát trình chiếu'
+              : 'Tạm dừng trình chiếu'
+        }
+        aria-pressed={paused || reducedMotion}
+        onClick={() => setPaused((value) => !value)}
+      >
+        {paused || reducedMotion ? 'Phát trình chiếu' : 'Tạm dừng trình chiếu'}
+      </button>
+
+      <header className={styles.heroHeader}>
+        <p className={styles.heroEyebrow}>SẮC MÀU / CHẤT LIỆU / KHÔNG GIAN</p>
+        <h1 className={styles.heroTitle}>Minolux - {site.tagline.toLocaleLowerCase('vi')}</h1>
+      </header>
+
+      <div className={styles.heroStage} data-hero-stage>
+        <div className={styles.heroHalo} aria-hidden="true" />
+        <div className={styles.heroOrbit} aria-hidden="true" />
+        <Swiper
+          {...bannerOptions}
+          modules={[Autoplay]}
+          className="home-hero-swiper"
+          watchSlidesProgress
+          speed={reducedMotion ? 0 : bannerOptions.speed}
+          onSwiper={(swiper) => {
+            instance.current = swiper
+            positionScenes(swiper)
+            setInitialized(true)
+            if (reducedMotion || paused) swiper.autoplay.stop()
+          }}
+          onRealIndexChange={(swiper) => {
+            const nextIndex = swiper.realIndex
+            setStep((current) => heroStepForIndex(current, nextIndex))
+          }}
+          onSetTranslate={positionScenes}
+          onSetTransition={(swiper, duration) => {
+            swiper.el.style.setProperty('--hero-scene-duration', `${duration}ms`)
+          }}
+          onResize={positionScenes}
+        >
+          {heroSlides.map((item, index) => {
+            const image = imageInfo(item.image)
+            // Landscape sources need enough pixels for their portrait crop.
+            const sizes = `(max-width: 576px) ${Math.ceil((116 * image.width) / image.height)}px, (max-width: 900px) ${Math.ceil((170 * image.width) / image.height)}px, ${Math.ceil((230 * image.width) / image.height)}px`
+            const initialRelative =
+              index <= heroSlides.length / 2 ? index : index - heroSlides.length
+            return (
+              <SwiperSlide key={item.id} style={sceneStyle(initialRelative)}>
+                {({ isActive }) => {
+                  const selected = initialized ? isActive : index === 0
+                  return (
                     <div className="home-banner-item">
                       <Link
-                        to={item.to}
-                        className={styles.heroMain}
-                        tabIndex={isActive ? 0 : -1}
-                        aria-hidden={!isActive}
-                        aria-label="Khám phá cảm hứng từ nơi chốn"
+                        to={heroCategories[item.category].to}
+                        className={styles.heroSpace}
+                        data-hero-space
+                        data-hero-scene-index={index}
+                        data-hero-preview={!selected || undefined}
+                        tabIndex={selected ? 0 : -1}
+                        aria-hidden={!selected}
+                        aria-label={`Khám phá ${item.title.toLocaleLowerCase('vi')}`}
                         onClick={(event) => {
-                          if (!isActive) event.preventDefault()
+                          if (selected) return
+                          event.preventDefault()
+                          instance.current?.slideToLoop(index)
                         }}
                       >
                         <Picture
                           name={item.image}
-                          alt="Kiến trúc Việt kết nối với thiên nhiên và sắc màu bản địa"
-                          sizes="(max-width: 576px) 75vw, (max-width: 1024px) 45vw, 26vw"
+                          alt={item.alt}
+                          sizes={sizes}
                           priority={index === 0}
                         />
-                        <span>Không gian sống. Cảm hứng bất tận.</span>
                       </Link>
                     </div>
-                  )}
-                </SwiperSlide>
-              ))}
-            </Swiper>
-            <Link className={styles.heroSwatch} to={`/bang-mau/${slide.code}`}>
-              <span style={{ backgroundColor: featuredColor.hex }} />
-              <div>
-                <small>SẮC ĐỘ CỦA NƠI CHỐN</small>
-                <strong>{featuredColor.name}</strong>
-                <small>{slide.code}</small>
-              </div>
-              <Icon name="arrow" width={18} />
+                  )
+                }}
+              </SwiperSlide>
+            )
+          })}
+          <div className={styles.heroProduct} data-hero-product slot="container-end">
+            <Link to={category.to} className={styles.heroBucket}>
+              <Picture
+                key={bucket.image}
+                name={bucket.image}
+                className={styles.heroProductImage}
+                alt={`Thùng sơn ${bucket.name}`}
+                sizes="(max-width: 576px) 240px, (max-width: 900px) 350px, 500px"
+                priority
+              />
             </Link>
           </div>
-        </div>
-        <div className={styles.heroBottom}>
-          <span>Cảm hứng đến từ nơi chốn. Chất liệu được phát triển để thích nghi.</span>
-          <div className={styles.sliderControls}>
-            <button
-              type="button"
-              className="icon-button"
-              aria-label="Cảm hứng trước"
-              onClick={() => instance.current?.slidePrev()}
-            >
-              <Icon name="arrow" style={{ transform: 'rotate(180deg)' }} width={18} />
-            </button>
-            {slides.map((item, index) => (
-              <button
-                key={item.image}
-                type="button"
-                aria-label={`Cảm hứng ${index + 1}`}
-                aria-pressed={active === index}
-                onClick={() => instance.current?.slideToLoop(index)}
-              >
-                {String(index + 1).padStart(2, '0')}
-              </button>
-            ))}
-            <button
-              type="button"
-              className="icon-button"
-              aria-label="Cảm hứng tiếp theo"
-              onClick={() => instance.current?.slideNext()}
-            >
-              <Icon name="arrow" width={18} />
-            </button>
-          </div>
-          <button
-            className={styles.autoplayControl}
-            type="button"
-            disabled={reducedMotion}
-            aria-label={
-              reducedMotion
-                ? 'Tự chuyển đã tắt theo cài đặt giảm chuyển động'
-                : paused
-                  ? 'Phát trình chiếu'
-                  : 'Tạm dừng trình chiếu'
-            }
-            aria-pressed={paused || reducedMotion}
-            onClick={() => setPaused((value) => !value)}
-          >
-            {paused || reducedMotion ? '▷' : 'Ⅱ'}
-          </button>
-        </div>
+        </Swiper>
       </div>
     </section>
   )

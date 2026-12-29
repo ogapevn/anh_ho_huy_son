@@ -1,6 +1,5 @@
 import { expect, test } from '@playwright/test'
 import type { Swiper } from 'swiper'
-import reference from '../../docs/home-motion/reference.json' with { type: 'json' }
 
 test.beforeEach(async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' })
@@ -15,88 +14,78 @@ test.beforeEach(async ({ page }) => {
   )
 })
 
-test('banner follows the reference track, scale and background curves', async ({ page }, info) => {
-  const baseline = reference.results.find((result) => result.viewport === info.project.name)!
-  const measured = await page.evaluate(async () => {
-    const swiper = document.querySelector<HTMLElement & { swiper?: Swiper }>(
-      '.home-hero-swiper',
-    )?.swiper
-    const background = document.querySelector<HTMLElement>('[data-home-hero]')
-    if (!swiper || !background) throw new Error('Banner did not initialize')
-    const outgoing =
-      swiper.slides[swiper.activeIndex].querySelector<HTMLElement>('.home-banner-item')!
-    const incoming = swiper.slides
-      .find((slide) => slide.classList.contains('swiper-slide-next'))!
-      .querySelector<HTMLElement>('.home-banner-item')!
-    swiper.slideNext()
-    await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
-    const targets = { track: swiper.wrapperEl, outgoing, incoming, background }
-    const animations = Object.entries(targets).flatMap(([name, element]) =>
-      element
-        .getAnimations()
-        .filter((animation): animation is CSSTransition => animation instanceof CSSTransition)
-        .map((animation) => ({ name, animation })),
-    )
-    animations.forEach(({ animation }) => {
-      animation.pause()
-      animation.currentTime = 0
-    })
-    const frames = [0, 75, 150, 225, 300, 450, 600, 750, 1125, 1500].map((time) => {
-      animations.forEach(({ animation }) => {
-        animation.currentTime = Math.min(time, Number(animation.effect!.getTiming().duration))
-      })
-      return Object.fromEntries(
-        Object.entries(targets).map(([name, element]) => {
-          const style = getComputedStyle(element)
-          const matrix = new DOMMatrix(style.transform === 'none' ? undefined : style.transform)
-          return [name, { x: matrix.m41, scale: matrix.m11, background: style.backgroundColor }]
-        }),
-      )
-    })
-    const timings = animations.map(({ name, animation }) => ({
-      name,
-      property: animation.transitionProperty,
-      duration: Number(animation.effect!.getTiming().duration),
-      easing: animation.effect!.getTiming().easing,
-    }))
-    animations.forEach(({ animation }) => animation.finish())
-    return { frames, timings }
+test('banner fills the viewport with a continuous rail around the centered product', async ({
+  page,
+}) => {
+  await page.evaluate(() => document.fonts.ready)
+  const hero = page.locator('[data-home-hero]')
+  const layout = await hero.evaluate((element) => {
+    const rect = (selector: string) => {
+      const box = element.querySelector(selector)!.getBoundingClientRect()
+      return {
+        left: box.left,
+        right: box.right,
+        center: box.left + box.width / 2,
+        width: box.width,
+      }
+    }
+    const bounds = element.getBoundingClientRect()
+    return {
+      center: bounds.left + bounds.width / 2,
+      bucket: rect('[data-hero-product]'),
+      space: rect('.swiper-slide-active [data-hero-space]'),
+      preview: rect('.swiper-slide-next [data-hero-preview]'),
+      scenes: [...element.querySelectorAll('[data-hero-space]')].map((scene) => {
+        const box = scene.getBoundingClientRect()
+        return { left: box.left, right: box.right, width: box.width }
+      }),
+      stage: rect('[data-hero-stage]'),
+      perspective: getComputedStyle(element.querySelector('.home-banner-item')!).perspective,
+      viewport: innerWidth,
+    }
   })
-  expect(measured.timings).toEqual(
-    expect.arrayContaining([
-      expect.objectContaining({
-        name: 'track',
-        property: 'transform',
-        duration: 1500,
-        easing: 'ease',
-      }),
-      expect.objectContaining({
-        name: 'outgoing',
-        property: 'transform',
-        duration: 300,
-        easing: 'ease-in-out',
-      }),
-      expect.objectContaining({
-        name: 'background',
-        property: 'background-color',
-        duration: 600,
-        easing: 'ease',
-      }),
-    ]),
+  expect(layout.bucket.center).toBeCloseTo(layout.center, 1)
+  expect(layout.bucket.left).toBeGreaterThanOrEqual(0)
+  expect(layout.bucket.right).toBeLessThanOrEqual(layout.viewport)
+  expect(layout.space.center).toBeLessThan(layout.bucket.center)
+  expect(layout.preview.center).toBeGreaterThan(layout.bucket.center)
+  expect(layout.perspective).not.toBe('none')
+  expect(layout.stage.width).toBeCloseTo(layout.viewport, 1)
+  expect(layout.scenes).toHaveLength(12)
+  const visible = layout.scenes.filter(
+    (scene) => Math.min(scene.right, layout.viewport) - Math.max(scene.left, 0) > 12,
   )
-  const last = measured.frames.at(-1)!
-  const initial = measured.frames[0]
-  for (const [index, frame] of measured.frames.entries()) {
-    const sample = baseline.banner.frames[index]
-    const progress = (frame.track.x - initial.track.x) / (last.track.x - initial.track.x)
-    const expected =
-      (sample.track.x - baseline.banner.frames[0].track.x) /
-      (baseline.banner.frames.at(-1)!.track.x - baseline.banner.frames[0].track.x)
-    expect(progress).toBeCloseTo(expected, 4)
-    expect(frame.outgoing.scale).toBeCloseTo(sample.outgoing.scale, 4)
-    expect(frame.incoming.scale).toBeCloseTo(sample.incoming.scale, 4)
-    expect(frame.background.background).toBe(sample.background.background)
-  }
+  expect(visible.length).toBeGreaterThanOrEqual(layout.viewport >= 1024 ? 6 : 4)
+  expect(Math.min(...visible.map((scene) => scene.left))).toBeLessThanOrEqual(30)
+  expect(Math.max(...visible.map((scene) => scene.right))).toBeGreaterThanOrEqual(
+    layout.viewport - 30,
+  )
+  await expect(hero.getByRole('heading', { level: 1 })).toBeVisible()
+  await expect(hero.getByRole('group', { name: 'Chọn dòng sơn' })).toHaveCount(0)
+  await expect(hero.getByRole('heading', { level: 2 })).toHaveCount(0)
+  await expect(hero.getByRole('link', { name: /^Khám phá (phối màu|sản phẩm)$/ })).toHaveCount(0)
+  await expect(hero.getByRole('button', { name: /^Cảm hứng \d+$/ })).toHaveCount(0)
+})
+
+test('banner can be dragged across the central bucket without opening its link', async ({
+  page,
+}) => {
+  const hero = page.locator('[data-home-hero]')
+  await hero.press(' ')
+  await expect(hero).toHaveAttribute('data-autoplay', 'paused')
+  const bucket = await hero.locator('[data-hero-product]').boundingBox()
+  if (!bucket) throw new Error('The central paint bucket is missing')
+  const x = bucket.x + bucket.width / 2
+  const y = bucket.y + bucket.height / 2
+  const step = await hero
+    .locator('.swiper-slide-active')
+    .evaluate((element) => element.getBoundingClientRect().width)
+  await page.mouse.move(x, y)
+  await page.mouse.down()
+  await page.mouse.move(x - step * 0.8, y, { steps: 10 })
+  await page.mouse.up()
+  await expect(hero).not.toHaveAttribute('data-hero-slide', '0')
+  await expect(page).toHaveURL('/')
 })
 
 test('scroll reveals use the same 120px threshold and reset above it', async ({ page }) => {
@@ -173,27 +162,23 @@ test('card sliders use the reference schedules and stop autoplay after interacti
 test('banner loops from the last slide and clicking its preview keeps the homepage open', async ({
   page,
 }) => {
-  await page.getByRole('button', { name: 'Cảm hứng 5', exact: true }).click()
+  const hero = page.locator('[data-home-hero]')
+  await hero.press('ArrowLeft')
+  await expect(hero).toHaveAttribute('data-hero-slide', '11')
   await page.waitForFunction(
     () =>
       !document.querySelector<HTMLElement & { swiper?: Swiper }>('.home-hero-swiper')?.swiper
         ?.animating,
   )
-  await page.getByRole('button', { name: 'Cảm hứng tiếp theo', exact: true }).click()
-  await expect(page.getByRole('button', { name: 'Cảm hứng 1', exact: true })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
+  await hero.press('ArrowRight')
+  await expect(hero).toHaveAttribute('data-hero-slide', '0')
   await page.waitForFunction(
     () =>
       !document.querySelector<HTMLElement & { swiper?: Swiper }>('.home-hero-swiper')?.swiper
         ?.animating,
   )
-  await page.locator('.home-hero-swiper .swiper-slide-next').click({ position: { x: 20, y: 40 } })
-  await expect(page.getByRole('button', { name: 'Cảm hứng 2', exact: true })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
+  await page.locator('.home-hero-swiper .swiper-slide-next [data-hero-preview]').click()
+  await expect(hero).toHaveAttribute('data-hero-slide', '1')
   await expect(page).toHaveURL('/')
 })
 

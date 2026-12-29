@@ -1,4 +1,4 @@
-# MINOLUX — Sắc màu từ nơi chốn
+# MINOLUX — Công nghệ sơn chuyên biệt cho từng vùng miền
 
 Website React + TypeScript + Vite. Giao diện tham chiếu KOVA; bố cục nội dung, câu chuyện và luồng tiện ích từ bộ Stitch đi kèm. Có 44 đường dẫn dựng HTML sẵn, responsive và tài nguyên phục vụ cục bộ.
 
@@ -18,6 +18,7 @@ npm run preview -- --port 4173
 - Phối màu: chọn không gian → chọn bảng màu → áp dụng theo vùng, hoàn tác/làm lại, xem trước/sau, lưu phương án và xuất PNG.
 - Tính sơn: nhập diện tích hoặc suy ra từ sàn, định mức tùy chỉnh, số lớp, hao hụt, bao/thùng, lưu và tải kết quả.
 - Trang vùng miền, câu chuyện, chất liệu, tìm kiếm, chi nhánh và liên hệ.
+- Banner trang chủ đặt thùng sơn ở trung tâm, dải 12 ảnh kiến trúc trải hết chiều ngang màn hình; vòng ảnh gồm 6 không gian sơn trang trí → 3 sơn giả đá → 3 sân thể thao → lặp lại. Thùng luân phiên 14 mẫu có ảnh từ website MINOLUX, đồng bộ theo nhóm và hiển thị đủ trong hai vòng; xem [nguồn ảnh banner](docs/home-hero-assets.md).
 - Bảo hành: xác thực, danh sách/chi tiết phiếu, phiên hết hạn và hỗ trợ. Mặc định là demo được ghi rõ, mã thử `123456`; không gửi SMS và không chứa hồ sơ thật.
 
 Ảnh gốc được giữ nguyên; pipeline tạo WebP và kích thước responsive. Màu yêu thích, phương án và kết quả tính sơn lưu trên thiết bị; phiên bảo hành không lưu trong localStorage.

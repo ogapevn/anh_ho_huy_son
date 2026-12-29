@@ -3,6 +3,8 @@ import type { Page } from '@playwright/test'
 import { mkdir, readFile } from 'node:fs/promises'
 import sharp from 'sharp'
 import { branches, colors, products, regions, spaces, stories } from '../../src/content/catalog'
+import { heroCategories, heroSlides } from '../../src/content/home-hero'
+import { heroBucketAtStep } from '../../src/features/home/hero-sequence'
 
 async function waitForApp(page: Page) {
   await page.waitForFunction(
@@ -73,6 +75,74 @@ test('all public routes render content and local assets', async ({ page }) => {
     ).toEqual([])
     expect(await page.locator('a[href="#"]').count()).toBe(0)
   }
+})
+
+test('homepage cycles twelve spaces with the matching paint bucket and no footer controls', async ({
+  page,
+}, info) => {
+  await page.goto('/')
+  await waitForApp(page)
+  const hero = page.locator('[data-home-hero]')
+  await page.evaluate(() => document.fonts.ready)
+  const initialHeight = await hero.evaluate((element) => element.getBoundingClientRect().height)
+  await expect(hero.getByRole('heading', { level: 1 })).toHaveText(
+    'Minolux - công nghệ sơn chuyên biệt cho từng vùng miền',
+  )
+  await expect(hero.locator('.swiper-slide')).toHaveCount(12)
+  await expect(hero.getByRole('button', { name: /^Cảm hứng \d+$/ })).toHaveCount(0)
+  await expect(hero.getByRole('group', { name: 'Chọn dòng sơn' })).toHaveCount(0)
+  await expect(hero.getByRole('heading', { level: 2 })).toHaveCount(0)
+  await expect(hero.getByRole('button', { name: /Tự chuyển đã tắt/ })).toHaveCSS(
+    'clip-path',
+    'inset(50%)',
+  )
+  const seenBuckets = new Set<string>()
+  for (let step = 0; step < heroSlides.length * 2; step++) {
+    const index = step % heroSlides.length
+    const slide = heroSlides[index]
+    const categoryId = index < 6 ? 'decorative' : index < 9 ? 'stone' : 'sports'
+    const category = heroCategories[categoryId]
+    if (step > 0) await hero.press('ArrowRight')
+    await expect(hero).toHaveAttribute('data-hero-slide', String(index))
+    await expect(hero).toHaveAttribute('data-hero-category', categoryId)
+    const bucket = hero.getByRole('img', { name: /Thùng .* MINOLUX/ })
+    const product = heroBucketAtStep(step)
+    seenBuckets.add(product.image)
+    await expect(bucket).toHaveAttribute('src', new RegExp(product.image.replace('.webp', '-')))
+    await expect(bucket).toHaveAttribute('alt', `Thùng sơn ${product.name}`)
+    await expect(bucket.locator('..')).toHaveAttribute('href', category.to)
+    await expect(hero.locator('.swiper-slide-active [data-hero-space] img')).toHaveAttribute(
+      'alt',
+      slide.alt,
+    )
+    await expect(hero.locator('.swiper-slide-active [data-hero-space]')).toHaveAttribute(
+      'href',
+      category.to,
+    )
+    await expect(bucket).toBeVisible()
+    await page.waitForFunction(() =>
+      [...document.querySelectorAll<HTMLImageElement>('[data-home-hero] img')]
+        .filter((image) => image.closest('.swiper-slide-active') || !image.closest('.swiper-slide'))
+        .every((image) => image.complete && image.naturalWidth > 0),
+    )
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    expect(await hero.evaluate((element) => element.getBoundingClientRect().height)).toBeCloseTo(
+      initialHeight,
+    )
+    if ([0, 6, 9].includes(step)) {
+      await mkdir('docs/screenshots', { recursive: true })
+      await hero.screenshot({
+        path: `docs/screenshots/home-hero-${slide.category}-${info.project.name}.png`,
+      })
+    }
+  }
+  expect(seenBuckets.size).toBe(14)
+  await hero.press('ArrowRight')
+  await expect(hero).toHaveAttribute('data-hero-slide', '0')
+  await expect(hero).toHaveAttribute('data-hero-category', 'decorative')
+  await hero.press('ArrowLeft')
+  await expect(hero).toHaveAttribute('data-hero-slide', '11')
+  await expect(hero).toHaveAttribute('data-hero-category', 'sports')
 })
 
 test('search, save colors and restore them after reload', async ({ page }) => {
@@ -387,20 +457,16 @@ test('autoplay pauses on request and respects changes to reduced motion', async 
   await page.clock.install()
   await page.goto('/')
   await waitForApp(page)
+  const hero = page.locator('[data-home-hero]')
   await page.mouse.move(0, 0)
   await page.clock.fastForward(5100)
-  await expect(page.getByRole('button', { name: 'Cảm hứng 2', exact: true })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
-  await page.getByRole('button', { name: 'Tạm dừng trình chiếu' }).click()
+  await expect(hero).toHaveAttribute('data-hero-slide', '1')
+  await hero.press(' ')
+  await expect(hero).toHaveAttribute('data-autoplay', 'paused')
   await page.mouse.move(0, 0)
   await page.locator('header a').first().focus()
   await page.clock.fastForward(10000)
-  await expect(page.getByRole('button', { name: 'Cảm hứng 2', exact: true })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
+  await expect(hero).toHaveAttribute('data-hero-slide', '1')
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await expect(
     page.getByRole('button', { name: 'Tự chuyển đã tắt theo cài đặt giảm chuyển động' }),
@@ -411,11 +477,8 @@ test('autoplay pauses on request and respects changes to reduced motion', async 
         '.home-hero-swiper',
       )?.swiper?.animating,
   )
-  await page.getByRole('button', { name: 'Cảm hứng tiếp theo' }).click()
-  await expect(page.getByRole('button', { name: 'Cảm hứng 3', exact: true })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  )
+  await hero.press('ArrowRight')
+  await expect(hero).toHaveAttribute('data-hero-slide', '2')
   await expect(page.locator('[data-reveal-state="pending"]')).toHaveCount(0)
 })
 
