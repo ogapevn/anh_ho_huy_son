@@ -1,7 +1,10 @@
+import { useCopy } from '../../content/content-context'
 import { useEffect, useRef, useState } from 'react'
 import { usePageMotion } from '../../components/ui/motion-context'
 
 export function BackgroundVideo({ className }: { className: string }) {
+  const copyText = useCopy()
+
   const root = useRef<HTMLDivElement>(null)
   const video = useRef<HTMLVideoElement>(null)
   const [loaded, setLoaded] = useState(false)
@@ -31,10 +34,16 @@ export function BackgroundVideo({ className }: { className: string }) {
       ref={root}
       aria-hidden="true"
       data-background-video={failed ? 'unavailable' : loaded ? 'loaded' : 'waiting'}
+      data-cms-node="features.home.BackgroundVideo.2"
+      data-cms-instance="root"
     >
       <video
         ref={video}
-        src={loaded && !reducedMotion && !failed ? '/media/home-background.mp4' : undefined}
+        src={
+          loaded && !reducedMotion && !failed
+            ? copyText('features.home.BackgroundVideo.source')
+            : undefined
+        }
         autoPlay={!reducedMotion}
         muted
         loop
@@ -43,8 +52,10 @@ export function BackgroundVideo({ className }: { className: string }) {
         tabIndex={-1}
         onError={() => {
           setFailed(true)
-          console.warn('Không tải được video nền; tiếp tục hiển thị nền tĩnh.')
+          console.warn(copyText('features.home.BackgroundVideo.1'))
         }}
+        data-cms-node="features.home.BackgroundVideo.1"
+        data-cms-instance="root"
       />
     </div>
   )

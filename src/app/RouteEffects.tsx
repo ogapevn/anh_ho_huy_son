@@ -1,12 +1,15 @@
+import { useSite, useContent } from '../content/content-context'
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { getMetadata } from './metadata'
-import { site } from '../content/site'
 
 export function RouteEffects() {
+  const site = useSite()
+  const content = useContent()
+
   const { pathname } = useLocation()
   useEffect(() => {
-    const metadata = getMetadata(pathname)
+    const metadata = getMetadata(pathname, content)
     document.title = `${metadata.title} | ${site.name}`
     for (const [name, content] of [
       ['description', metadata.description],
@@ -50,7 +53,7 @@ export function RouteEffects() {
     const heading = document.querySelector<HTMLElement>('main h1')
     if (heading) heading.tabIndex = -1
     window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [pathname])
+  }, [pathname, content, site.name, site.origin])
   return null
 }
 

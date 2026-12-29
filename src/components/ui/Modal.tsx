@@ -1,3 +1,4 @@
+import { useCopy } from '../../content/content-context'
 import { useEffect, useRef, useState } from 'react'
 import type { CSSProperties, PropsWithChildren, ReactNode } from 'react'
 import { Icon } from './Icon'
@@ -15,6 +16,8 @@ export function Modal({
   variant?: 'default' | 'search' | 'navigation'
   heading?: ReactNode
 }>) {
+  const copyText = useCopy()
+
   const ref = useRef<HTMLDialogElement>(null)
   const closeTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
   const focusTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
@@ -63,16 +66,25 @@ export function Modal({
       onClick={(event) => {
         if (event.target === event.currentTarget) requestClose()
       }}
+      data-cms-node="components.ui.Modal.5"
+      data-cms-instance="root"
     >
-      <div className="modal-heading">
-        {heading || <h2>{title}</h2>}
+      <div className="modal-heading" data-cms-node="components.ui.Modal.4" data-cms-instance="root">
+        {heading || (
+          <h2 data-cms-node="components.ui.Modal.1" data-cms-instance="root">
+            {title}
+          </h2>
+        )}
         <button
           className="icon-button"
           type="button"
           onClick={requestClose}
-          aria-label="Đóng hộp thoại"
+          aria-label={copyText('components.ui.Modal.1')}
+          data-cms-node="components.ui.Modal.3"
+          data-cms-instance="root"
+          data-cms-aria-label={'["copy","components.ui.Modal.1"]'}
         >
-          <Icon name="close" />
+          <Icon name="close" data-cms-node="components.ui.Modal.2" data-cms-instance="root" />
         </button>
       </div>
       {children}

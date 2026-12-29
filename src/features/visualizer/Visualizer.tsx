@@ -1,6 +1,8 @@
+import { editorInstance } from '../../content/editor-instance'
+import { useCatalog } from '../../content/content-context'
+import { useCopy } from '../../content/content-context'
 import { useReducer, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { colors, findColor, findSpace, imageUrl, spaces } from '../../content/catalog'
 import type { SavedScheme, SpaceTemplate } from '../../content/types'
 import { usePreferences } from '../../app/preferences-context'
 import {
@@ -19,6 +21,10 @@ import styles from './Visualizer.module.css'
 import { SelectPalette } from './SelectPalette'
 
 export function SpaceLibrary() {
+  const { findColor, spaces } = useCatalog()
+
+  const copyText = useCopy()
+
   const [params, setParams] = useSearchParams()
   const category = params.get('loai') || ''
   const color = findColor(params.get('mau') || '')
@@ -32,70 +38,142 @@ export function SpaceLibrary() {
   return (
     <>
       <PageHeading
-        title="Hình dung sắc màu trong không gian của bạn."
-        eyebrow="Mẫu nhà phối màu"
-        description="Chọn một không gian, khám phá sắc độ và thử màu trên từng vùng kiến trúc."
+        title={copyText('features.visualizer.Visualizer.1')}
+        eyebrow={copyText('features.visualizer.Visualizer.2')}
+        description={copyText('features.visualizer.Visualizer.3')}
       />
-      <section className="section container">
-        <div className="section-heading">
-          <div className="chips">
-            <button type="button" aria-pressed={!category} onClick={() => updateCategory('')}>
-              Tất cả không gian
+      <section
+        className="section container"
+        data-cms-node="features.visualizer.Visualizer.13"
+        data-cms-instance="root"
+      >
+        <div
+          className="section-heading"
+          data-cms-node="features.visualizer.Visualizer.5"
+          data-cms-instance="root"
+        >
+          <div
+            className="chips"
+            data-cms-node="features.visualizer.Visualizer.4"
+            data-cms-instance="root"
+          >
+            <button
+              type="button"
+              aria-pressed={!category}
+              onClick={() => updateCategory('')}
+              data-cms-node="features.visualizer.Visualizer.1"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.4"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.4')}
             </button>
             <button
               type="button"
               aria-pressed={category === 'exterior'}
               onClick={() => updateCategory('exterior')}
+              data-cms-node="features.visualizer.Visualizer.2"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.5"]]'}
             >
-              Ngoại thất
+              {copyText('features.visualizer.Visualizer.5')}
             </button>
             <button
               type="button"
               aria-pressed={category === 'interior'}
               onClick={() => updateCategory('interior')}
+              data-cms-node="features.visualizer.Visualizer.3"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.6"]]'}
             >
-              Nội thất
+              {copyText('features.visualizer.Visualizer.6')}
             </button>
           </div>
-          <Link to="/mau-da-luu" className="text-button">
-            Phương án đã lưu →
+          <Link
+            to={copyText('features.visualizer.Visualizer.extra1')}
+            className="text-button"
+            data-cms-node="features.visualizer.Visualizer.78"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","features.visualizer.Visualizer.7"]]'}
+            data-cms-link={'["copy","features.visualizer.Visualizer.extra1"]'}
+          >
+            {copyText('features.visualizer.Visualizer.7')}
           </Link>
         </div>
         {color && (
-          <p className="notice-box">
-            Bạn đang thử màu{' '}
-            <strong>
+          <p
+            className="notice-box"
+            data-cms-node="features.visualizer.Visualizer.7"
+            data-cms-instance="root"
+            data-cms-text={
+              '[["copy","features.visualizer.Visualizer.8"],["copy","features.visualizer.Visualizer.9"]]'
+            }
+          >
+            {copyText('features.visualizer.Visualizer.8')}{' '}
+            <strong data-cms-node="features.visualizer.Visualizer.6" data-cms-instance="root">
               {color.name} — {color.code}
             </strong>
-            . Chọn không gian để bắt đầu.
+            {copyText('features.visualizer.Visualizer.9')}
           </p>
         )}
         {filtered.length ? (
-          <div className="grid-two">
+          <div
+            className="grid-two"
+            data-cms-node="features.visualizer.Visualizer.12"
+            data-cms-instance="root"
+          >
             {filtered.map((space) => (
-              <article className="space-card" key={space.id}>
+              <article
+                className="space-card"
+                key={space.id}
+                data-cms-node="features.visualizer.Visualizer.11"
+                data-cms-instance={editorInstance(space)}
+              >
                 <Link
                   to={`/phoi-mau/khong-gian/${space.id}?buoc=chon-mau${color ? `&mau=${color.code}` : ''}`}
                   className="image-link"
+                  data-cms-node="features.visualizer.Visualizer.79"
+                  data-cms-instance={editorInstance(space)}
                 >
-                  <Picture name={space.image} alt={space.name} />
+                  <Picture
+                    name={space.image}
+                    alt={space.name}
+                    data-cms-node="features.visualizer.Visualizer.8"
+                    data-cms-instance={editorInstance(space)}
+                  />
                 </Link>
-                <p className="eyebrow">
-                  {space.category === 'exterior' ? 'NGOẠI THẤT' : 'NỘI THẤT'} · {space.zones.length}{' '}
-                  VÙNG SƠN
+                <p
+                  className="eyebrow"
+                  data-cms-node="features.visualizer.Visualizer.9"
+                  data-cms-instance={editorInstance(space)}
+                  data-cms-text={'[["copy","features.visualizer.Visualizer.14"]]'}
+                >
+                  {space.category === 'exterior'
+                    ? copyText('features.visualizer.Visualizer.13')
+                    : copyText('features.visualizer.Visualizer.12')}{' '}
+                  · {space.zones.length} {copyText('features.visualizer.Visualizer.14')}
                 </p>
-                <h2>{space.name}</h2>
+                <h2
+                  data-cms-node="features.visualizer.Visualizer.10"
+                  data-cms-instance={editorInstance(space)}
+                >
+                  {space.name}
+                </h2>
                 <ActionLink
                   to={`/phoi-mau/khong-gian/${space.id}?buoc=chon-mau${color ? `&mau=${color.code}` : ''}`}
                   variant="outline"
+                  data-cms-node="features.visualizer.Visualizer.80"
+                  data-cms-instance={editorInstance(space)}
+                  data-cms-text={'[["copy","features.visualizer.Visualizer.15"]]'}
                 >
-                  Chọn không gian này
+                  {copyText('features.visualizer.Visualizer.15')}
                 </ActionLink>
               </article>
             ))}
           </div>
         ) : (
-          <EmptyState title="Chưa có không gian thuộc nhóm này.">Hãy chọn lại bộ lọc.</EmptyState>
+          <EmptyState title={copyText('features.visualizer.Visualizer.11')}>
+            {copyText('features.visualizer.Visualizer.10')}
+          </EmptyState>
         )}
         <ColorDisclaimer />
       </section>
@@ -104,6 +182,8 @@ export function SpaceLibrary() {
 }
 
 export function VisualizerRoute() {
+  const { findColor, findSpace } = useCatalog()
+
   const { id } = useParams()
   const [params] = useSearchParams()
   const space = findSpace(id || '')
@@ -125,25 +205,44 @@ export function VisualizerRoute() {
 }
 
 export function SavedSchemeRoute() {
+  const { findSpace } = useCatalog()
+
+  const copyText = useCopy()
+
   const { id } = useParams()
   const { schemes, ready } = usePreferences()
   if (!ready)
     return (
-      <section className="section container">
-        <p role="status">Đang mở phương án trên thiết bị…</p>
+      <section
+        className="section container"
+        data-cms-node="features.visualizer.Visualizer.15"
+        data-cms-instance="root"
+      >
+        <p
+          role="status"
+          data-cms-node="features.visualizer.Visualizer.14"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","features.visualizer.Visualizer.16"]]'}
+        >
+          {copyText('features.visualizer.Visualizer.16')}
+        </p>
       </section>
     )
   const scheme = schemes.find((item) => item.id === id)
   const space = scheme && findSpace(scheme.spaceId)
   if (!scheme || !space)
     return (
-      <section className="section container">
+      <section
+        className="section container"
+        data-cms-node="features.visualizer.Visualizer.16"
+        data-cms-instance="root"
+      >
         <EmptyState
-          title="Không tìm thấy phương án trên thiết bị này."
-          to="/phoi-mau"
-          action="Tạo phương án mới"
+          title={copyText('features.visualizer.Visualizer.18')}
+          to={copyText('features.visualizer.Visualizer.extra2')}
+          action={copyText('features.visualizer.Visualizer.19')}
         >
-          Phương án được lưu cục bộ. Hãy mở bằng trình duyệt đã lưu hoặc tạo phương án mới.
+          {copyText('features.visualizer.Visualizer.17')}
         </EmptyState>
       </section>
     )
@@ -161,6 +260,10 @@ function Editor({
   initialCode?: string
   paletteCodes?: string[]
 }) {
+  const { colors, findColor, imageUrl } = useCatalog()
+
+  const copyText = useCopy()
+
   const defaults = Object.fromEntries(space.zones.map((zone) => [zone.id, zone.initialColor]))
   const startColors = saved?.colors || {
     ...Object.fromEntries(
@@ -188,23 +291,37 @@ function Editor({
     .sort((a, b) => Number(favorites.includes(b.code)) - Number(favorites.includes(a.code)))
   const selectedZone = space.zones.find((item) => item.id === zone)!
   const stage = (large = false) => (
-    <div className={styles.stage} style={{ aspectRatio: `${space.width}/${space.height}` }}>
+    <div
+      className={styles.stage}
+      style={{ aspectRatio: `${space.width}/${space.height}` }}
+      data-cms-node="features.visualizer.Visualizer.26"
+      data-cms-instance="root"
+    >
       <img
         ref={large ? undefined : imageRef}
         src={imageUrl(space.image)}
         alt={space.name}
         width={space.width}
         height={space.height}
+        data-cms-node="features.visualizer.Visualizer.17"
+        data-cms-instance="root"
       />
       <svg
         className={styles.overlay}
         viewBox={`0 0 ${space.width} ${space.height}`}
         role="group"
-        aria-label="Các vùng sơn trên phối cảnh"
+        aria-label={copyText('features.visualizer.Visualizer.20')}
         style={compare ? { clipPath: `inset(0 ${100 - reveal}% 0 0)` } : undefined}
+        data-cms-node="features.visualizer.Visualizer.21"
+        data-cms-instance="root"
+        data-cms-aria-label={'["copy","features.visualizer.Visualizer.20"]'}
       >
         {space.zones.map((item) => (
-          <g key={item.id}>
+          <g
+            key={item.id}
+            data-cms-node="features.visualizer.Visualizer.20"
+            data-cms-instance={editorInstance(item)}
+          >
             <path
               d={item.path}
               fill={findColor(history.present[item.id])?.hex}
@@ -212,7 +329,10 @@ function Editor({
               style={{ mixBlendMode: 'multiply', opacity: 0.74 }}
               role="button"
               tabIndex={0}
-              aria-label={`Chọn vùng ${item.name}`}
+              aria-label={copyText('features.visualizer.Visualizer.extra3').replaceAll(
+                '{0}',
+                String(item.name),
+              )}
               aria-pressed={zone === item.id}
               onClick={() => setZone(item.id)}
               onKeyDown={(event) => {
@@ -221,6 +341,8 @@ function Editor({
                   setZone(item.id)
                 }
               }}
+              data-cms-node="features.visualizer.Visualizer.18"
+              data-cms-instance={editorInstance(item)}
             />
             <path
               d={item.path}
@@ -230,16 +352,39 @@ function Editor({
               strokeWidth="1.5"
               strokeDasharray="4 3"
               pointerEvents="none"
+              data-cms-node="features.visualizer.Visualizer.19"
+              data-cms-instance={editorInstance(item)}
             />
           </g>
         ))}
       </svg>
       {compare && (
         <>
-          <span className={styles.beforeLabel}>SAU</span>
-          <span className={styles.afterLabel}>TRƯỚC</span>
-          <span className={styles.splitLine} style={{ left: `${reveal}%` }}>
-            <span>↔</span>
+          <span
+            className={styles.beforeLabel}
+            data-cms-node="features.visualizer.Visualizer.22"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","features.visualizer.Visualizer.21"]]'}
+          >
+            {copyText('features.visualizer.Visualizer.21')}
+          </span>
+          <span
+            className={styles.afterLabel}
+            data-cms-node="features.visualizer.Visualizer.23"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","features.visualizer.Visualizer.22"]]'}
+          >
+            {copyText('features.visualizer.Visualizer.22')}
+          </span>
+          <span
+            className={styles.splitLine}
+            style={{ left: `${reveal}%` }}
+            data-cms-node="features.visualizer.Visualizer.25"
+            data-cms-instance="root"
+          >
+            <span data-cms-node="features.visualizer.Visualizer.24" data-cms-instance="root">
+              ↔
+            </span>
           </span>
         </>
       )}
@@ -250,12 +395,12 @@ function Editor({
     try {
       const image = imageRef.current
       if (!image || !image.complete || !image.naturalWidth)
-        throw new Error('Ảnh chưa tải xong. Vui lòng thử lại.')
+        throw new Error(copyText('features.visualizer.Visualizer.23'))
       const canvas = document.createElement('canvas')
       canvas.width = space.width
       canvas.height = space.height
       const context = canvas.getContext('2d')
-      if (!context) throw new Error('Trình duyệt không hỗ trợ xuất ảnh.')
+      if (!context) throw new Error(copyText('features.visualizer.Visualizer.24'))
       context.drawImage(image, 0, 0, space.width, space.height)
       context.globalCompositeOperation = 'multiply'
       context.globalAlpha = 0.74
@@ -265,14 +410,17 @@ function Editor({
       }
       const blob = await new Promise<Blob>((resolve, reject) =>
         canvas.toBlob(
-          (value) => (value ? resolve(value) : reject(new Error('Không xuất được ảnh.'))),
+          (value) =>
+            value
+              ? resolve(value)
+              : reject(new Error(copyText('features.visualizer.Visualizer.25'))),
           'image/png',
         ),
       )
       downloadFile(`minolux-${space.id}.png`, blob)
-      notify('Đã xuất ảnh phối màu. Màu chỉ mang tính minh họa.')
+      notify(copyText('features.visualizer.Visualizer.26'))
     } catch (cause) {
-      notify(cause instanceof Error ? cause.message : 'Không xuất được ảnh. Vui lòng thử lại.')
+      notify(cause instanceof Error ? cause.message : copyText('features.visualizer.Visualizer.27'))
     } finally {
       setExporting(false)
     }
@@ -280,91 +428,211 @@ function Editor({
   return (
     <>
       <PageHeading
-        title={saved ? saved.name : 'Áp dụng màu theo vùng.'}
-        eyebrow="Thử phối màu"
-        parent={{ label: 'Mẫu nhà phối màu', to: '/phoi-mau' }}
-        description="Chọn vùng kiến trúc và thử sắc độ. Kết cấu, ánh sáng của ảnh được giữ lại để tham khảo."
+        title={saved ? saved.name : copyText('features.visualizer.Visualizer.28')}
+        eyebrow={copyText('features.visualizer.Visualizer.29')}
+        parent={{
+          label: copyText('features.visualizer.Visualizer.30'),
+          to: copyText('features.visualizer.Visualizer.extra4'),
+        }}
+        description={copyText('features.visualizer.Visualizer.31')}
       />
-      <section className="section container">
-        <ol className={styles.steps}>
-          <li>
-            <Link to="/phoi-mau">1 · Chọn không gian</Link>
-          </li>
-          <li>
+      <section
+        className="section container"
+        data-cms-node="features.visualizer.Visualizer.72"
+        data-cms-instance="root"
+      >
+        <ol
+          className={styles.steps}
+          data-cms-node="features.visualizer.Visualizer.30"
+          data-cms-instance="root"
+        >
+          <li data-cms-node="features.visualizer.Visualizer.27" data-cms-instance="root">
             <Link
-              to={`/phoi-mau/khong-gian/${space.id}?buoc=chon-mau&bang-mau=${Object.values(history.present).join(',')}`}
+              to={copyText('features.visualizer.Visualizer.extra5')}
+              data-cms-node="features.visualizer.Visualizer.81"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.32"]]'}
+              data-cms-link={'["copy","features.visualizer.Visualizer.extra5"]'}
             >
-              2 · Chọn sắc độ
+              {copyText('features.visualizer.Visualizer.32')}
             </Link>
           </li>
-          <li aria-current="step">3 · Thử phối màu</li>
+          <li data-cms-node="features.visualizer.Visualizer.28" data-cms-instance="root">
+            <Link
+              to={`/phoi-mau/khong-gian/${space.id}?buoc=chon-mau&bang-mau=${Object.values(history.present).join(',')}`}
+              data-cms-node="features.visualizer.Visualizer.82"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.33"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.33')}
+            </Link>
+          </li>
+          <li
+            aria-current="step"
+            data-cms-node="features.visualizer.Visualizer.29"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","features.visualizer.Visualizer.34"]]'}
+          >
+            {copyText('features.visualizer.Visualizer.34')}
+          </li>
         </ol>
-        <div className={styles.editor}>
-          <div>
-            <p className="eyebrow">
-              {space.name} / VÙNG CHỌN: {selectedZone.name}
+        <div
+          className={styles.editor}
+          data-cms-node="features.visualizer.Visualizer.71"
+          data-cms-instance="root"
+        >
+          <div data-cms-node="features.visualizer.Visualizer.51" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="features.visualizer.Visualizer.31"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.35"]]'}
+            >
+              {space.name}
+              {copyText('features.visualizer.Visualizer.35')}
+              {selectedZone.name}
             </p>
-            <div className={styles.toolbar}>
+            <div
+              className={styles.toolbar}
+              data-cms-node="features.visualizer.Visualizer.37"
+              data-cms-instance="root"
+            >
               <button
                 type="button"
                 disabled={!history.past.length}
                 onClick={() => dispatch({ type: 'undo' })}
+                data-cms-node="features.visualizer.Visualizer.32"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.36"]]'}
               >
-                ↶ Hoàn tác
+                {copyText('features.visualizer.Visualizer.36')}
               </button>
               <button
                 type="button"
                 disabled={!history.future.length}
                 onClick={() => dispatch({ type: 'redo' })}
+                data-cms-node="features.visualizer.Visualizer.33"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.37"]]'}
               >
-                ↷ Làm lại
+                {copyText('features.visualizer.Visualizer.37')}
               </button>
-              <button type="button" aria-pressed={compare} onClick={() => setCompare(!compare)}>
-                ◧ Xem trước / sau
+              <button
+                type="button"
+                aria-pressed={compare}
+                onClick={() => setCompare(!compare)}
+                data-cms-node="features.visualizer.Visualizer.34"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.38"]]'}
+              >
+                {copyText('features.visualizer.Visualizer.38')}
               </button>
-              <button type="button" onClick={() => setZoom(true)}>
-                ⤢ Phóng to
+              <button
+                type="button"
+                onClick={() => setZoom(true)}
+                data-cms-node="features.visualizer.Visualizer.35"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.39"]]'}
+              >
+                {copyText('features.visualizer.Visualizer.39')}
               </button>
-              <button type="button" onClick={() => dispatch({ type: 'reset', colors: defaults })}>
-                Đặt lại
+              <button
+                type="button"
+                onClick={() => dispatch({ type: 'reset', colors: defaults })}
+                data-cms-node="features.visualizer.Visualizer.36"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.40"]]'}
+              >
+                {copyText('features.visualizer.Visualizer.40')}
               </button>
             </div>
             {stage()}
             {compare && (
-              <label className={styles.rangeLabel}>
-                Kéo để so sánh trước / sau
+              <label
+                className={styles.rangeLabel}
+                data-cms-node="features.visualizer.Visualizer.39"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.41"]]'}
+              >
+                {copyText('features.visualizer.Visualizer.41')}
                 <input
                   type="range"
                   min={0}
                   max={100}
                   value={reveal}
                   onChange={(event) => setReveal(Number(event.target.value))}
+                  data-cms-node="features.visualizer.Visualizer.38"
+                  data-cms-instance="root"
                 />
               </label>
             )}
             <ColorDisclaimer />
-            <div className={styles.assignments}>
-              <h3>Bảng màu đang áp dụng</h3>
+            <div
+              className={styles.assignments}
+              data-cms-node="features.visualizer.Visualizer.46"
+              data-cms-instance="root"
+            >
+              <h3
+                data-cms-node="features.visualizer.Visualizer.40"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.visualizer.Visualizer.42"]]'}
+              >
+                {copyText('features.visualizer.Visualizer.42')}
+              </h3>
               {space.zones.map((item) => (
-                <div key={item.id}>
-                  <span>{item.name}</span>
-                  <strong>
-                    <i style={{ backgroundColor: findColor(history.present[item.id])?.hex }} />
+                <div
+                  key={item.id}
+                  data-cms-node="features.visualizer.Visualizer.45"
+                  data-cms-instance={editorInstance(item)}
+                >
+                  <span
+                    data-cms-node="features.visualizer.Visualizer.41"
+                    data-cms-instance={editorInstance(item)}
+                  >
+                    {item.name}
+                  </span>
+                  <strong
+                    data-cms-node="features.visualizer.Visualizer.44"
+                    data-cms-instance={editorInstance(item)}
+                  >
+                    <i
+                      style={{ backgroundColor: findColor(history.present[item.id])?.hex }}
+                      data-cms-node="features.visualizer.Visualizer.42"
+                      data-cms-instance={editorInstance(item)}
+                    />
                     {findColor(history.present[item.id])?.name}
-                    <small>{history.present[item.id]}</small>
+                    <small
+                      data-cms-node="features.visualizer.Visualizer.43"
+                      data-cms-instance={editorInstance(item)}
+                    >
+                      {history.present[item.id]}
+                    </small>
                   </strong>
                 </div>
               ))}
             </div>
-            <div className="button-group">
+            <div
+              className="button-group"
+              data-cms-node="features.visualizer.Visualizer.50"
+              data-cms-instance="root"
+            >
               <button
                 type="button"
                 className="button outline"
                 onClick={() => void exportImage()}
                 disabled={exporting}
+                data-cms-node="features.visualizer.Visualizer.48"
+                data-cms-instance="root"
               >
-                <Icon name="download" width={18} />
-                {exporting ? 'Đang xuất ảnh…' : 'Xuất ảnh phối màu'}
+                <Icon
+                  name="download"
+                  width={18}
+                  data-cms-node="features.visualizer.Visualizer.47"
+                  data-cms-instance="root"
+                />
+                {exporting
+                  ? copyText('features.visualizer.Visualizer.44')
+                  : copyText('features.visualizer.Visualizer.43')}
               </button>
               {saved && (
                 <button
@@ -376,56 +644,147 @@ function Editor({
                       JSON.stringify({ ...saved, colors: history.present }, null, 2),
                     )
                   }
+                  data-cms-node="features.visualizer.Visualizer.49"
+                  data-cms-instance="root"
+                  data-cms-text={'[["copy","features.visualizer.Visualizer.45"]]'}
                 >
-                  Tải thông tin phương án
+                  {copyText('features.visualizer.Visualizer.45')}
                 </button>
               )}
             </div>
           </div>
-          <aside className={styles.panel}>
-            <h2>Chọn vùng sơn</h2>
-            <div className={styles.zones}>
+          <aside
+            className={styles.panel}
+            data-cms-node="features.visualizer.Visualizer.70"
+            data-cms-instance="root"
+          >
+            <h2
+              data-cms-node="features.visualizer.Visualizer.52"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.46"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.46')}
+            </h2>
+            <div
+              className={styles.zones}
+              data-cms-node="features.visualizer.Visualizer.58"
+              data-cms-instance="root"
+            >
               {space.zones.map((item) => (
                 <button
                   type="button"
                   key={item.id}
                   aria-pressed={zone === item.id}
                   onClick={() => setZone(item.id)}
+                  data-cms-node="features.visualizer.Visualizer.57"
+                  data-cms-instance={editorInstance(item)}
                 >
-                  <i style={{ backgroundColor: findColor(history.present[item.id])?.hex }} />
-                  <span>
+                  <i
+                    style={{ backgroundColor: findColor(history.present[item.id])?.hex }}
+                    data-cms-node="features.visualizer.Visualizer.53"
+                    data-cms-instance={editorInstance(item)}
+                  />
+                  <span
+                    data-cms-node="features.visualizer.Visualizer.55"
+                    data-cms-instance={editorInstance(item)}
+                  >
                     {item.name}
-                    <small>{findColor(history.present[item.id])?.name}</small>
+                    <small
+                      data-cms-node="features.visualizer.Visualizer.54"
+                      data-cms-instance={editorInstance(item)}
+                    >
+                      {findColor(history.present[item.id])?.name}
+                    </small>
                   </span>
-                  {zone === item.id && <Icon name="check" width={18} />}
+                  {zone === item.id && (
+                    <Icon
+                      name="check"
+                      width={18}
+                      data-cms-node="features.visualizer.Visualizer.56"
+                      data-cms-instance={editorInstance(item)}
+                    />
+                  )}
                 </button>
               ))}
             </div>
-            <h3>Dải màu cho không gian</h3>
+            <h3
+              data-cms-node="features.visualizer.Visualizer.59"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.47"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.47')}
+            </h3>
             {paletteCodes.length > 0 && (
-              <button className="text-button" type="button" onClick={() => setShowAll(!showAll)}>
-                {showAll ? 'Xem dải màu đã chọn' : 'Xem toàn bộ thư viện'}
+              <button
+                className="text-button"
+                type="button"
+                onClick={() => setShowAll(!showAll)}
+                data-cms-node="features.visualizer.Visualizer.60"
+                data-cms-instance="root"
+              >
+                {showAll
+                  ? copyText('features.visualizer.Visualizer.49')
+                  : copyText('features.visualizer.Visualizer.48')}
               </button>
             )}
-            <p className="fine-print">
-              Chọn sắc độ để áp dụng cho{' '}
-              <strong>{selectedZone.name.toLocaleLowerCase('vi')}</strong>. Màu yêu thích được xếp
-              trước.
+            <p
+              className="fine-print"
+              data-cms-node="features.visualizer.Visualizer.62"
+              data-cms-instance="root"
+              data-cms-text={
+                '[["copy","features.visualizer.Visualizer.50"],["copy","features.visualizer.Visualizer.51"]]'
+              }
+            >
+              {copyText('features.visualizer.Visualizer.50')}{' '}
+              <strong data-cms-node="features.visualizer.Visualizer.61" data-cms-instance="root">
+                {selectedZone.name.toLocaleLowerCase('vi')}
+              </strong>
+              {copyText('features.visualizer.Visualizer.51')}
             </p>
-            <div className={styles.palette}>
+            <div
+              className={styles.palette}
+              data-cms-node="features.visualizer.Visualizer.68"
+              data-cms-instance="root"
+            >
               {palette.map((color) => (
                 <button
                   type="button"
                   key={color.code}
-                  aria-label={`Áp dụng ${color.name}`}
+                  aria-label={copyText('features.visualizer.Visualizer.extra6').replaceAll(
+                    '{0}',
+                    String(color.name),
+                  )}
                   aria-pressed={history.present[zone] === color.code}
                   onClick={() => dispatch({ type: 'paint', zone, color: color.code })}
+                  data-cms-node="features.visualizer.Visualizer.67"
+                  data-cms-instance={editorInstance(color)}
                 >
-                  <span style={{ backgroundColor: color.hex }}>
-                    {history.present[zone] === color.code && <Icon name="check" width={18} />}
+                  <span
+                    style={{ backgroundColor: color.hex }}
+                    data-cms-node="features.visualizer.Visualizer.64"
+                    data-cms-instance={editorInstance(color)}
+                  >
+                    {history.present[zone] === color.code && (
+                      <Icon
+                        name="check"
+                        width={18}
+                        data-cms-node="features.visualizer.Visualizer.63"
+                        data-cms-instance={editorInstance(color)}
+                      />
+                    )}
                   </span>
-                  <strong>{color.name}</strong>
-                  <small>{color.code}</small>
+                  <strong
+                    data-cms-node="features.visualizer.Visualizer.65"
+                    data-cms-instance={editorInstance(color)}
+                  >
+                    {color.name}
+                  </strong>
+                  <small
+                    data-cms-node="features.visualizer.Visualizer.66"
+                    data-cms-instance={editorInstance(color)}
+                  >
+                    {color.code}
+                  </small>
                 </button>
               ))}
             </div>
@@ -434,11 +793,21 @@ function Editor({
               className="button"
               disabled={!ready}
               onClick={() => setSaving(true)}
+              data-cms-node="features.visualizer.Visualizer.69"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.52"]]'}
             >
-              Lưu phương án
+              {copyText('features.visualizer.Visualizer.52')}
             </button>
-            <ActionLink to="/phoi-mau" variant="outline">
-              Đổi phối cảnh
+            <ActionLink
+              to={copyText('features.visualizer.Visualizer.extra7')}
+              variant="outline"
+              data-cms-node="features.visualizer.Visualizer.83"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.53"]]'}
+              data-cms-link={'["copy","features.visualizer.Visualizer.extra7"]'}
+            >
+              {copyText('features.visualizer.Visualizer.53')}
             </ActionLink>
           </aside>
         </div>
@@ -450,7 +819,10 @@ function Editor({
         </Modal>
       )}
       {saving && (
-        <Modal title="Lưu phương án phối màu" onClose={() => setSaving(false)}>
+        <Modal
+          title={copyText('features.visualizer.Visualizer.57')}
+          onClose={() => setSaving(false)}
+        >
           <form
             onSubmit={(event) => {
               event.preventDefault()
@@ -467,22 +839,41 @@ function Editor({
               setSaving(false)
               navigate(`/phoi-mau/phuong-an/${scheme.id}`)
             }}
+            data-cms-node="features.visualizer.Visualizer.77"
+            data-cms-instance="root"
           >
-            <label className="field">
-              Tên phương án
+            <label
+              className="field"
+              data-cms-node="features.visualizer.Visualizer.74"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.54"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.54')}
               <input
                 value={name}
                 onChange={(event) => setName(event.target.value)}
                 maxLength={100}
                 required
+                data-cms-node="features.visualizer.Visualizer.73"
+                data-cms-instance="root"
               />
             </label>
-            <p className="fine-print">
-              Lưu trên trình duyệt này. Bạn có thể tải ảnh hoặc thông tin phương án để giữ một bản
-              riêng.
+            <p
+              className="fine-print"
+              data-cms-node="features.visualizer.Visualizer.75"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.55"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.55')}
             </p>
-            <button type="submit" className="button">
-              Lưu vào bộ sưu tập
+            <button
+              type="submit"
+              className="button"
+              data-cms-node="features.visualizer.Visualizer.76"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.visualizer.Visualizer.56"]]'}
+            >
+              {copyText('features.visualizer.Visualizer.56')}
             </button>
           </form>
         </Modal>

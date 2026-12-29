@@ -1,20 +1,22 @@
 # Hợp đồng API tích hợp MINOLUX
 
+Tài liệu này dành cho dịch vụ chi nhánh, liên hệ và bảo hành. API quản trị nội dung `/api/admin` đã được xây riêng và được cấu hình theo [hướng dẫn admin](admin.md).
+
 Frontend đã có adapter cho hợp đồng dưới đây. Chưa có máy chủ, dữ liệu khách hàng hoặc tài khoản SMS được cung cấp trong dự án. Không cấu hình `VITE_API_URL` để chạy chế độ minh họa rõ ràng. Chỉ bật URL khi máy chủ đã thực hiện đầy đủ xác thực và kiểm tra quyền; biến này là URL công khai, không phải nơi đặt khóa API.
 
 Base URL nên cùng origin, ví dụ `/api`; dùng HTTPS khi khác origin. Các endpoint trả JSON, thời gian là epoch milliseconds, ngày lịch là `YYYY-MM-DD`. Client có timeout 15 giây và hủy request khi rời trang. Response không đúng cấu trúc bị từ chối.
 
-| Method | Đường dẫn | Request | Response thành công |
-| --- | --- | --- | --- |
-| GET | `/branches` | Không | Mảng `Branch` |
-| GET | `/branches/:slug` | Không | Một `Branch` |
-| POST | `/inquiries` | `{name, phone, email, topic, message, consent}` | `{reference: string}` |
-| POST | `/warranty/challenges` | `{phone: string}` | `{id: string, expiresAt: number, resendAt: number}` |
-| POST | `/warranty/session` | `{challengeId: string, code: string}` | `{expiresAt: number}` và cookie phiên |
-| GET | `/warranty/records` | Cookie phiên | Mảng `WarrantyRecord` thuộc người đã xác thực |
-| GET | `/warranty/records/:id` | Cookie phiên | Một `WarrantyRecord` đã kiểm tra quyền |
-| POST | `/warranty/records/:id/support` | `{message: string}` và cookie | `{reference: string}` |
-| POST | `/warranty/logout` | Cookie phiên | `204`, hủy phiên tại server và cookie |
+| Method | Đường dẫn                       | Request                                         | Response thành công                                 |
+| ------ | ------------------------------- | ----------------------------------------------- | --------------------------------------------------- |
+| GET    | `/branches`                     | Không                                           | Mảng `Branch`                                       |
+| GET    | `/branches/:slug`               | Không                                           | Một `Branch`                                        |
+| POST   | `/inquiries`                    | `{name, phone, email, topic, message, consent}` | `{reference: string}`                               |
+| POST   | `/warranty/challenges`          | `{phone: string}`                               | `{id: string, expiresAt: number, resendAt: number}` |
+| POST   | `/warranty/session`             | `{challengeId: string, code: string}`           | `{expiresAt: number}` và cookie phiên               |
+| GET    | `/warranty/records`             | Cookie phiên                                    | Mảng `WarrantyRecord` thuộc người đã xác thực       |
+| GET    | `/warranty/records/:id`         | Cookie phiên                                    | Một `WarrantyRecord` đã kiểm tra quyền              |
+| POST   | `/warranty/records/:id/support` | `{message: string}` và cookie                   | `{reference: string}`                               |
+| POST   | `/warranty/logout`              | Cookie phiên                                    | `204`, hủy phiên tại server và cookie               |
 
 ```ts
 interface Branch {

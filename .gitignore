@@ -28,3 +28,6 @@ test-results
 *.njsproj
 *.sln
 *.sw?
+
+# Local compiled admin API for Vite preview
+.admin-server

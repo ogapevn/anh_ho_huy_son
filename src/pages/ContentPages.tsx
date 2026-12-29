@@ -1,6 +1,7 @@
+import { editorInstance } from '../content/editor-instance'
+import { useCatalog, useSite } from '../content/content-context'
+import { useCopy } from '../content/content-context'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { colors, products, regions, stories } from '../content/catalog'
-import { site } from '../content/site'
 import { normalizeSearch } from '../services/storage'
 import {
   ActionLink,
@@ -14,27 +15,72 @@ import {
 import { Icon } from '../components/ui/Icon'
 
 export function RegionIndex() {
+  const { regions } = useCatalog()
+
+  const copyText = useCopy()
+
   return (
     <>
       <PageHeading
-        title="Mỗi vùng đất, một câu chuyện."
-        eyebrow="Câu chuyện vùng miền"
-        description="Tìm cảm hứng từ khí hậu, cảnh quan và nhịp sống của những nơi chốn thân thuộc."
+        title={copyText('pages.ContentPages.1')}
+        eyebrow={copyText('pages.ContentPages.2')}
+        description={copyText('pages.ContentPages.3')}
       />
-      <section className="section container">
-        <div className="grid-three">
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.7"
+        data-cms-instance="root"
+      >
+        <div className="grid-three" data-cms-node="pages.ContentPages.6" data-cms-instance="root">
           {regions.map((region, index) => (
-            <article className="story-card" key={region.id}>
-              <Link to={`/vung-mien/${region.slug}`} className="image-link">
-                <Picture name={region.image} alt={region.name} />
+            <article
+              className="story-card"
+              key={region.id}
+              data-cms-node="pages.ContentPages.5"
+              data-cms-instance={editorInstance(region)}
+            >
+              <Link
+                to={`/vung-mien/${region.slug}`}
+                className="image-link"
+                data-cms-node="pages.ContentPages.101"
+                data-cms-instance={editorInstance(region)}
+              >
+                <Picture
+                  name={region.image}
+                  alt={region.name}
+                  data-cms-node="pages.ContentPages.1"
+                  data-cms-instance={editorInstance(region)}
+                />
               </Link>
-              <p className="eyebrow">CHƯƠNG 0{index + 1}</p>
-              <h2>
-                <Link to={`/vung-mien/${region.slug}`}>{region.name}</Link>
+              <p
+                className="eyebrow"
+                data-cms-node="pages.ContentPages.2"
+                data-cms-instance={editorInstance(region)}
+                data-cms-text={'[["copy","pages.ContentPages.4"]]'}
+              >
+                {copyText('pages.ContentPages.4')}
+                {index + 1}
+              </p>
+              <h2 data-cms-node="pages.ContentPages.3" data-cms-instance={editorInstance(region)}>
+                <Link
+                  to={`/vung-mien/${region.slug}`}
+                  data-cms-node="pages.ContentPages.102"
+                  data-cms-instance={editorInstance(region)}
+                >
+                  {region.name}
+                </Link>
               </h2>
-              <p>{region.intro}</p>
-              <ActionLink to={`/vung-mien/${region.slug}`} variant="outline">
-                Khám phá vùng miền
+              <p data-cms-node="pages.ContentPages.4" data-cms-instance={editorInstance(region)}>
+                {region.intro}
+              </p>
+              <ActionLink
+                to={`/vung-mien/${region.slug}`}
+                variant="outline"
+                data-cms-node="pages.ContentPages.103"
+                data-cms-instance={editorInstance(region)}
+                data-cms-text={'[["copy","pages.ContentPages.5"]]'}
+              >
+                {copyText('pages.ContentPages.5')}
               </ActionLink>
             </article>
           ))}
@@ -45,6 +91,10 @@ export function RegionIndex() {
 }
 
 export function RegionDetail() {
+  const { regions, stories } = useCatalog()
+
+  const copyText = useCopy()
+
   const { slug } = useParams()
   const region = regions.find((item) => item.slug === slug)
   if (!region) return <NotFound />
@@ -53,50 +103,131 @@ export function RegionDetail() {
       <PageHeading
         title={region.title}
         eyebrow={region.name}
-        parent={{ label: 'Vùng miền', to: '/vung-mien' }}
+        parent={{
+          label: copyText('pages.ContentPages.6'),
+          to: copyText('pages.ContentPages.extra1'),
+        }}
         description={region.intro}
       />
-      <div className="container">
+      <div className="container" data-cms-node="pages.ContentPages.9" data-cms-instance="root">
         <Picture
           className="wide-hero"
           name={region.image}
-          alt={`Cảnh quan kiến trúc ${region.name}`}
+          alt={copyText('pages.ContentPages.extra2').replaceAll('{0}', String(region.name))}
           priority
+          data-cms-node="pages.ContentPages.8"
+          data-cms-instance="root"
         />
       </div>
-      <section className="section container">
-        <div className="editorial-columns">
-          <div>
-            <p className="eyebrow">TỪ CẢNH QUAN ĐẾN SẮC ĐỘ</p>
-            <h2>Bảng màu từ thiên nhiên</h2>
-            <p>
-              Quan sát ánh sáng và những vật liệu địa phương để tìm bảng màu phù hợp với nhịp sống
-              của bạn.
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.15"
+        data-cms-instance="root"
+      >
+        <div
+          className="editorial-columns"
+          data-cms-node="pages.ContentPages.14"
+          data-cms-instance="root"
+        >
+          <div data-cms-node="pages.ContentPages.13" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="pages.ContentPages.10"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.7"]]'}
+            >
+              {copyText('pages.ContentPages.7')}
+            </p>
+            <h2
+              data-cms-node="pages.ContentPages.11"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.8"]]'}
+            >
+              {copyText('pages.ContentPages.8')}
+            </h2>
+            <p
+              data-cms-node="pages.ContentPages.12"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.9"]]'}
+            >
+              {copyText('pages.ContentPages.9')}
             </p>
           </div>
           <PaletteStrip codes={region.colorCodes} />
         </div>
       </section>
-      <section className="section surface">
-        <div className="container editorial-columns">
-          <div>
-            <p className="eyebrow">ĐIỀU KIỆN MÔI TRƯỜNG</p>
-            <h2>Kiến trúc thích ứng với nơi chốn</h2>
-            <p>{region.climate}</p>
+      <section
+        className="section surface"
+        data-cms-node="pages.ContentPages.25"
+        data-cms-instance="root"
+      >
+        <div
+          className="container editorial-columns"
+          data-cms-node="pages.ContentPages.24"
+          data-cms-instance="root"
+        >
+          <div data-cms-node="pages.ContentPages.19" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="pages.ContentPages.16"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.10"]]'}
+            >
+              {copyText('pages.ContentPages.10')}
+            </p>
+            <h2
+              data-cms-node="pages.ContentPages.17"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.11"]]'}
+            >
+              {copyText('pages.ContentPages.11')}
+            </h2>
+            <p data-cms-node="pages.ContentPages.18" data-cms-instance="root">
+              {region.climate}
+            </p>
           </div>
-          <div>
-            <p className="eyebrow">TIẾP CẬN CHẤT LIỆU</p>
-            <h2>Thấu hiểu từ bề mặt</h2>
-            <p>{region.approach}</p>
-            <ActionLink to="/san-pham" variant="outline">
-              Khám phá vật liệu
+          <div data-cms-node="pages.ContentPages.23" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="pages.ContentPages.20"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.12"]]'}
+            >
+              {copyText('pages.ContentPages.12')}
+            </p>
+            <h2
+              data-cms-node="pages.ContentPages.21"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.13"]]'}
+            >
+              {copyText('pages.ContentPages.13')}
+            </h2>
+            <p data-cms-node="pages.ContentPages.22" data-cms-instance="root">
+              {region.approach}
+            </p>
+            <ActionLink
+              to={copyText('pages.ContentPages.extra3')}
+              variant="outline"
+              data-cms-node="pages.ContentPages.104"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.14"]]'}
+              data-cms-link={'["copy","pages.ContentPages.extra3"]'}
+            >
+              {copyText('pages.ContentPages.14')}
             </ActionLink>
           </div>
         </div>
       </section>
-      <section className="section container">
-        <SectionTitle eyebrow="CẢM HỨNG ĐỊA PHƯƠNG" title="Không gian & câu chuyện liên quan" />
-        <div className="grid-three">
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.27"
+        data-cms-instance="root"
+      >
+        <SectionTitle
+          eyebrow={copyText('pages.ContentPages.15')}
+          title={copyText('pages.ContentPages.16')}
+        />
+        <div className="grid-three" data-cms-node="pages.ContentPages.26" data-cms-instance="root">
           {stories
             .filter((story) => story.region === region.id)
             .map((story) => (
@@ -109,15 +240,23 @@ export function RegionDetail() {
 }
 
 export function StoryIndex() {
+  const { stories } = useCatalog()
+
+  const copyText = useCopy()
+
   return (
     <>
       <PageHeading
-        title="Những câu chuyện của sắc màu."
-        eyebrow="Góc cảm hứng"
-        description="Từ một khoảng xanh để thở đến ngôi nhà đi qua những mùa. Cùng khám phá cảm hứng cho không gian sống."
+        title={copyText('pages.ContentPages.17')}
+        eyebrow={copyText('pages.ContentPages.18')}
+        description={copyText('pages.ContentPages.19')}
       />
-      <section className="section container">
-        <div className="grid-two">
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.29"
+        data-cms-instance="root"
+      >
+        <div className="grid-two" data-cms-node="pages.ContentPages.28" data-cms-instance="root">
           {stories.map((story) => (
             <StoryCard key={story.slug} story={story} />
           ))}
@@ -128,6 +267,10 @@ export function StoryIndex() {
 }
 
 export function StoryDetail() {
+  const { stories } = useCatalog()
+
+  const copyText = useCopy()
+
   const { slug } = useParams()
   const story = stories.find((item) => item.slug === slug)
   if (!story) return <NotFound />
@@ -136,40 +279,104 @@ export function StoryDetail() {
       <PageHeading
         title={story.title}
         eyebrow={story.category}
-        parent={{ label: 'Câu chuyện', to: '/cau-chuyen' }}
+        parent={{
+          label: copyText('pages.ContentPages.20'),
+          to: copyText('pages.ContentPages.extra4'),
+        }}
         description={story.subtitle}
       />
-      <div className="container">
-        <Picture className="wide-hero" name={story.image} alt={story.title} priority />
+      <div className="container" data-cms-node="pages.ContentPages.31" data-cms-instance="root">
+        <Picture
+          className="wide-hero"
+          name={story.image}
+          alt={story.title}
+          priority
+          data-cms-node="pages.ContentPages.30"
+          data-cms-instance="root"
+        />
       </div>
-      <article className="section article">
-        <p className="eyebrow">CẢM HỨNG MINOLUX · 5 PHÚT ĐỌC</p>
+      <article
+        className="section article"
+        data-cms-node="pages.ContentPages.40"
+        data-cms-instance="root"
+      >
+        <p
+          className="eyebrow"
+          data-cms-node="pages.ContentPages.32"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.21"]]'}
+        >
+          {copyText('pages.ContentPages.21')}
+        </p>
         {story.paragraphs.map((paragraph, index) => (
-          <div key={paragraph.title}>
-            <h2>{paragraph.title}</h2>
-            <p>{paragraph.body}</p>
+          <div
+            key={paragraph.title}
+            data-cms-node="pages.ContentPages.36"
+            data-cms-instance={editorInstance(paragraph)}
+          >
+            <h2 data-cms-node="pages.ContentPages.33" data-cms-instance={editorInstance(paragraph)}>
+              {paragraph.title}
+            </h2>
+            <p data-cms-node="pages.ContentPages.34" data-cms-instance={editorInstance(paragraph)}>
+              {paragraph.body}
+            </p>
             {index === 0 && (
               <Picture
                 className="article-picture"
                 name={story.secondaryImage}
                 alt={story.subtitle}
+                data-cms-node="pages.ContentPages.35"
+                data-cms-instance={editorInstance(paragraph)}
               />
             )}
           </div>
         ))}
-        <h2>Sắc độ trong câu chuyện</h2>
+        <h2
+          data-cms-node="pages.ContentPages.37"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.22"]]'}
+        >
+          {copyText('pages.ContentPages.22')}
+        </h2>
         <PaletteStrip codes={story.colorCodes} />
-        <div className="article-actions">
-          <ActionLink to="/phoi-mau">Thử phối màu cho ngôi nhà</ActionLink>
-          <button className="button outline" type="button" onClick={() => window.print()}>
-            Lưu bài viết / In
+        <div
+          className="article-actions"
+          data-cms-node="pages.ContentPages.39"
+          data-cms-instance="root"
+        >
+          <ActionLink
+            to={copyText('pages.ContentPages.extra5')}
+            data-cms-node="pages.ContentPages.105"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.ContentPages.23"]]'}
+            data-cms-link={'["copy","pages.ContentPages.extra5"]'}
+          >
+            {copyText('pages.ContentPages.23')}
+          </ActionLink>
+          <button
+            className="button outline"
+            type="button"
+            onClick={() => window.print()}
+            data-cms-node="pages.ContentPages.38"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.ContentPages.24"]]'}
+          >
+            {copyText('pages.ContentPages.24')}
           </button>
         </div>
       </article>
-      <section className="section surface">
-        <div className="container">
-          <SectionTitle title="Tiếp nối cảm hứng" />
-          <div className="grid-three">
+      <section
+        className="section surface"
+        data-cms-node="pages.ContentPages.43"
+        data-cms-instance="root"
+      >
+        <div className="container" data-cms-node="pages.ContentPages.42" data-cms-instance="root">
+          <SectionTitle title={copyText('pages.ContentPages.25')} />
+          <div
+            className="grid-three"
+            data-cms-node="pages.ContentPages.41"
+            data-cms-instance="root"
+          >
             {stories
               .filter((item) => item.slug !== story.slug)
               .slice(0, 3)
@@ -184,6 +391,10 @@ export function StoryDetail() {
 }
 
 export function ProductIndex() {
+  const { products } = useCatalog()
+
+  const copyText = useCopy()
+
   const [params, setParams] = useSearchParams()
   const query = params.get('q') || ''
   const filtered = products.filter((product) =>
@@ -192,45 +403,114 @@ export function ProductIndex() {
   return (
     <>
       <PageHeading
-        title="Mỗi bề mặt, một câu chuyện riêng."
-        eyebrow="Khám phá chất liệu"
-        description="Khám phá chất liệu qua ứng dụng, cảm hứng và sắc độ. Hồ sơ sản phẩm trong bộ thiết kế đang chờ xác nhận thông số chính thức."
+        title={copyText('pages.ContentPages.26')}
+        eyebrow={copyText('pages.ContentPages.27')}
+        description={copyText('pages.ContentPages.28')}
       />
-      <section className="section container">
-        <div className="filter-toolbar">
-          <label>
-            Tìm chất liệu
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.56"
+        data-cms-instance="root"
+      >
+        <div
+          className="filter-toolbar"
+          data-cms-node="pages.ContentPages.47"
+          data-cms-instance="root"
+        >
+          <label
+            data-cms-node="pages.ContentPages.45"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.ContentPages.29"]]'}
+          >
+            {copyText('pages.ContentPages.29')}
             <input
               type="search"
-              placeholder="Sơn đá, sơn thể thao…"
+              placeholder={copyText('pages.ContentPages.30')}
               value={query}
               onChange={(event) =>
                 setParams(event.target.value ? { q: event.target.value } : {}, { replace: true })
               }
+              data-cms-node="pages.ContentPages.44"
+              data-cms-instance="root"
+              data-cms-placeholder={'["copy","pages.ContentPages.30"]'}
             />
           </label>
-          <span className="muted">{filtered.length} nhóm chất liệu</span>
+          <span
+            className="muted"
+            data-cms-node="pages.ContentPages.46"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.ContentPages.31"]]'}
+          >
+            {filtered.length}
+            {copyText('pages.ContentPages.31')}
+          </span>
         </div>
         {filtered.length ? (
-          <div className="grid-two">
+          <div className="grid-two" data-cms-node="pages.ContentPages.55" data-cms-instance="root">
             {filtered.map((product) => (
-              <article className="product-card" key={product.slug}>
-                <Link className="image-link" to={`/san-pham/${product.slug}`}>
-                  <Picture name={product.image} alt={product.title} />
+              <article
+                className="product-card"
+                key={product.slug}
+                data-cms-node="pages.ContentPages.54"
+                data-cms-instance={editorInstance(product)}
+              >
+                <Link
+                  className="image-link"
+                  to={`/san-pham/${product.slug}`}
+                  data-cms-node="pages.ContentPages.106"
+                  data-cms-instance={editorInstance(product)}
+                >
+                  <Picture
+                    name={product.image}
+                    alt={product.title}
+                    data-cms-node="pages.ContentPages.48"
+                    data-cms-instance={editorInstance(product)}
+                  />
                 </Link>
-                <div>
-                  <p className="eyebrow">{product.category}</p>
-                  <h2>{product.title}</h2>
-                  <h3>{product.subtitle}</h3>
-                  <p>{product.description}</p>
-                  <ActionLink to={`/san-pham/${product.slug}`}>Khám phá chi tiết</ActionLink>
+                <div
+                  data-cms-node="pages.ContentPages.53"
+                  data-cms-instance={editorInstance(product)}
+                >
+                  <p
+                    className="eyebrow"
+                    data-cms-node="pages.ContentPages.49"
+                    data-cms-instance={editorInstance(product)}
+                  >
+                    {product.category}
+                  </p>
+                  <h2
+                    data-cms-node="pages.ContentPages.50"
+                    data-cms-instance={editorInstance(product)}
+                  >
+                    {product.title}
+                  </h2>
+                  <h3
+                    data-cms-node="pages.ContentPages.51"
+                    data-cms-instance={editorInstance(product)}
+                  >
+                    {product.subtitle}
+                  </h3>
+                  <p
+                    data-cms-node="pages.ContentPages.52"
+                    data-cms-instance={editorInstance(product)}
+                  >
+                    {product.description}
+                  </p>
+                  <ActionLink
+                    to={`/san-pham/${product.slug}`}
+                    data-cms-node="pages.ContentPages.107"
+                    data-cms-instance={editorInstance(product)}
+                    data-cms-text={'[["copy","pages.ContentPages.34"]]'}
+                  >
+                    {copyText('pages.ContentPages.34')}
+                  </ActionLink>
                 </div>
               </article>
             ))}
           </div>
         ) : (
-          <EmptyState title="Chưa tìm thấy chất liệu">
-            Thử tìm với tên khác hoặc xóa từ khóa.
+          <EmptyState title={copyText('pages.ContentPages.33')}>
+            {copyText('pages.ContentPages.32')}
           </EmptyState>
         )}
       </section>
@@ -239,6 +519,10 @@ export function ProductIndex() {
 }
 
 export function ProductDetail() {
+  const { products } = useCatalog()
+
+  const copyText = useCopy()
+
   const { slug } = useParams()
   const product = products.find((item) => item.slug === slug)
   if (!product) return <NotFound />
@@ -247,57 +531,128 @@ export function ProductDetail() {
       <PageHeading
         title={product.subtitle}
         eyebrow={product.title}
-        parent={{ label: 'Sản phẩm', to: '/san-pham' }}
+        parent={{
+          label: copyText('pages.ContentPages.35'),
+          to: copyText('pages.ContentPages.extra6'),
+        }}
         description={product.description}
       />
-      <div className="container">
-        <Picture name={product.image} className="wide-hero" alt={product.title} priority />
+      <div className="container" data-cms-node="pages.ContentPages.58" data-cms-instance="root">
+        <Picture
+          name={product.image}
+          className="wide-hero"
+          alt={product.title}
+          priority
+          data-cms-node="pages.ContentPages.57"
+          data-cms-instance="root"
+        />
       </div>
-      <section className="section container">
-        <div className="editorial-columns">
-          <div>
-            <p className="eyebrow">CHẤT LIỆU & ỨNG DỤNG</p>
-            <h2>Từ vi cấu trúc đến hình khối kiến trúc</h2>
-            <p>{product.description}</p>
-            <ul className="feature-list">
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.69"
+        data-cms-instance="root"
+      >
+        <div
+          className="editorial-columns"
+          data-cms-node="pages.ContentPages.67"
+          data-cms-instance="root"
+        >
+          <div data-cms-node="pages.ContentPages.65" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="pages.ContentPages.59"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.36"]]'}
+            >
+              {copyText('pages.ContentPages.36')}
+            </p>
+            <h2
+              data-cms-node="pages.ContentPages.60"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.37"]]'}
+            >
+              {copyText('pages.ContentPages.37')}
+            </h2>
+            <p data-cms-node="pages.ContentPages.61" data-cms-instance="root">
+              {product.description}
+            </p>
+            <ul
+              className="feature-list"
+              data-cms-node="pages.ContentPages.64"
+              data-cms-instance="root"
+            >
               {product.applications.map((item) => (
-                <li key={item}>
-                  <Icon name="check" width={17} />
+                <li
+                  key={item}
+                  data-cms-node="pages.ContentPages.63"
+                  data-cms-instance={editorInstance(item)}
+                >
+                  <Icon
+                    name="check"
+                    width={17}
+                    data-cms-node="pages.ContentPages.62"
+                    data-cms-instance={editorInstance(item)}
+                  />
                   {item}
                 </li>
               ))}
             </ul>
-            <ActionLink to={`/lien-he?chu-de=${encodeURIComponent(product.title)}`}>
-              Yêu cầu tư vấn chất liệu
+            <ActionLink
+              to={`/lien-he?chu-de=${encodeURIComponent(product.title)}`}
+              data-cms-node="pages.ContentPages.108"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.ContentPages.38"]]'}
+            >
+              {copyText('pages.ContentPages.38')}
             </ActionLink>
           </div>
           <Picture
             className="detail-texture"
             name={product.texture}
-            alt={`Cận cảnh bề mặt ${product.title.toLocaleLowerCase('vi')}`}
+            alt={copyText('pages.ContentPages.extra7').replaceAll(
+              '{0}',
+              String(product.title.toLocaleLowerCase('vi')),
+            )}
+            data-cms-node="pages.ContentPages.66"
+            data-cms-instance="root"
           />
         </div>
-        <div className="notice-box">
-          Nội dung giới thiệu theo bộ thiết kế. Tên thương mại, định mức, tính năng, chứng nhận và
-          quy trình thi công cần được xác nhận bằng tài liệu chính thức trước khi lựa chọn cho công
-          trình.
+        <div
+          className="notice-box"
+          data-cms-node="pages.ContentPages.68"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.39"]]'}
+        >
+          {copyText('pages.ContentPages.39')}
         </div>
       </section>
-      <section className="section surface">
-        <div className="container">
+      <section
+        className="section surface"
+        data-cms-node="pages.ContentPages.71"
+        data-cms-instance="root"
+      >
+        <div className="container" data-cms-node="pages.ContentPages.70" data-cms-instance="root">
           <SectionTitle
-            eyebrow="CẢM HỨNG MÀU SẮC"
-            title={slug === 'son-da' ? 'Sắc độ khoáng thạch' : 'Sắc màu trên từng sân chơi'}
+            eyebrow={copyText('pages.ContentPages.40')}
+            title={
+              slug === 'son-da'
+                ? copyText('pages.ContentPages.42')
+                : copyText('pages.ContentPages.41')
+            }
           />
           <PaletteStrip codes={product.colorCodes} />
         </div>
       </section>
-      <section className="section container">
+      <section
+        className="section container"
+        data-cms-node="pages.ContentPages.72"
+        data-cms-instance="root"
+      >
         <SectionTitle
-          title="Hình dung trong không gian của bạn"
-          description="Bắt đầu từ một phối cảnh và thử những sắc độ bạn yêu thích."
-          to="/phoi-mau"
-          linkLabel="Thử phối màu"
+          title={copyText('pages.ContentPages.43')}
+          description={copyText('pages.ContentPages.44')}
+          to={copyText('pages.ContentPages.extra8')}
+          linkLabel={copyText('pages.ContentPages.45')}
         />
       </section>
     </>
@@ -305,53 +660,101 @@ export function ProductDetail() {
 }
 
 export function About() {
+  const copyText = useCopy()
+
   return (
     <>
       <PageHeading
-        title="Thấu hiểu nơi chốn, bắt đầu từ chất liệu."
-        eyebrow="Về MINOLUX"
-        description="Một góc nhìn về sắc màu kiến trúc, gắn với khí hậu và nhịp sống của người Việt."
+        title={copyText('pages.ContentPages.46')}
+        eyebrow={copyText('pages.ContentPages.47')}
+        description={copyText('pages.ContentPages.48')}
       />
-      <div className="container">
+      <div className="container" data-cms-node="pages.ContentPages.74" data-cms-instance="root">
         <Picture
           className="wide-hero"
-          name="studio"
-          alt="Không gian nghiên cứu chất liệu với gỗ, gốm và mẫu màu"
+          name={copyText('pages.ContentPages.49')}
+          alt={copyText('pages.ContentPages.50')}
           priority
+          data-cms-node="pages.ContentPages.73"
+          data-cms-instance="root"
+          data-cms-image={'["copy","pages.ContentPages.49"]'}
+          data-cms-alt={'["copy","pages.ContentPages.50"]'}
         />
       </div>
-      <section className="section article">
-        <p className="eyebrow">CÂU CHUYỆN THƯƠNG HIỆU</p>
-        <h2>Cảm hứng đến từ nơi chốn.</h2>
-        <p>
-          MINOLUX bắt đầu bằng việc quan sát. Màu đất, mái ngói, đá núi và cây xanh không đứng riêng
-          lẻ; chúng tạo nên ký ức về một nơi mình thuộc về.
+      <section
+        className="section article"
+        data-cms-node="pages.ContentPages.81"
+        data-cms-instance="root"
+      >
+        <p
+          className="eyebrow"
+          data-cms-node="pages.ContentPages.75"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.51"]]'}
+        >
+          {copyText('pages.ContentPages.51')}
         </p>
-        <p>
-          Bộ sưu tập câu chuyện kết nối sắc màu với bối cảnh kiến trúc: ven biển, đồng bằng & đô
-          thị, vùng cao. Mỗi lựa chọn là lời mời tìm hiểu kỹ hơn về ánh sáng, vật liệu và điều kiện
-          sử dụng.
+        <h2
+          data-cms-node="pages.ContentPages.76"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.52"]]'}
+        >
+          {copyText('pages.ContentPages.52')}
+        </h2>
+        <p
+          data-cms-node="pages.ContentPages.77"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.53"]]'}
+        >
+          {copyText('pages.ContentPages.53')}
         </p>
-        <h2>Chất liệu được phát triển để thích nghi.</h2>
-        <p>
-          Tìm hiểu bề mặt, chuẩn bị nền và sử dụng đúng hệ vật liệu là những bước đi cùng quyết định
-          thẩm mỹ. Những thông số kỹ thuật cần được xác nhận qua hồ sơ chính thức và tư vấn tại công
-          trình.
+        <p
+          data-cms-node="pages.ContentPages.78"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.54"]]'}
+        >
+          {copyText('pages.ContentPages.54')}
         </p>
-        <ActionLink to="/vung-mien">Khám phá ba chương vùng miền</ActionLink>
+        <h2
+          data-cms-node="pages.ContentPages.79"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.55"]]'}
+        >
+          {copyText('pages.ContentPages.55')}
+        </h2>
+        <p
+          data-cms-node="pages.ContentPages.80"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.56"]]'}
+        >
+          {copyText('pages.ContentPages.56')}
+        </p>
+        <ActionLink
+          to={copyText('pages.ContentPages.extra9')}
+          data-cms-node="pages.ContentPages.109"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.57"]]'}
+          data-cms-link={'["copy","pages.ContentPages.extra9"]'}
+        >
+          {copyText('pages.ContentPages.57')}
+        </ActionLink>
       </section>
     </>
   )
 }
 
 export function Search() {
+  const { colors, products, regions, stories } = useCatalog()
+
+  const copyText = useCopy()
+
   const [params, setParams] = useSearchParams()
   const query = params.get('q') || ''
   const normalized = normalizeSearch(query)
   const items = [
     ...colors.map((item) => ({
       title: `${item.name} — ${item.code}`,
-      text: 'Sắc màu MINOLUX',
+      text: copyText('pages.ContentPages.58'),
       to: `/bang-mau/${item.code}`,
     })),
     ...stories.map((item) => ({
@@ -369,43 +772,95 @@ export function Search() {
       text: item.title,
       to: `/vung-mien/${item.slug}`,
     })),
-    { title: 'Tính lượng sơn', text: 'Ước tính vật tư cho công trình', to: '/tinh-luong-son' },
-    { title: 'Mẫu nhà phối màu', text: 'Thử màu theo vùng trên ảnh mẫu', to: '/phoi-mau' },
+    {
+      title: copyText('pages.ContentPages.59'),
+      text: copyText('pages.ContentPages.60'),
+      to: copyText('pages.ContentPages.extra10'),
+    },
+    {
+      title: copyText('pages.ContentPages.61'),
+      text: copyText('pages.ContentPages.62'),
+      to: copyText('pages.ContentPages.extra11'),
+    },
   ].filter(
     (item) => normalized && normalizeSearch(`${item.title} ${item.text}`).includes(normalized),
   )
   return (
     <>
-      <PageHeading title="Tìm cảm hứng của bạn." eyebrow="Tìm kiếm" />
-      <section className="section container narrow">
-        <label className="field">
-          Từ khóa
+      <PageHeading
+        title={copyText('pages.ContentPages.63')}
+        eyebrow={copyText('pages.ContentPages.64')}
+      />
+      <section
+        className="section container narrow"
+        data-cms-node="pages.ContentPages.90"
+        data-cms-instance="root"
+      >
+        <label
+          className="field"
+          data-cms-node="pages.ContentPages.83"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.65"]]'}
+        >
+          {copyText('pages.ContentPages.65')}
           <input
             type="search"
             value={query}
             onChange={(event) => setParams({ q: event.target.value }, { replace: true })}
-            placeholder="Tên màu, mã màu, câu chuyện…"
+            placeholder={copyText('pages.ContentPages.66')}
             maxLength={150}
+            data-cms-node="pages.ContentPages.82"
+            data-cms-instance="root"
+            data-cms-placeholder={'["copy","pages.ContentPages.66"]'}
           />
         </label>
-        <p className="muted">
-          {items.length} kết quả{query ? ` cho “${query}”` : ''}
+        <p
+          className="muted"
+          data-cms-node="pages.ContentPages.84"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.67"]]'}
+        >
+          {items.length}
+          {copyText('pages.ContentPages.67')}
+          {query ? ` cho “${query}”` : ''}
         </p>
         {items.length ? (
-          <div className="search-results">
+          <div
+            className="search-results"
+            data-cms-node="pages.ContentPages.89"
+            data-cms-instance="root"
+          >
             {items.map((item) => (
-              <Link to={item.to} key={item.to}>
-                <div>
-                  <h2>{item.title}</h2>
-                  <p>{item.text}</p>
+              <Link
+                to={item.to}
+                key={item.to}
+                data-cms-node="pages.ContentPages.110"
+                data-cms-instance={editorInstance(item)}
+              >
+                <div data-cms-node="pages.ContentPages.87" data-cms-instance={editorInstance(item)}>
+                  <h2
+                    data-cms-node="pages.ContentPages.85"
+                    data-cms-instance={editorInstance(item)}
+                  >
+                    {item.title}
+                  </h2>
+                  <p data-cms-node="pages.ContentPages.86" data-cms-instance={editorInstance(item)}>
+                    {item.text}
+                  </p>
                 </div>
-                <Icon name="arrow" />
+                <Icon
+                  name="arrow"
+                  data-cms-node="pages.ContentPages.88"
+                  data-cms-instance={editorInstance(item)}
+                />
               </Link>
             ))}
           </div>
         ) : (
-          <EmptyState title={query ? 'Chưa tìm thấy kết quả' : 'Bạn đang tìm điều gì?'}>
-            Thử một từ khóa như “xanh”, “ven biển” hoặc “sơn đá”.
+          <EmptyState
+            title={query ? copyText('pages.ContentPages.70') : copyText('pages.ContentPages.69')}
+          >
+            {copyText('pages.ContentPages.68')}
           </EmptyState>
         )}
       </section>
@@ -414,45 +869,102 @@ export function Search() {
 }
 
 export function Privacy() {
+  const site = useSite()
+
+  const copyText = useCopy()
+
   return (
     <>
-      <PageHeading title="Thông tin & quyền riêng tư" eyebrow="Chính sách bảo mật" />
-      <article className="section article">
-        <h2>Dữ liệu trên thiết bị</h2>
-        <p>
-          Màu yêu thích, phương án phối màu và kết quả tính sơn được lưu trong trình duyệt của bạn.
-          Chúng không tự đồng bộ sang thiết bị khác. Bạn có thể bỏ lưu từng mục hoặc xóa dữ liệu
-          website trong cài đặt trình duyệt.
+      <PageHeading
+        title={copyText('pages.ContentPages.71')}
+        eyebrow={copyText('pages.ContentPages.72')}
+      />
+      <article
+        className="section article"
+        data-cms-node="pages.ContentPages.99"
+        data-cms-instance="root"
+      >
+        <h2
+          data-cms-node="pages.ContentPages.91"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.73"]]'}
+        >
+          {copyText('pages.ContentPages.73')}
+        </h2>
+        <p
+          data-cms-node="pages.ContentPages.92"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.74"]]'}
+        >
+          {copyText('pages.ContentPages.74')}
         </p>
-        <h2>Biểu mẫu liên hệ</h2>
-        <p>
-          {site.apiUrl
-            ? 'Thông tin bạn chủ động gửi sẽ được chuyển tới dịch vụ tiếp nhận yêu cầu được cấu hình cho website. Chỉ nhập thông tin cần thiết cho việc tư vấn.'
-            : 'Phiên bản hiện tại chưa kết nối dịch vụ tiếp nhận. Bạn có thể tải yêu cầu về thiết bị; biểu mẫu không gửi dữ liệu cho bên thứ ba.'}
+        <h2
+          data-cms-node="pages.ContentPages.93"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.75"]]'}
+        >
+          {copyText('pages.ContentPages.75')}
+        </h2>
+        <p data-cms-node="pages.ContentPages.94" data-cms-instance="root">
+          {site.apiUrl ? copyText('pages.ContentPages.77') : copyText('pages.ContentPages.76')}
         </p>
-        <h2>Tra cứu bảo hành</h2>
-        <p>
-          Chế độ minh họa chỉ sử dụng hồ sơ giả và không gửi SMS. Khi kết nối dịch vụ thật, quyền
-          truy cập hồ sơ phải được xác thực trên máy chủ; mã OTP không được lưu cùng dữ liệu yêu
-          thích.
+        <h2
+          data-cms-node="pages.ContentPages.95"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.78"]]'}
+        >
+          {copyText('pages.ContentPages.78')}
+        </h2>
+        <p
+          data-cms-node="pages.ContentPages.96"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.79"]]'}
+        >
+          {copyText('pages.ContentPages.79')}
         </p>
-        <h2>Tài nguyên và liên kết bên ngoài</h2>
-        <p>
-          Ảnh và font hiển thị được phục vụ cục bộ. Liên kết chỉ đường mở dịch vụ bản đồ bên ngoài
-          khi bạn chủ động chọn. Website không yêu cầu quyền vị trí để xem danh sách chi nhánh.
+        <h2
+          data-cms-node="pages.ContentPages.97"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.80"]]'}
+        >
+          {copyText('pages.ContentPages.80')}
+        </h2>
+        <p
+          data-cms-node="pages.ContentPages.98"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.81"]]'}
+        >
+          {copyText('pages.ContentPages.81')}
         </p>
-        <ActionLink to="/lien-he">Liên hệ về dữ liệu</ActionLink>
+        <ActionLink
+          to={copyText('pages.ContentPages.extra12')}
+          data-cms-node="pages.ContentPages.111"
+          data-cms-instance="root"
+          data-cms-text={'[["copy","pages.ContentPages.82"]]'}
+          data-cms-link={'["copy","pages.ContentPages.extra12"]'}
+        >
+          {copyText('pages.ContentPages.82')}
+        </ActionLink>
       </article>
     </>
   )
 }
 
 export function NotFound() {
+  const copyText = useCopy()
+
   return (
-    <section className="section container">
-      <EmptyState title="Trang này chưa có trong câu chuyện." to="/" action="Trở về trang chủ">
-        Đường dẫn có thể đã thay đổi hoặc nội dung bạn tìm chưa tồn tại. Hãy bắt đầu lại từ trang
-        chủ.
+    <section
+      className="section container"
+      data-cms-node="pages.ContentPages.100"
+      data-cms-instance="root"
+    >
+      <EmptyState
+        title={copyText('pages.ContentPages.84')}
+        to={copyText('pages.ContentPages.extra13')}
+        action={copyText('pages.ContentPages.85')}
+      >
+        {copyText('pages.ContentPages.83')}
       </EmptyState>
     </section>
   )

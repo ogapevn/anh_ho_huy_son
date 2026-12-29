@@ -1,3 +1,4 @@
+import { useCopy } from '../../content/content-context'
 import { useEffect, useRef, useState } from 'react'
 import type { PropsWithChildren } from 'react'
 import type AOS from 'aos'
@@ -8,6 +9,8 @@ import 'swiper/swiper.css'
 import './home-motion.css'
 
 export function HomeMotion({ children }: PropsWithChildren) {
+  const copyText = useCopy()
+
   const [reducedMotion, setReducedMotion] = useState(true)
   const [ready, setReady] = useState(false)
   const engine = useRef<typeof AOS | null>(null)
@@ -24,7 +27,7 @@ export function HomeMotion({ children }: PropsWithChildren) {
         setReady(true)
       })
       .catch((cause: unknown) => {
-        if (!disposed) console.warn('Không tải được hiệu ứng cuộn; nội dung vẫn khả dụng.', cause)
+        if (!disposed) console.warn(copyText('features.home.HomeMotion.1'), cause)
       })
     return () => {
       disposed = true
@@ -33,7 +36,7 @@ export function HomeMotion({ children }: PropsWithChildren) {
       // visits, and release references to the unmounted homepage elements.
       engine.current?.refreshHard()
     }
-  }, [])
+  }, [copyText])
   useEffect(() => {
     const aos = engine.current
     if (!ready || !aos) return
@@ -46,7 +49,13 @@ export function HomeMotion({ children }: PropsWithChildren) {
   }, [ready, reducedMotion])
   return (
     <MotionContext.Provider value={{ ready, reducedMotion }}>
-      <div className="home-motion">{children}</div>
+      <div
+        className="home-motion"
+        data-cms-node="features.home.HomeMotion.1"
+        data-cms-instance="root"
+      >
+        {children}
+      </div>
     </MotionContext.Provider>
   )
 }

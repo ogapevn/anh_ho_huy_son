@@ -1,0 +1,3170 @@
+{
+  "components.content.Shared.1": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "img"
+  },
+  "components.content.Shared.2": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Icon"
+  },
+  "components.content.Shared.3": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.4": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "h2"
+  },
+  "components.content.Shared.5": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.6": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.7": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "span"
+  },
+  "components.content.Shared.8": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "span"
+  },
+  "components.content.Shared.9": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "span"
+  },
+  "components.content.Shared.10": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "nav"
+  },
+  "components.content.Shared.11": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.12": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "h1"
+  },
+  "components.content.Shared.13": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.14": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.15": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.16": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.17": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "section"
+  },
+  "components.content.Shared.18": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Picture"
+  },
+  "components.content.Shared.19": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Icon"
+  },
+  "components.content.Shared.20": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "span"
+  },
+  "components.content.Shared.21": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.22": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "h3"
+  },
+  "components.content.Shared.23": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.24": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "span"
+  },
+  "components.content.Shared.25": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "strong"
+  },
+  "components.content.Shared.26": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "small"
+  },
+  "components.content.Shared.27": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.28": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Icon"
+  },
+  "components.content.Shared.29": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "h2"
+  },
+  "components.content.Shared.30": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.content.Shared.31": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "div"
+  },
+  "components.content.Shared.32": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "p"
+  },
+  "components.layout.Footer.1": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Picture"
+  },
+  "components.layout.Footer.2": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "p"
+  },
+  "components.layout.Footer.3": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "br"
+  },
+  "components.layout.Footer.4": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "h2"
+  },
+  "components.layout.Footer.5": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.6": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Footer.7": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.8": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "p"
+  },
+  "components.layout.Footer.9": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Footer.10": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.11": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "h3"
+  },
+  "components.layout.Footer.12": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.13": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "h3"
+  },
+  "components.layout.Footer.14": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.15": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "h3"
+  },
+  "components.layout.Footer.16": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "p"
+  },
+  "components.layout.Footer.17": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "a"
+  },
+  "components.layout.Footer.18": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "a"
+  },
+  "components.layout.Footer.19": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "p"
+  },
+  "components.layout.Footer.20": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Footer.21": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.22": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.23": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "span"
+  },
+  "components.layout.Footer.24": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "span"
+  },
+  "components.layout.Footer.25": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.26": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "div"
+  },
+  "components.layout.Footer.27": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "footer"
+  },
+  "components.layout.Header.1": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "strong"
+  },
+  "components.layout.Header.2": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "span"
+  },
+  "components.layout.Header.3": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "a"
+  },
+  "components.layout.Header.4": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.5": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.6": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "nav"
+  },
+  "components.layout.Header.7": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "span"
+  },
+  "components.layout.Header.8": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.9": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "button"
+  },
+  "components.layout.Header.10": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.11": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "span"
+  },
+  "components.layout.Header.12": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.13": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "button"
+  },
+  "components.layout.Header.14": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.15": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.16": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "header"
+  },
+  "components.layout.Header.17": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.18": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "button"
+  },
+  "components.layout.Header.19": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.20": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.21": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "nav"
+  },
+  "components.layout.Header.22": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "label"
+  },
+  "components.layout.Header.23": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.24": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "input"
+  },
+  "components.layout.Header.25": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Icon"
+  },
+  "components.layout.Header.26": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "button"
+  },
+  "components.layout.Header.27": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "div"
+  },
+  "components.layout.Header.28": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "form"
+  },
+  "components.ui.Icon.1": {
+    "file": "src/components/ui/Icon.tsx",
+    "tag": "path"
+  },
+  "components.ui.Icon.2": {
+    "file": "src/components/ui/Icon.tsx",
+    "tag": "svg"
+  },
+  "components.ui.Modal.1": {
+    "file": "src/components/ui/Modal.tsx",
+    "tag": "h2"
+  },
+  "components.ui.Modal.2": {
+    "file": "src/components/ui/Modal.tsx",
+    "tag": "Icon"
+  },
+  "components.ui.Modal.3": {
+    "file": "src/components/ui/Modal.tsx",
+    "tag": "button"
+  },
+  "components.ui.Modal.4": {
+    "file": "src/components/ui/Modal.tsx",
+    "tag": "div"
+  },
+  "components.ui.Modal.5": {
+    "file": "src/components/ui/Modal.tsx",
+    "tag": "dialog"
+  },
+  "components.ui.SlidePanel.1": {
+    "file": "src/components/ui/SlidePanel.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.1": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "input"
+  },
+  "features.calculator.Calculator.2": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "small"
+  },
+  "features.calculator.Calculator.3": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "label"
+  },
+  "features.calculator.Calculator.4": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.5": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.6": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.7": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.8": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "input"
+  },
+  "features.calculator.Calculator.9": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "label"
+  },
+  "features.calculator.Calculator.10": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.11": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.12": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.13": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "input"
+  },
+  "features.calculator.Calculator.14": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "label"
+  },
+  "features.calculator.Calculator.15": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.16": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.17": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "Icon"
+  },
+  "features.calculator.Calculator.18": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.19": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.20": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.21": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.22": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "form"
+  },
+  "features.calculator.Calculator.23": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.24": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "h2"
+  },
+  "features.calculator.Calculator.25": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "Icon"
+  },
+  "features.calculator.Calculator.26": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.27": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.28": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "strong"
+  },
+  "features.calculator.Calculator.29": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "span"
+  },
+  "features.calculator.Calculator.30": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "strong"
+  },
+  "features.calculator.Calculator.31": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "span"
+  },
+  "features.calculator.Calculator.32": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.33": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "strong"
+  },
+  "features.calculator.Calculator.34": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "small"
+  },
+  "features.calculator.Calculator.35": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.36": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "small"
+  },
+  "features.calculator.Calculator.37": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "span"
+  },
+  "features.calculator.Calculator.38": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.39": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.40": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "p"
+  },
+  "features.calculator.Calculator.41": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.42": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "Icon"
+  },
+  "features.calculator.Calculator.43": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.44": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "button"
+  },
+  "features.calculator.Calculator.45": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.46": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.47": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.48": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "Picture"
+  },
+  "features.calculator.Calculator.49": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "h3"
+  },
+  "features.calculator.Calculator.50": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.51": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "aside"
+  },
+  "features.calculator.Calculator.52": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "div"
+  },
+  "features.calculator.Calculator.53": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.1": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Icon"
+  },
+  "features.colors.ColorPages.2": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.3": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.4": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "h2"
+  },
+  "features.colors.ColorPages.5": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.6": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.7": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "input"
+  },
+  "features.colors.ColorPages.8": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.9": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "label"
+  },
+  "features.colors.ColorPages.10": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.11": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "article"
+  },
+  "features.colors.ColorPages.12": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "strong"
+  },
+  "features.colors.ColorPages.13": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.14": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "i"
+  },
+  "features.colors.ColorPages.15": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.16": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.17": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.18": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.19": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "aside"
+  },
+  "features.colors.ColorPages.20": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Icon"
+  },
+  "features.colors.ColorPages.21": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "input"
+  },
+  "features.colors.ColorPages.22": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.23": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "label"
+  },
+  "features.colors.ColorPages.24": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "p"
+  },
+  "features.colors.ColorPages.25": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.26": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.27": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.28": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.29": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.30": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.31": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.32": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.33": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.34": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.35": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "span"
+  },
+  "features.colors.ColorPages.36": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.37": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Icon"
+  },
+  "features.colors.ColorPages.38": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.39": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.40": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.41": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.42": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.43": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.44": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "p"
+  },
+  "features.colors.ColorPages.45": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "h2"
+  },
+  "features.colors.ColorPages.46": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "p"
+  },
+  "features.colors.ColorPages.47": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dt"
+  },
+  "features.colors.ColorPages.48": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dd"
+  },
+  "features.colors.ColorPages.49": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.50": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dt"
+  },
+  "features.colors.ColorPages.51": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dd"
+  },
+  "features.colors.ColorPages.52": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.53": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dt"
+  },
+  "features.colors.ColorPages.54": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dd"
+  },
+  "features.colors.ColorPages.55": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.56": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "dl"
+  },
+  "features.colors.ColorPages.57": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Icon"
+  },
+  "features.colors.ColorPages.58": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.59": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.60": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.61": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.62": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.63": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.64": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.65": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.66": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.67": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.68": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.69": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "h2"
+  },
+  "features.colors.ColorPages.70": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "p"
+  },
+  "features.colors.ColorPages.71": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "small"
+  },
+  "features.colors.ColorPages.72": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.73": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.74": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.75": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.76": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.colors.ColorPages.77": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.78": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.79": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.80": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Picture"
+  },
+  "features.colors.ColorPages.81": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "h2"
+  },
+  "features.colors.ColorPages.82": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "button"
+  },
+  "features.colors.ColorPages.83": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.84": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "article"
+  },
+  "features.colors.ColorPages.85": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.86": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "div"
+  },
+  "features.colors.ColorPages.87": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "p"
+  },
+  "features.colors.ColorPages.88": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "section"
+  },
+  "features.home.BackgroundVideo.1": {
+    "file": "src/features/home/BackgroundVideo.tsx",
+    "tag": "video"
+  },
+  "features.home.BackgroundVideo.2": {
+    "file": "src/features/home/BackgroundVideo.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.1": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "p"
+  },
+  "features.home.HeroCarousel.2": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "button"
+  },
+  "features.home.HeroCarousel.3": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.4": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.5": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "Picture"
+  },
+  "features.home.HeroCarousel.6": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.7": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "Picture"
+  },
+  "features.home.HeroCarousel.8": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.9": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.HeroCarousel.10": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "p"
+  },
+  "features.home.HeroCarousel.11": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "h1"
+  },
+  "features.home.HeroCarousel.12": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "header"
+  },
+  "features.home.HeroCarousel.13": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "section"
+  },
+  "features.home.HomeMotion.1": {
+    "file": "src/features/home/HomeMotion.tsx",
+    "tag": "div"
+  },
+  "features.home.MotionCarousel.1": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.MotionCarousel.2": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "Icon"
+  },
+  "features.home.MotionCarousel.3": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "button"
+  },
+  "features.home.MotionCarousel.4": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "Icon"
+  },
+  "features.home.MotionCarousel.5": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "button"
+  },
+  "features.home.MotionCarousel.6": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "button"
+  },
+  "features.home.MotionCarousel.7": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "div"
+  },
+  "features.home.MotionCarousel.8": {
+    "file": "src/features/home/MotionCarousel.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.1": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.SelectPalette.2": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.SelectPalette.3": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.SelectPalette.4": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "ol"
+  },
+  "features.visualizer.SelectPalette.5": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "Picture"
+  },
+  "features.visualizer.SelectPalette.6": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "h2"
+  },
+  "features.visualizer.SelectPalette.7": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.SelectPalette.8": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.SelectPalette.9": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "small"
+  },
+  "features.visualizer.SelectPalette.10": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.SelectPalette.11": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.12": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.SelectPalette.13": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.SelectPalette.14": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "Icon"
+  },
+  "features.visualizer.SelectPalette.15": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.SelectPalette.16": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "aside"
+  },
+  "features.visualizer.SelectPalette.17": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "input"
+  },
+  "features.visualizer.SelectPalette.18": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "label"
+  },
+  "features.visualizer.SelectPalette.19": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.SelectPalette.20": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.SelectPalette.21": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.22": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "Icon"
+  },
+  "features.visualizer.SelectPalette.23": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.SelectPalette.24": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "strong"
+  },
+  "features.visualizer.SelectPalette.25": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "small"
+  },
+  "features.visualizer.SelectPalette.26": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.SelectPalette.27": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.28": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.SelectPalette.29": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.30": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.SelectPalette.31": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "section"
+  },
+  "features.visualizer.Visualizer.1": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.2": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.3": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.4": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.5": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.6": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "strong"
+  },
+  "features.visualizer.Visualizer.7": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.8": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Picture"
+  },
+  "features.visualizer.Visualizer.9": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.10": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "h2"
+  },
+  "features.visualizer.Visualizer.11": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "article"
+  },
+  "features.visualizer.Visualizer.12": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.13": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "section"
+  },
+  "features.visualizer.Visualizer.14": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.15": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "section"
+  },
+  "features.visualizer.Visualizer.16": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "section"
+  },
+  "features.visualizer.Visualizer.17": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "img"
+  },
+  "features.visualizer.Visualizer.18": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "path"
+  },
+  "features.visualizer.Visualizer.19": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "path"
+  },
+  "features.visualizer.Visualizer.20": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "g"
+  },
+  "features.visualizer.Visualizer.21": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "svg"
+  },
+  "features.visualizer.Visualizer.22": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.23": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.24": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.25": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.26": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.27": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.Visualizer.28": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.Visualizer.29": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "li"
+  },
+  "features.visualizer.Visualizer.30": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "ol"
+  },
+  "features.visualizer.Visualizer.31": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.32": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.33": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.34": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.35": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.36": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.37": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.38": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "input"
+  },
+  "features.visualizer.Visualizer.39": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "label"
+  },
+  "features.visualizer.Visualizer.40": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "h3"
+  },
+  "features.visualizer.Visualizer.41": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.42": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "i"
+  },
+  "features.visualizer.Visualizer.43": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "small"
+  },
+  "features.visualizer.Visualizer.44": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "strong"
+  },
+  "features.visualizer.Visualizer.45": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.46": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.47": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Icon"
+  },
+  "features.visualizer.Visualizer.48": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.49": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.50": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.51": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.52": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "h2"
+  },
+  "features.visualizer.Visualizer.53": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "i"
+  },
+  "features.visualizer.Visualizer.54": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "small"
+  },
+  "features.visualizer.Visualizer.55": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.56": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Icon"
+  },
+  "features.visualizer.Visualizer.57": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.58": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.59": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "h3"
+  },
+  "features.visualizer.Visualizer.60": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.61": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "strong"
+  },
+  "features.visualizer.Visualizer.62": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.63": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Icon"
+  },
+  "features.visualizer.Visualizer.64": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "span"
+  },
+  "features.visualizer.Visualizer.65": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "strong"
+  },
+  "features.visualizer.Visualizer.66": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "small"
+  },
+  "features.visualizer.Visualizer.67": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.68": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.69": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.70": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "aside"
+  },
+  "features.visualizer.Visualizer.71": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "div"
+  },
+  "features.visualizer.Visualizer.72": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "section"
+  },
+  "features.visualizer.Visualizer.73": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "input"
+  },
+  "features.visualizer.Visualizer.74": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "label"
+  },
+  "features.visualizer.Visualizer.75": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "p"
+  },
+  "features.visualizer.Visualizer.76": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "button"
+  },
+  "features.visualizer.Visualizer.77": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "form"
+  },
+  "features.warranty.WarrantyPages.1": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "strong"
+  },
+  "features.warranty.WarrantyPages.2": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "strong"
+  },
+  "features.warranty.WarrantyPages.3": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.4": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.5": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "h2"
+  },
+  "features.warranty.WarrantyPages.6": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.7": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.8": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.9": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "input"
+  },
+  "features.warranty.WarrantyPages.10": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "label"
+  },
+  "features.warranty.WarrantyPages.11": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.12": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.13": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.14": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "th"
+  },
+  "features.warranty.WarrantyPages.15": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "th"
+  },
+  "features.warranty.WarrantyPages.16": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "th"
+  },
+  "features.warranty.WarrantyPages.17": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "th"
+  },
+  "features.warranty.WarrantyPages.18": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "th"
+  },
+  "features.warranty.WarrantyPages.19": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "tr"
+  },
+  "features.warranty.WarrantyPages.20": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "thead"
+  },
+  "features.warranty.WarrantyPages.21": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "td"
+  },
+  "features.warranty.WarrantyPages.22": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "td"
+  },
+  "features.warranty.WarrantyPages.23": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "td"
+  },
+  "features.warranty.WarrantyPages.24": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "span"
+  },
+  "features.warranty.WarrantyPages.25": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "td"
+  },
+  "features.warranty.WarrantyPages.26": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "td"
+  },
+  "features.warranty.WarrantyPages.27": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "tr"
+  },
+  "features.warranty.WarrantyPages.28": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "tbody"
+  },
+  "features.warranty.WarrantyPages.29": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "table"
+  },
+  "features.warranty.WarrantyPages.30": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.31": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.32": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.33": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "h2"
+  },
+  "features.warranty.WarrantyPages.34": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.35": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "Icon"
+  },
+  "features.warranty.WarrantyPages.36": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.37": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "strong"
+  },
+  "features.warranty.WarrantyPages.38": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.39": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "input"
+  },
+  "features.warranty.WarrantyPages.40": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "label"
+  },
+  "features.warranty.WarrantyPages.41": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.42": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "input"
+  },
+  "features.warranty.WarrantyPages.43": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "label"
+  },
+  "features.warranty.WarrantyPages.44": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.45": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.46": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.47": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.48": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.49": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "form"
+  },
+  "features.warranty.WarrantyPages.50": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.51": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "section"
+  },
+  "features.warranty.WarrantyPages.52": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "section"
+  },
+  "features.warranty.WarrantyPages.53": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "span"
+  },
+  "features.warranty.WarrantyPages.54": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "h2"
+  },
+  "features.warranty.WarrantyPages.55": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dt"
+  },
+  "features.warranty.WarrantyPages.56": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dd"
+  },
+  "features.warranty.WarrantyPages.57": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.58": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dt"
+  },
+  "features.warranty.WarrantyPages.59": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dd"
+  },
+  "features.warranty.WarrantyPages.60": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.61": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dt"
+  },
+  "features.warranty.WarrantyPages.62": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dd"
+  },
+  "features.warranty.WarrantyPages.63": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.64": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dt"
+  },
+  "features.warranty.WarrantyPages.65": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dd"
+  },
+  "features.warranty.WarrantyPages.66": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.67": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "dl"
+  },
+  "features.warranty.WarrantyPages.68": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "h3"
+  },
+  "features.warranty.WarrantyPages.69": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "li"
+  },
+  "features.warranty.WarrantyPages.70": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "ul"
+  },
+  "features.warranty.WarrantyPages.71": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "Icon"
+  },
+  "features.warranty.WarrantyPages.72": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.73": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.74": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.75": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "h2"
+  },
+  "features.warranty.WarrantyPages.76": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "textarea"
+  },
+  "features.warranty.WarrantyPages.77": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "label"
+  },
+  "features.warranty.WarrantyPages.78": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.79": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.80": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "form"
+  },
+  "features.warranty.WarrantyPages.81": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.82": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.83": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "p"
+  },
+  "features.warranty.WarrantyPages.84": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "button"
+  },
+  "features.warranty.WarrantyPages.85": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.86": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "div"
+  },
+  "features.warranty.WarrantyPages.87": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "section"
+  },
+  "pages.Branches.1": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "button"
+  },
+  "pages.Branches.2": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "button"
+  },
+  "pages.Branches.3": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.4": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.5": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "input"
+  },
+  "pages.Branches.6": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "label"
+  },
+  "pages.Branches.7": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "option"
+  },
+  "pages.Branches.8": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "option"
+  },
+  "pages.Branches.9": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "select"
+  },
+  "pages.Branches.10": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "label"
+  },
+  "pages.Branches.11": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "button"
+  },
+  "pages.Branches.12": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.13": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.14": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Picture"
+  },
+  "pages.Branches.15": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.16": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "h2"
+  },
+  "pages.Branches.17": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.18": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.19": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "article"
+  },
+  "pages.Branches.20": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.21": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.22": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "button"
+  },
+  "pages.Branches.23": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.24": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.25": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Icon"
+  },
+  "pages.Branches.26": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "h2"
+  },
+  "pages.Branches.27": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.28": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.29": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "section"
+  },
+  "pages.Branches.30": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.31": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "section"
+  },
+  "pages.Branches.32": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.33": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "button"
+  },
+  "pages.Branches.34": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.35": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "section"
+  },
+  "pages.Branches.36": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Picture"
+  },
+  "pages.Branches.37": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.38": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.39": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "h2"
+  },
+  "pages.Branches.40": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.41": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.42": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.43": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Icon"
+  },
+  "pages.Branches.44": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "h2"
+  },
+  "pages.Branches.45": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.46": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.47": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "a"
+  },
+  "pages.Branches.48": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.49": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "p"
+  },
+  "pages.Branches.50": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "a"
+  },
+  "pages.Branches.51": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.52": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "aside"
+  },
+  "pages.Branches.53": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.54": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "section"
+  },
+  "pages.Branches.55": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.56": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "div"
+  },
+  "pages.Branches.57": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "section"
+  },
+  "pages.Contact.1": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "Picture"
+  },
+  "pages.Contact.2": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "br"
+  },
+  "pages.Contact.3": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "h2"
+  },
+  "pages.Contact.4": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "p"
+  },
+  "pages.Contact.5": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "a"
+  },
+  "pages.Contact.6": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "a"
+  },
+  "pages.Contact.7": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "p"
+  },
+  "pages.Contact.8": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "p"
+  },
+  "pages.Contact.9": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "aside"
+  },
+  "pages.Contact.10": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "h2"
+  },
+  "pages.Contact.11": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.12": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.13": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.14": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.15": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.16": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.17": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.18": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.19": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "div"
+  },
+  "pages.Contact.20": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "textarea"
+  },
+  "pages.Contact.21": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.22": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.23": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.24": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "div"
+  },
+  "pages.Contact.25": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "input"
+  },
+  "pages.Contact.26": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "span"
+  },
+  "pages.Contact.27": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "label"
+  },
+  "pages.Contact.28": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "p"
+  },
+  "pages.Contact.29": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "p"
+  },
+  "pages.Contact.30": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "button"
+  },
+  "pages.Contact.31": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "form"
+  },
+  "pages.Contact.32": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "div"
+  },
+  "pages.Contact.33": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.1": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.2": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.3": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.4": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.5": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "article"
+  },
+  "pages.ContentPages.6": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.7": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.8": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.9": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.10": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.11": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.12": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.13": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.14": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.15": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.16": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.17": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.18": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.19": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.20": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.21": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.22": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.23": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.24": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.25": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.26": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.27": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.28": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.29": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.30": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.31": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.32": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.33": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.34": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.35": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.36": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.37": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.38": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "button"
+  },
+  "pages.ContentPages.39": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.40": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "article"
+  },
+  "pages.ContentPages.41": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.42": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.43": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.44": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "input"
+  },
+  "pages.ContentPages.45": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "label"
+  },
+  "pages.ContentPages.46": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "span"
+  },
+  "pages.ContentPages.47": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.48": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.49": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.50": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.51": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h3"
+  },
+  "pages.ContentPages.52": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.53": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.54": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "article"
+  },
+  "pages.ContentPages.55": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.56": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.57": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.58": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.59": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.60": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.61": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.62": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Icon"
+  },
+  "pages.ContentPages.63": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "li"
+  },
+  "pages.ContentPages.64": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ul"
+  },
+  "pages.ContentPages.65": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.66": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.67": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.68": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.69": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.70": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.71": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.72": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.73": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Picture"
+  },
+  "pages.ContentPages.74": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.75": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.76": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.77": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.78": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.79": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.80": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.81": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.82": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "input"
+  },
+  "pages.ContentPages.83": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "label"
+  },
+  "pages.ContentPages.84": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.85": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.86": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.87": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.88": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Icon"
+  },
+  "pages.ContentPages.89": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "div"
+  },
+  "pages.ContentPages.90": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.ContentPages.91": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.92": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.93": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.94": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.95": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.96": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.97": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "h2"
+  },
+  "pages.ContentPages.98": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "p"
+  },
+  "pages.ContentPages.99": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "article"
+  },
+  "pages.ContentPages.100": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "section"
+  },
+  "pages.Home.1": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.2": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.3": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.4": {
+    "file": "src/pages/Home.tsx",
+    "tag": "br"
+  },
+  "pages.Home.5": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h2"
+  },
+  "pages.Home.6": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.7": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.8": {
+    "file": "src/pages/Home.tsx",
+    "tag": "strong"
+  },
+  "pages.Home.9": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.10": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.11": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.12": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.13": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.14": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.15": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.16": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.17": {
+    "file": "src/pages/Home.tsx",
+    "tag": "br"
+  },
+  "pages.Home.18": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.19": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.20": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.21": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.22": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.23": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.24": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.25": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.26": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.27": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.28": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.29": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.30": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.31": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.32": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.33": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.34": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.35": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.36": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.37": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.38": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.39": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.40": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.41": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.42": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.43": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.44": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.45": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.46": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.47": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.48": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.49": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.50": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.51": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.52": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.53": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.54": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.55": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.56": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.57": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h3"
+  },
+  "pages.Home.58": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.59": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Icon"
+  },
+  "pages.Home.60": {
+    "file": "src/pages/Home.tsx",
+    "tag": "span"
+  },
+  "pages.Home.61": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.62": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.63": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.64": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.65": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "pages.Home.66": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.67": {
+    "file": "src/pages/Home.tsx",
+    "tag": "h2"
+  },
+  "pages.Home.68": {
+    "file": "src/pages/Home.tsx",
+    "tag": "p"
+  },
+  "pages.Home.69": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.70": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Picture"
+  },
+  "pages.Home.71": {
+    "file": "src/pages/Home.tsx",
+    "tag": "div"
+  },
+  "pages.Home.72": {
+    "file": "src/pages/Home.tsx",
+    "tag": "section"
+  },
+  "components.content.Shared.33": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.34": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "ActionLink"
+  },
+  "components.content.Shared.35": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.36": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.37": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.38": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.39": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "Link"
+  },
+  "components.content.Shared.40": {
+    "file": "src/components/content/Shared.tsx",
+    "tag": "ActionLink"
+  },
+  "components.layout.Footer.28": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.29": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.30": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.31": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.32": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.33": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.34": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.35": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Footer.36": {
+    "file": "src/components/layout/Footer.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Header.29": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Header.30": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "NavLink"
+  },
+  "components.layout.Header.31": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Header.32": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Link"
+  },
+  "components.layout.Header.33": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "NavLink"
+  },
+  "components.layout.Header.34": {
+    "file": "src/components/layout/Header.tsx",
+    "tag": "Link"
+  },
+  "features.calculator.Calculator.54": {
+    "file": "src/features/calculator/Calculator.tsx",
+    "tag": "ActionLink"
+  },
+  "features.colors.ColorPages.89": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.90": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.91": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "ActionLink"
+  },
+  "features.colors.ColorPages.92": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.93": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "ActionLink"
+  },
+  "features.colors.ColorPages.94": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.95": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "ActionLink"
+  },
+  "features.colors.ColorPages.96": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.97": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "Link"
+  },
+  "features.colors.ColorPages.98": {
+    "file": "src/features/colors/ColorPages.tsx",
+    "tag": "ActionLink"
+  },
+  "features.home.HeroCarousel.14": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "Link"
+  },
+  "features.home.HeroCarousel.15": {
+    "file": "src/features/home/HeroCarousel.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.SelectPalette.32": {
+    "file": "src/features/visualizer/SelectPalette.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.Visualizer.78": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.Visualizer.79": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.Visualizer.80": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "ActionLink"
+  },
+  "features.visualizer.Visualizer.81": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.Visualizer.82": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "Link"
+  },
+  "features.visualizer.Visualizer.83": {
+    "file": "src/features/visualizer/Visualizer.tsx",
+    "tag": "ActionLink"
+  },
+  "features.warranty.WarrantyPages.88": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "Link"
+  },
+  "features.warranty.WarrantyPages.89": {
+    "file": "src/features/warranty/WarrantyPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.58": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Link"
+  },
+  "pages.Branches.59": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "Link"
+  },
+  "pages.Branches.60": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.61": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.62": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.63": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.64": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.65": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Branches.66": {
+    "file": "src/pages/Branches.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Contact.34": {
+    "file": "src/pages/Contact.tsx",
+    "tag": "Link"
+  },
+  "pages.ContentPages.101": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Link"
+  },
+  "pages.ContentPages.102": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Link"
+  },
+  "pages.ContentPages.103": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.104": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.105": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.106": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Link"
+  },
+  "pages.ContentPages.107": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.108": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.109": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.ContentPages.110": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "Link"
+  },
+  "pages.ContentPages.111": {
+    "file": "src/pages/ContentPages.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Home.73": {
+    "file": "src/pages/Home.tsx",
+    "tag": "ActionLink"
+  },
+  "pages.Home.74": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.75": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.76": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.77": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.78": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.79": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.80": {
+    "file": "src/pages/Home.tsx",
+    "tag": "Link"
+  },
+  "pages.Home.81": {
+    "file": "src/pages/Home.tsx",
+    "tag": "ActionLink"
+  }
+}

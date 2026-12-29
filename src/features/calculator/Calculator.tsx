@@ -1,3 +1,5 @@
+import { editorInstance } from '../../content/editor-instance'
+import { useCopy, useContent, useContentPreview } from '../../content/content-context'
 import { useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { usePreferences } from '../../app/preferences-context'
@@ -14,7 +16,11 @@ function isCalculatorInput(value: unknown): value is CalculatorInput {
 }
 
 export default function Calculator() {
-  const [input, setInput] = useState<CalculatorInput>(defaultInput)
+  const storageKey = useContentPreview() ? 'minolux.preview.calculator' : 'minolux.calculator'
+  const { settings } = useContent()
+  const copyText = useCopy()
+
+  const [input, setInput] = useState<CalculatorInput>(settings.calculator)
   const [result, setResult] = useState<Estimate>()
   const [error, setError] = useState('')
   const resultRef = useRef<HTMLDivElement>(null)
@@ -32,14 +38,17 @@ export default function Calculator() {
       requestAnimationFrame(() => resultRef.current?.focus())
     } catch (cause) {
       setError(
-        cause instanceof Error
-          ? cause.message
-          : 'Không tính được kết quả. Hãy kiểm tra lại dữ liệu.',
+        cause instanceof Error ? cause.message : copyText('features.calculator.Calculator.1'),
       )
     }
   }
   const numberField = (key: keyof CalculatorInput, label: string, help?: string, step = 'any') => (
-    <label className="field" key={key}>
+    <label
+      className="field"
+      key={key}
+      data-cms-node="features.calculator.Calculator.3"
+      data-cms-instance="root"
+    >
       {label}
       <input
         type="number"
@@ -53,114 +62,219 @@ export default function Calculator() {
           update(key, event.target.value === '' ? Number.NaN : Number(event.target.value))
         }
         aria-describedby={help ? `help-${key}` : undefined}
+        data-cms-node="features.calculator.Calculator.1"
+        data-cms-instance="root"
       />
-      {help && <small id={`help-${key}`}>{help}</small>}
+      {help && (
+        <small
+          id={`help-${key}`}
+          data-cms-node="features.calculator.Calculator.2"
+          data-cms-instance="root"
+        >
+          {help}
+        </small>
+      )}
     </label>
   )
   return (
     <>
       <PageHeading
-        title="Tính lượng sơn cho không gian của bạn."
-        eyebrow="Tính lượng sơn"
-        description="Ước tính lượng vật tư từ diện tích, số lớp và định mức bạn nhập. Chủ động chuẩn bị cho bước tiếp theo."
+        title={copyText('features.calculator.Calculator.2')}
+        eyebrow={copyText('features.calculator.Calculator.3')}
+        description={copyText('features.calculator.Calculator.4')}
       />
-      <section className="section container">
-        <div className="calculator-layout">
-          <form onSubmit={submit} noValidate>
-            <p className="eyebrow">01 / THÔNG TIN CÔNG TRÌNH</p>
-            <div className="chips tabs">
+      <section
+        className="section container"
+        data-cms-node="features.calculator.Calculator.53"
+        data-cms-instance="root"
+      >
+        <div
+          className="calculator-layout"
+          data-cms-node="features.calculator.Calculator.52"
+          data-cms-instance="root"
+        >
+          <form
+            onSubmit={submit}
+            noValidate
+            data-cms-node="features.calculator.Calculator.22"
+            data-cms-instance="root"
+          >
+            <p
+              className="eyebrow"
+              data-cms-node="features.calculator.Calculator.4"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.calculator.Calculator.5"]]'}
+            >
+              {copyText('features.calculator.Calculator.5')}
+            </p>
+            <div
+              className="chips tabs"
+              data-cms-node="features.calculator.Calculator.7"
+              data-cms-instance="root"
+            >
               <button
                 type="button"
                 aria-pressed={input.mode === 'direct'}
                 onClick={() => update('mode', 'direct')}
+                data-cms-node="features.calculator.Calculator.5"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.6"]]'}
               >
-                Nhập diện tích tường
+                {copyText('features.calculator.Calculator.6')}
               </button>
               <button
                 type="button"
                 aria-pressed={input.mode === 'floor'}
                 onClick={() => update('mode', 'floor')}
+                data-cms-node="features.calculator.Calculator.6"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.7"]]'}
               >
-                Ước tính từ diện tích sàn
+                {copyText('features.calculator.Calculator.7')}
               </button>
             </div>
-            <div className="form-grid">
+            <div
+              className="form-grid"
+              data-cms-node="features.calculator.Calculator.10"
+              data-cms-instance="root"
+            >
               {numberField(
                 'area',
                 input.mode === 'direct'
-                  ? 'Diện tích tường trước khi trừ cửa (m²)'
-                  : 'Diện tích sàn mỗi tầng (m²)',
+                  ? copyText('features.calculator.Calculator.9')
+                  : copyText('features.calculator.Calculator.8'),
               )}
-              {numberField('openings', 'Tổng diện tích cửa cần trừ (m²)')}
+              {numberField('openings', copyText('features.calculator.Calculator.10'))}
               {input.mode === 'floor' && (
                 <>
-                  {numberField('floors', 'Số tầng', undefined, '1')}
+                  {numberField(
+                    'floors',
+                    copyText('features.calculator.Calculator.11'),
+                    undefined,
+                    '1',
+                  )}
                   {numberField(
                     'wallFactor',
-                    'Hệ số diện tích tường / sàn',
-                    'Hệ số 3,5 chỉ là ví dụ; điều chỉnh theo bản vẽ công trình.',
+                    copyText('features.calculator.Calculator.12'),
+                    copyText('features.calculator.Calculator.13'),
                   )}
-                  <label className="checkbox-field">
+                  <label
+                    className="checkbox-field"
+                    data-cms-node="features.calculator.Calculator.9"
+                    data-cms-instance="root"
+                    data-cms-text={'[["copy","features.calculator.Calculator.14"]]'}
+                  >
                     <input
                       type="checkbox"
                       checked={input.ceiling}
                       onChange={(event) => update('ceiling', event.target.checked)}
+                      data-cms-node="features.calculator.Calculator.8"
+                      data-cms-instance="root"
                     />
-                    Tính thêm trần theo diện tích sàn
+                    {copyText('features.calculator.Calculator.14')}
                   </label>
                 </>
               )}
             </div>
-            <p className="eyebrow form-section-title">02 / ĐỊNH MỨC DO BẠN LỰA CHỌN</p>
-            <p className="fine-print">
-              Các giá trị điền sẵn dùng minh họa cách tính, chưa phải định mức sản phẩm MINOLUX. Hãy
-              nhập định mức từ hồ sơ kỹ thuật của sản phẩm sử dụng.
+            <p
+              className="eyebrow form-section-title"
+              data-cms-node="features.calculator.Calculator.11"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.calculator.Calculator.15"]]'}
+            >
+              {copyText('features.calculator.Calculator.15')}
             </p>
-            <div className="form-grid">
-              {numberField('coverage', 'Độ phủ sơn phủ (m²/lít/lớp)')}
-              {numberField('coats', 'Số lớp sơn phủ', undefined, '1')}
-              {numberField('primerCoverage', 'Độ phủ sơn lót (m²/lít/lớp)', 'Tính 1 lớp lót.')}
-              {numberField('wastePercent', 'Hao hụt dự trù (%)')}
-              {numberField('packageLiters', 'Dung tích thùng sơn (lít)')}
-              <label className="checkbox-field">
+            <p
+              className="fine-print"
+              data-cms-node="features.calculator.Calculator.12"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","features.calculator.Calculator.16"]]'}
+            >
+              {copyText('features.calculator.Calculator.16')}
+            </p>
+            <div
+              className="form-grid"
+              data-cms-node="features.calculator.Calculator.15"
+              data-cms-instance="root"
+            >
+              {numberField('coverage', copyText('features.calculator.Calculator.17'))}
+              {numberField('coats', copyText('features.calculator.Calculator.18'), undefined, '1')}
+              {numberField(
+                'primerCoverage',
+                copyText('features.calculator.Calculator.19'),
+                copyText('features.calculator.Calculator.20'),
+              )}
+              {numberField('wastePercent', copyText('features.calculator.Calculator.21'))}
+              {numberField('packageLiters', copyText('features.calculator.Calculator.22'))}
+              <label
+                className="checkbox-field"
+                data-cms-node="features.calculator.Calculator.14"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.23"]]'}
+              >
                 <input
                   type="checkbox"
                   checked={input.putty}
                   onChange={(event) => update('putty', event.target.checked)}
+                  data-cms-node="features.calculator.Calculator.13"
+                  data-cms-instance="root"
                 />
-                Tính thêm bột bả
+                {copyText('features.calculator.Calculator.23')}
               </label>
               {input.putty && (
                 <>
                   {numberField(
                     'puttyRate',
-                    'Bột bả cho cả hệ lớp (kg/m²)',
-                    'Định mức cả hệ, không nhân thêm số lớp sơn phủ.',
+                    copyText('features.calculator.Calculator.24'),
+                    copyText('features.calculator.Calculator.25'),
                   )}
-                  {numberField('bagKg', 'Khối lượng mỗi bao bột bả (kg)')}
+                  {numberField('bagKg', copyText('features.calculator.Calculator.26'))}
                 </>
               )}
             </div>
             {error && (
-              <p className="error-message" role="alert">
+              <p
+                className="error-message"
+                role="alert"
+                data-cms-node="features.calculator.Calculator.16"
+                data-cms-instance="root"
+              >
                 {error}
               </p>
             )}
-            <div className="button-group">
-              <button className="button" type="submit">
-                <Icon name="calculator" width={18} />
-                Tính lượng sơn
+            <div
+              className="button-group"
+              data-cms-node="features.calculator.Calculator.21"
+              data-cms-instance="root"
+            >
+              <button
+                className="button"
+                type="submit"
+                data-cms-node="features.calculator.Calculator.18"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.27"]]'}
+              >
+                <Icon
+                  name="calculator"
+                  width={18}
+                  data-cms-node="features.calculator.Calculator.17"
+                  data-cms-instance="root"
+                />
+                {copyText('features.calculator.Calculator.27')}
               </button>
               <button
                 className="button outline"
                 type="button"
                 onClick={() => {
-                  setInput(defaultInput)
+                  setInput(settings.calculator)
                   setResult(undefined)
                   setError('')
                 }}
+                data-cms-node="features.calculator.Calculator.19"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.28"]]'}
               >
-                Đặt lại
+                {copyText('features.calculator.Calculator.28')}
               </button>
               <button
                 className="text-button"
@@ -169,89 +283,175 @@ export default function Calculator() {
                   try {
                     const stored = readStored(
                       window.localStorage,
-                      'minolux.calculator',
-                      defaultInput,
+                      storageKey,
+                      settings.calculator,
                       isCalculatorInput,
                     )
                     if (stored.warning) {
                       notify(stored.warning)
                       return
                     }
-                    if (!window.localStorage.getItem('minolux.calculator')) {
-                      notify('Chưa có kết quả được lưu trên thiết bị.')
+                    if (!window.localStorage.getItem(storageKey)) {
+                      notify(copyText('features.calculator.Calculator.30'))
                       return
                     }
                     const estimate = calculatePaint(stored.value)
                     setInput(stored.value)
                     setResult(estimate)
                     setError('')
-                    notify('Đã khôi phục lần tính đã lưu.')
+                    notify(copyText('features.calculator.Calculator.31'))
                   } catch {
-                    notify('Không khôi phục được kết quả đã lưu.')
+                    notify(copyText('features.calculator.Calculator.32'))
                   }
                 }}
+                data-cms-node="features.calculator.Calculator.20"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.29"]]'}
               >
-                Mở lần tính đã lưu
+                {copyText('features.calculator.Calculator.29')}
               </button>
             </div>
           </form>
-          <aside>
+          <aside data-cms-node="features.calculator.Calculator.51" data-cms-instance="root">
             <div
               className="estimate-panel"
               ref={resultRef}
               tabIndex={-1}
-              aria-label="Kết quả tính lượng sơn"
+              aria-label={copyText('features.calculator.Calculator.49')}
+              data-cms-node="features.calculator.Calculator.47"
+              data-cms-instance="root"
+              data-cms-aria-label={'["copy","features.calculator.Calculator.49"]'}
             >
-              <p className="eyebrow">03 / KẾT QUẢ DỰ KIẾN</p>
-              <h2>Lượng vật tư ước tính</h2>
+              <p
+                className="eyebrow"
+                data-cms-node="features.calculator.Calculator.23"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.33"]]'}
+              >
+                {copyText('features.calculator.Calculator.33')}
+              </p>
+              <h2
+                data-cms-node="features.calculator.Calculator.24"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.34"]]'}
+              >
+                {copyText('features.calculator.Calculator.34')}
+              </h2>
               {result ? (
                 <>
-                  <div className="estimate-summary">
-                    <span>
-                      Diện tích tường<strong>{numberFormat.format(result.wallArea)} m²</strong>
+                  <div
+                    className="estimate-summary"
+                    data-cms-node="features.calculator.Calculator.32"
+                    data-cms-instance="root"
+                  >
+                    <span
+                      data-cms-node="features.calculator.Calculator.29"
+                      data-cms-instance="root"
+                      data-cms-text={'[["copy","features.calculator.Calculator.36"]]'}
+                    >
+                      {copyText('features.calculator.Calculator.36')}
+                      <strong
+                        data-cms-node="features.calculator.Calculator.28"
+                        data-cms-instance="root"
+                        data-cms-text={'[["copy","features.calculator.Calculator.37"]]'}
+                      >
+                        {numberFormat.format(result.wallArea)}
+                        {copyText('features.calculator.Calculator.37')}
+                      </strong>
                     </span>
-                    <span>
-                      Diện tích trần<strong>{numberFormat.format(result.ceilingArea)} m²</strong>
+                    <span
+                      data-cms-node="features.calculator.Calculator.31"
+                      data-cms-instance="root"
+                      data-cms-text={'[["copy","features.calculator.Calculator.38"]]'}
+                    >
+                      {copyText('features.calculator.Calculator.38')}
+                      <strong
+                        data-cms-node="features.calculator.Calculator.30"
+                        data-cms-instance="root"
+                        data-cms-text={'[["copy","features.calculator.Calculator.39"]]'}
+                      >
+                        {numberFormat.format(result.ceilingArea)}
+                        {copyText('features.calculator.Calculator.39')}
+                      </strong>
                     </span>
                   </div>
-                  <div className="estimate-rows">
+                  <div
+                    className="estimate-rows"
+                    data-cms-node="features.calculator.Calculator.39"
+                    data-cms-instance="root"
+                  >
                     {result.materials.map((material) => (
-                      <div key={material.label}>
-                        <div>
-                          <strong>{material.label}</strong>
-                          <small>
+                      <div
+                        key={material.label}
+                        data-cms-node="features.calculator.Calculator.38"
+                        data-cms-instance={editorInstance(material)}
+                      >
+                        <div
+                          data-cms-node="features.calculator.Calculator.35"
+                          data-cms-instance={editorInstance(material)}
+                        >
+                          <strong
+                            data-cms-node="features.calculator.Calculator.33"
+                            data-cms-instance={editorInstance(material)}
+                          >
+                            {material.label}
+                          </strong>
+                          <small
+                            data-cms-node="features.calculator.Calculator.34"
+                            data-cms-instance={editorInstance(material)}
+                          >
                             {material.packages} {material.packageName} ×{' '}
                             {numberFormat.format(material.packageSize)} {material.unit}
                           </small>
                         </div>
-                        <span>
-                          {numberFormat.format(material.quantity)} <small>{material.unit}</small>
+                        <span
+                          data-cms-node="features.calculator.Calculator.37"
+                          data-cms-instance={editorInstance(material)}
+                        >
+                          {numberFormat.format(material.quantity)}{' '}
+                          <small
+                            data-cms-node="features.calculator.Calculator.36"
+                            data-cms-instance={editorInstance(material)}
+                          >
+                            {material.unit}
+                          </small>
                         </span>
                       </div>
                     ))}
                   </div>
-                  <p className="fine-print">
-                    Đã gồm {input.wastePercent}% hao hụt. Số bao/thùng làm tròn lên riêng từng loại
-                    vật tư.
+                  <p
+                    className="fine-print"
+                    data-cms-node="features.calculator.Calculator.40"
+                    data-cms-instance="root"
+                    data-cms-text={
+                      '[["copy","features.calculator.Calculator.40"],["copy","features.calculator.Calculator.41"]]'
+                    }
+                  >
+                    {copyText('features.calculator.Calculator.40')}
+                    {input.wastePercent}
+                    {copyText('features.calculator.Calculator.41')}
                   </p>
-                  <div className="button-group">
+                  <div
+                    className="button-group"
+                    data-cms-node="features.calculator.Calculator.45"
+                    data-cms-instance="root"
+                  >
                     <button
                       className="button"
                       type="button"
                       onClick={() => {
                         try {
-                          const warning = writeStored(
-                            window.localStorage,
-                            'minolux.calculator',
-                            input,
-                          )
-                          notify(warning || 'Đã lưu kết quả trên thiết bị này.')
+                          const warning = writeStored(window.localStorage, storageKey, input)
+                          notify(warning || copyText('features.calculator.Calculator.43'))
                         } catch {
-                          notify('Trình duyệt không cho phép lưu kết quả.')
+                          notify(copyText('features.calculator.Calculator.44'))
                         }
                       }}
+                      data-cms-node="features.calculator.Calculator.41"
+                      data-cms-instance="root"
+                      data-cms-text={'[["copy","features.calculator.Calculator.42"]]'}
                     >
-                      Lưu kết quả
+                      {copyText('features.calculator.Calculator.42')}
                     </button>
                     <button
                       className="button outline"
@@ -263,39 +463,97 @@ export default function Calculator() {
                             {
                               input,
                               result,
-                              note: 'Ước tính theo định mức người dùng nhập; không phải báo giá.',
+                              note: copyText('features.calculator.Calculator.46'),
                             },
                             null,
                             2,
                           ),
                         )
                       }
+                      data-cms-node="features.calculator.Calculator.43"
+                      data-cms-instance="root"
+                      data-cms-text={'[["copy","features.calculator.Calculator.45"]]'}
                     >
-                      <Icon name="download" width={16} />
-                      Tải kết quả
+                      <Icon
+                        name="download"
+                        width={16}
+                        data-cms-node="features.calculator.Calculator.42"
+                        data-cms-instance="root"
+                      />
+                      {copyText('features.calculator.Calculator.45')}
                     </button>
-                    <button className="text-button" type="button" onClick={() => window.print()}>
-                      In / lưu PDF
+                    <button
+                      className="text-button"
+                      type="button"
+                      onClick={() => window.print()}
+                      data-cms-node="features.calculator.Calculator.44"
+                      data-cms-instance="root"
+                      data-cms-text={'[["copy","features.calculator.Calculator.47"]]'}
+                    >
+                      {copyText('features.calculator.Calculator.47')}
                     </button>
                   </div>
                 </>
               ) : (
-                <div className="estimate-empty">
-                  <Icon name="calculator" width={42} height={42} />
-                  <p>Nhập thông tin công trình và định mức để bắt đầu.</p>
+                <div
+                  className="estimate-empty"
+                  data-cms-node="features.calculator.Calculator.27"
+                  data-cms-instance="root"
+                >
+                  <Icon
+                    name="calculator"
+                    width={42}
+                    height={42}
+                    data-cms-node="features.calculator.Calculator.25"
+                    data-cms-instance="root"
+                  />
+                  <p
+                    data-cms-node="features.calculator.Calculator.26"
+                    data-cms-instance="root"
+                    data-cms-text={'[["copy","features.calculator.Calculator.35"]]'}
+                  >
+                    {copyText('features.calculator.Calculator.35')}
+                  </p>
                 </div>
               )}
-              <div className="notice-box">
-                Kết quả mang tính tham khảo, không phải báo giá hoặc cam kết định mức. Điều kiện
-                nền, phương pháp thi công và quy cách đóng gói thực tế có thể làm thay đổi lượng vật
-                tư.
+              <div
+                className="notice-box"
+                data-cms-node="features.calculator.Calculator.46"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.48"]]'}
+              >
+                {copyText('features.calculator.Calculator.48')}
               </div>
             </div>
-            <div className="calculator-related">
-              <Picture name="moodboard" alt="Bảng vật liệu và sắc màu cho kiến trúc" />
-              <h3>Còn một bước để hình dung.</h3>
-              <ActionLink to="/phoi-mau" variant="outline">
-                Thử phối màu
+            <div
+              className="calculator-related"
+              data-cms-node="features.calculator.Calculator.50"
+              data-cms-instance="root"
+            >
+              <Picture
+                name={copyText('features.calculator.Calculator.50')}
+                alt={copyText('features.calculator.Calculator.51')}
+                data-cms-node="features.calculator.Calculator.48"
+                data-cms-instance="root"
+                data-cms-image={'["copy","features.calculator.Calculator.50"]'}
+                data-cms-alt={'["copy","features.calculator.Calculator.51"]'}
+              />
+              <h3
+                data-cms-node="features.calculator.Calculator.49"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.52"]]'}
+              >
+                {copyText('features.calculator.Calculator.52')}
+              </h3>
+              <ActionLink
+                to={copyText('features.calculator.Calculator.extra1')}
+                variant="outline"
+                data-cms-node="features.calculator.Calculator.54"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","features.calculator.Calculator.53"]]'}
+                data-cms-link={'["copy","features.calculator.Calculator.extra1"]'}
+              >
+                {copyText('features.calculator.Calculator.53')}
               </ActionLink>
             </div>
           </aside>

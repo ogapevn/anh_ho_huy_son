@@ -1,7 +1,8 @@
+import { editorInstance } from '../content/editor-instance'
+import { useCatalog, useSite } from '../content/content-context'
+import { useCopy } from '../content/content-context'
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { regions } from '../content/catalog'
-import { site } from '../content/site'
 import { useBranches } from '../features/branches/useBranches'
 import { normalizeSearch } from '../services/storage'
 import {
@@ -15,6 +16,10 @@ import { Icon } from '../components/ui/Icon'
 import { NotFound } from './ContentPages'
 
 export function Branches() {
+  const site = useSite()
+
+  const copyText = useCopy()
+
   const catalog = useBranches()
   const branches = catalog.data
   const [params, setParams] = useSearchParams()
@@ -35,105 +40,261 @@ export function Branches() {
   return (
     <>
       <PageHeading
-        title="MINOLUX tại nơi bạn sống."
-        eyebrow="Kết nối địa phương"
-        description="Khám phá chi nhánh và những câu chuyện chất liệu trong bối cảnh khí hậu địa phương."
+        title={copyText('pages.Branches.1')}
+        eyebrow={copyText('pages.Branches.2')}
+        description={copyText('pages.Branches.3')}
       />
-      <section className="section container">
-        <div className="chips tabs">
+      <section
+        className="section container"
+        data-cms-node="pages.Branches.29"
+        data-cms-instance="root"
+      >
+        <div className="chips tabs" data-cms-node="pages.Branches.3" data-cms-instance="root">
           <button
             type="button"
             aria-pressed={tab === 'branches'}
             onClick={() => setTab('branches')}
+            data-cms-node="pages.Branches.1"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.Branches.4"]]'}
           >
-            Tìm chi nhánh
+            {copyText('pages.Branches.4')}
           </button>
           <button
             type="button"
             aria-pressed={tab === 'warranty'}
             onClick={() => setTab('warranty')}
+            data-cms-node="pages.Branches.2"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.Branches.5"]]'}
           >
-            Tra cứu bảo hành
+            {copyText('pages.Branches.5')}
           </button>
         </div>
         {tab === 'warranty' ? (
-          <div className="panel">
-            <Icon name="shield" width={40} height={40} />
-            <h2>Hồ sơ bảo hành điện tử</h2>
-            <p>Xác thực số điện thoại để truy cập phiếu bảo hành và các yêu cầu hỗ trợ của bạn.</p>
-            <ActionLink to="/bao-hanh">Bắt đầu tra cứu</ActionLink>
+          <div className="panel" data-cms-node="pages.Branches.28" data-cms-instance="root">
+            <Icon
+              name="shield"
+              width={40}
+              height={40}
+              data-cms-node="pages.Branches.25"
+              data-cms-instance="root"
+            />
+            <h2
+              data-cms-node="pages.Branches.26"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.20"]]'}
+            >
+              {copyText('pages.Branches.20')}
+            </h2>
+            <p
+              data-cms-node="pages.Branches.27"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.21"]]'}
+            >
+              {copyText('pages.Branches.21')}
+            </p>
+            <ActionLink
+              to={copyText('pages.Branches.extra1')}
+              data-cms-node="pages.Branches.61"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.22"]]'}
+              data-cms-link={'["copy","pages.Branches.extra1"]'}
+            >
+              {copyText('pages.Branches.22')}
+            </ActionLink>
           </div>
         ) : (
           <>
             {!site.apiUrl && (
-              <div className="notice-box">
-                Dữ liệu chi nhánh đang ở chế độ minh họa theo bộ thiết kế. Địa chỉ, số điện thoại và
-                tình trạng hoạt động cần được xác nhận trước khi công bố.
+              <div
+                className="notice-box"
+                data-cms-node="pages.Branches.4"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.6"]]'}
+              >
+                {copyText('pages.Branches.6')}
               </div>
             )}
-            <div className="filter-toolbar">
-              <label className="field">
-                Tên chi nhánh hoặc địa phương
+            <div
+              className="filter-toolbar"
+              data-cms-node="pages.Branches.12"
+              data-cms-instance="root"
+            >
+              <label
+                className="field"
+                data-cms-node="pages.Branches.6"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.7"]]'}
+              >
+                {copyText('pages.Branches.7')}
                 <input
                   type="search"
                   value={query}
-                  placeholder="Sầm Sơn, Thanh Hóa…"
+                  placeholder={copyText('pages.Branches.8')}
                   onChange={(event) => update('q', event.target.value)}
+                  data-cms-node="pages.Branches.5"
+                  data-cms-instance="root"
+                  data-cms-placeholder={'["copy","pages.Branches.8"]'}
                 />
               </label>
-              <label className="field">
-                Tỉnh / Thành phố
-                <select value={province} onChange={(event) => update('tinh', event.target.value)}>
-                  <option value="">Tất cả địa phương</option>
+              <label
+                className="field"
+                data-cms-node="pages.Branches.10"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.9"]]'}
+              >
+                {copyText('pages.Branches.9')}
+                <select
+                  value={province}
+                  onChange={(event) => update('tinh', event.target.value)}
+                  data-cms-node="pages.Branches.9"
+                  data-cms-instance="root"
+                >
+                  <option
+                    value=""
+                    data-cms-node="pages.Branches.7"
+                    data-cms-instance="root"
+                    data-cms-text={'[["copy","pages.Branches.10"]]'}
+                  >
+                    {copyText('pages.Branches.10')}
+                  </option>
                   {[...new Set(branches.map((branch) => branch.province))].map((item) => (
-                    <option key={item}>{item}</option>
+                    <option
+                      key={item}
+                      data-cms-node="pages.Branches.8"
+                      data-cms-instance={editorInstance(item)}
+                    >
+                      {item}
+                    </option>
                   ))}
                 </select>
               </label>
               {(province || query) && (
-                <button className="text-button" type="button" onClick={() => setParams({})}>
-                  Xóa bộ lọc
+                <button
+                  className="text-button"
+                  type="button"
+                  onClick={() => setParams({})}
+                  data-cms-node="pages.Branches.11"
+                  data-cms-instance="root"
+                  data-cms-text={'[["copy","pages.Branches.11"]]'}
+                >
+                  {copyText('pages.Branches.11')}
                 </button>
               )}
             </div>
-            <p className="muted" role="status">
-              {filtered.length} chi nhánh phù hợp
+            <p
+              className="muted"
+              role="status"
+              data-cms-node="pages.Branches.13"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.12"]]'}
+            >
+              {filtered.length}
+              {copyText('pages.Branches.12')}
             </p>
             {catalog.loading ? (
-              <p role="status">Đang tải thông tin chi nhánh…</p>
+              <p
+                role="status"
+                data-cms-node="pages.Branches.24"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.19"]]'}
+              >
+                {copyText('pages.Branches.19')}
+              </p>
             ) : catalog.error ? (
-              <div className="notice-box" role="alert">
-                <p>{catalog.error}</p>
-                <button className="button outline" type="button" onClick={catalog.retry}>
-                  Thử tải lại
+              <div
+                className="notice-box"
+                role="alert"
+                data-cms-node="pages.Branches.23"
+                data-cms-instance="root"
+              >
+                <p data-cms-node="pages.Branches.21" data-cms-instance="root">
+                  {catalog.error}
+                </p>
+                <button
+                  className="button outline"
+                  type="button"
+                  onClick={catalog.retry}
+                  data-cms-node="pages.Branches.22"
+                  data-cms-instance="root"
+                  data-cms-text={'[["copy","pages.Branches.18"]]'}
+                >
+                  {copyText('pages.Branches.18')}
                 </button>
               </div>
             ) : filtered.length ? (
-              <div className="branch-grid">
+              <div
+                className="branch-grid"
+                data-cms-node="pages.Branches.20"
+                data-cms-instance="root"
+              >
                 {filtered.map((branch) => (
-                  <article key={branch.slug} className="branch-card">
-                    <Link to={`/chi-nhanh/${branch.slug}`}>
-                      <Picture name={branch.image} alt="Công trình minh họa khu vực ven biển" />
+                  <article
+                    key={branch.slug}
+                    className="branch-card"
+                    data-cms-node="pages.Branches.19"
+                    data-cms-instance={editorInstance(branch)}
+                  >
+                    <Link
+                      to={`/chi-nhanh/${branch.slug}`}
+                      data-cms-node="pages.Branches.58"
+                      data-cms-instance={editorInstance(branch)}
+                    >
+                      <Picture
+                        name={branch.image}
+                        alt={copyText('pages.Branches.15')}
+                        data-cms-node="pages.Branches.14"
+                        data-cms-instance={editorInstance(branch)}
+                        data-cms-alt={'["copy","pages.Branches.15"]'}
+                      />
                     </Link>
-                    <div>
-                      <p className="eyebrow">
+                    <div
+                      data-cms-node="pages.Branches.18"
+                      data-cms-instance={editorInstance(branch)}
+                    >
+                      <p
+                        className="eyebrow"
+                        data-cms-node="pages.Branches.15"
+                        data-cms-instance={editorInstance(branch)}
+                      >
                         {branch.province}
-                        {branch.demonstration ? ' · HỒ SƠ MINH HỌA' : ''}
+                        {branch.demonstration ? copyText('pages.Branches.16') : ''}
                       </p>
-                      <h2>
-                        <Link to={`/chi-nhanh/${branch.slug}`}>{branch.name}</Link>
+                      <h2
+                        data-cms-node="pages.Branches.16"
+                        data-cms-instance={editorInstance(branch)}
+                      >
+                        <Link
+                          to={`/chi-nhanh/${branch.slug}`}
+                          data-cms-node="pages.Branches.59"
+                          data-cms-instance={editorInstance(branch)}
+                        >
+                          {branch.name}
+                        </Link>
                       </h2>
-                      <p>{branch.description}</p>
-                      <ActionLink to={`/chi-nhanh/${branch.slug}`} variant="outline">
-                        Xem chi nhánh
+                      <p
+                        data-cms-node="pages.Branches.17"
+                        data-cms-instance={editorInstance(branch)}
+                      >
+                        {branch.description}
+                      </p>
+                      <ActionLink
+                        to={`/chi-nhanh/${branch.slug}`}
+                        variant="outline"
+                        data-cms-node="pages.Branches.60"
+                        data-cms-instance={editorInstance(branch)}
+                        data-cms-text={'[["copy","pages.Branches.17"]]'}
+                      >
+                        {copyText('pages.Branches.17')}
                       </ActionLink>
                     </div>
                   </article>
                 ))}
               </div>
             ) : (
-              <EmptyState title="Chưa tìm thấy chi nhánh phù hợp.">
-                Thử tên địa phương khác hoặc xóa bộ lọc.
+              <EmptyState title={copyText('pages.Branches.14')}>
+                {copyText('pages.Branches.13')}
               </EmptyState>
             )}
           </>
@@ -144,26 +305,59 @@ export function Branches() {
 }
 
 export function BranchDetail() {
+  const { regions } = useCatalog()
+
+  const copyText = useCopy()
+
   const { slug } = useParams()
   const catalog = useBranches(slug)
   if (catalog.loading)
     return (
       <>
-        <PageHeading title="Thông tin chi nhánh" />
-        <section className="section container">
-          <p role="status">Đang tải thông tin chi nhánh…</p>
+        <PageHeading title={copyText('pages.Branches.23')} />
+        <section
+          className="section container"
+          data-cms-node="pages.Branches.31"
+          data-cms-instance="root"
+        >
+          <p
+            role="status"
+            data-cms-node="pages.Branches.30"
+            data-cms-instance="root"
+            data-cms-text={'[["copy","pages.Branches.24"]]'}
+          >
+            {copyText('pages.Branches.24')}
+          </p>
         </section>
       </>
     )
   if (catalog.error && catalog.status !== 404)
     return (
       <>
-        <PageHeading title="Thông tin chi nhánh" />
-        <section className="section container">
-          <div className="notice-box" role="alert">
-            <p>{catalog.error}</p>
-            <button type="button" className="button outline" onClick={catalog.retry}>
-              Thử tải lại
+        <PageHeading title={copyText('pages.Branches.25')} />
+        <section
+          className="section container"
+          data-cms-node="pages.Branches.35"
+          data-cms-instance="root"
+        >
+          <div
+            className="notice-box"
+            role="alert"
+            data-cms-node="pages.Branches.34"
+            data-cms-instance="root"
+          >
+            <p data-cms-node="pages.Branches.32" data-cms-instance="root">
+              {catalog.error}
+            </p>
+            <button
+              type="button"
+              className="button outline"
+              onClick={catalog.retry}
+              data-cms-node="pages.Branches.33"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.26"]]'}
+            >
+              {copyText('pages.Branches.26')}
             </button>
           </div>
         </section>
@@ -175,75 +369,177 @@ export function BranchDetail() {
   return (
     <>
       <PageHeading
-        title={`Chi nhánh ${branch.name}`}
+        title={copyText('pages.Branches.extra2').replaceAll('{0}', String(branch.name))}
         eyebrow={branch.province}
-        parent={{ label: 'Hệ thống chi nhánh', to: '/chi-nhanh' }}
+        parent={{ label: copyText('pages.Branches.27'), to: copyText('pages.Branches.extra3') }}
         description={branch.description}
       />
-      <div className="container">
+      <div className="container" data-cms-node="pages.Branches.37" data-cms-instance="root">
         <Picture
           className="wide-hero"
           name={branch.image}
-          alt="Kiến trúc duyên hải minh họa"
+          alt={copyText('pages.Branches.28')}
           priority
+          data-cms-node="pages.Branches.36"
+          data-cms-instance="root"
+          data-cms-alt={'["copy","pages.Branches.28"]'}
         />
       </div>
-      <section className="section container">
-        <div className="editorial-columns">
-          <div>
-            <p className="eyebrow">THẤU HIỂU ĐỊA PHƯƠNG</p>
-            <h2>{region.title}</h2>
-            <p>{region.climate}</p>
-            <p>{region.approach}</p>
-            <ActionLink to={`/vung-mien/${region.slug}`} variant="outline">
-              Khám phá câu chuyện vùng miền
+      <section
+        className="section container"
+        data-cms-node="pages.Branches.54"
+        data-cms-instance="root"
+      >
+        <div
+          className="editorial-columns"
+          data-cms-node="pages.Branches.53"
+          data-cms-instance="root"
+        >
+          <div data-cms-node="pages.Branches.42" data-cms-instance="root">
+            <p
+              className="eyebrow"
+              data-cms-node="pages.Branches.38"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.29"]]'}
+            >
+              {copyText('pages.Branches.29')}
+            </p>
+            <h2 data-cms-node="pages.Branches.39" data-cms-instance="root">
+              {region.title}
+            </h2>
+            <p data-cms-node="pages.Branches.40" data-cms-instance="root">
+              {region.climate}
+            </p>
+            <p data-cms-node="pages.Branches.41" data-cms-instance="root">
+              {region.approach}
+            </p>
+            <ActionLink
+              to={`/vung-mien/${region.slug}`}
+              variant="outline"
+              data-cms-node="pages.Branches.62"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.30"]]'}
+            >
+              {copyText('pages.Branches.30')}
             </ActionLink>
           </div>
-          <aside className="panel">
-            <Icon name="pin" width={36} height={36} className="text-primary" />
-            <h2>Kết nối chi nhánh</h2>
+          <aside className="panel" data-cms-node="pages.Branches.52" data-cms-instance="root">
+            <Icon
+              name="pin"
+              width={36}
+              height={36}
+              className="text-primary"
+              data-cms-node="pages.Branches.43"
+              data-cms-instance="root"
+            />
+            <h2
+              data-cms-node="pages.Branches.44"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.31"]]'}
+            >
+              {copyText('pages.Branches.31')}
+            </h2>
             {branch.demonstration && (
-              <p className="notice-box">
-                Hồ sơ minh họa. Địa chỉ cụ thể, hotline và giờ làm việc chưa được xác nhận.
+              <p
+                className="notice-box"
+                data-cms-node="pages.Branches.45"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.32"]]'}
+              >
+                {copyText('pages.Branches.32')}
               </p>
             )}
-            {branch.address && <p>{branch.address}</p>}
+            {branch.address && (
+              <p data-cms-node="pages.Branches.46" data-cms-instance="root">
+                {branch.address}
+              </p>
+            )}
             {branch.phone && (
-              <p>
-                <a className="text-button" href={`tel:${branch.phone.replace(/[^+\d]/g, '')}`}>
+              <p data-cms-node="pages.Branches.48" data-cms-instance="root">
+                <a
+                  className="text-button"
+                  href={`tel:${branch.phone.replace(/[^+\d]/g, '')}`}
+                  data-cms-node="pages.Branches.47"
+                  data-cms-instance="root"
+                >
                   {branch.phone}
                 </a>
               </p>
             )}
-            {branch.hours && <p>Giờ làm việc: {branch.hours}</p>}
-            <div className="button-group">
-              <ActionLink to={`/lien-he?chu-de=${encodeURIComponent(`Chi nhánh ${branch.name}`)}`}>
-                Yêu cầu thông tin chi nhánh
+            {branch.hours && (
+              <p
+                data-cms-node="pages.Branches.49"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.33"]]'}
+              >
+                {copyText('pages.Branches.33')}
+                {branch.hours}
+              </p>
+            )}
+            <div
+              className="button-group"
+              data-cms-node="pages.Branches.51"
+              data-cms-instance="root"
+            >
+              <ActionLink
+                to={`/lien-he?chu-de=${encodeURIComponent(copyText('pages.Branches.extra4').replaceAll('{0}', String(branch.name)))}`}
+                data-cms-node="pages.Branches.63"
+                data-cms-instance="root"
+                data-cms-text={'[["copy","pages.Branches.34"]]'}
+              >
+                {copyText('pages.Branches.34')}
               </ActionLink>
               <a
                 className="text-button"
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(branch.address || `${branch.name} ${branch.province}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-cms-node="pages.Branches.50"
+                data-cms-instance="root"
               >
-                {branch.address ? 'Xem địa chỉ trên bản đồ ↗' : 'Xem khu vực trên bản đồ ↗'}
+                {branch.address ? copyText('pages.Branches.36') : copyText('pages.Branches.35')}
               </a>
             </div>
           </aside>
         </div>
       </section>
-      <section className="section surface">
-        <div className="container">
-          <SectionTitle title="Công cụ cho công trình của bạn" />
-          <div className="grid-three">
-            <ActionLink to="/bang-mau" variant="outline">
-              Khám phá bảng màu
+      <section
+        className="section surface"
+        data-cms-node="pages.Branches.57"
+        data-cms-instance="root"
+      >
+        <div className="container" data-cms-node="pages.Branches.56" data-cms-instance="root">
+          <SectionTitle title={copyText('pages.Branches.37')} />
+          <div className="grid-three" data-cms-node="pages.Branches.55" data-cms-instance="root">
+            <ActionLink
+              to={copyText('pages.Branches.extra5')}
+              variant="outline"
+              data-cms-node="pages.Branches.64"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.38"]]'}
+              data-cms-link={'["copy","pages.Branches.extra5"]'}
+            >
+              {copyText('pages.Branches.38')}
             </ActionLink>
-            <ActionLink to="/tinh-luong-son" variant="outline">
-              Tính lượng sơn
+            <ActionLink
+              to={copyText('pages.Branches.extra6')}
+              variant="outline"
+              data-cms-node="pages.Branches.65"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.39"]]'}
+              data-cms-link={'["copy","pages.Branches.extra6"]'}
+            >
+              {copyText('pages.Branches.39')}
             </ActionLink>
-            <ActionLink to="/bao-hanh" variant="outline">
-              Tra cứu bảo hành
+            <ActionLink
+              to={copyText('pages.Branches.extra7')}
+              variant="outline"
+              data-cms-node="pages.Branches.66"
+              data-cms-instance="root"
+              data-cms-text={'[["copy","pages.Branches.40"]]'}
+              data-cms-link={'["copy","pages.Branches.extra7"]'}
+            >
+              {copyText('pages.Branches.40')}
             </ActionLink>
           </div>
         </div>
