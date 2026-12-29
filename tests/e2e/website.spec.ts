@@ -107,6 +107,12 @@ test('homepage cycles twelve spaces with the matching paint bucket and no footer
     await expect(hero).toHaveAttribute('data-hero-category', categoryId)
     const background = slide.background.match(/[a-f\d]{2}/gi)?.map((hex) => parseInt(hex, 16))
     await expect(hero).toHaveCSS('background-color', `rgb(${background?.join(', ')})`)
+    if (index === 0 || index === 1) {
+      await expect(hero.getByRole('heading', { level: 1 })).toHaveCSS(
+        'color',
+        index === 1 ? 'rgb(255, 255, 255)' : 'rgb(41, 43, 39)',
+      )
+    }
     const bucket = hero.getByRole('img', { name: /Thùng .* MINOLUX/ })
     const product = heroBucketAtStep(step)
     seenBuckets.add(product.image)
