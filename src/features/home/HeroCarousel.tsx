@@ -125,11 +125,6 @@ export function HeroCarousel() {
         {paused || reducedMotion ? 'Phát trình chiếu' : 'Tạm dừng trình chiếu'}
       </button>
 
-      <header className={styles.heroHeader}>
-        <p className={styles.heroEyebrow}>SẮC MÀU / CHẤT LIỆU / KHÔNG GIAN</p>
-        <h1 className={styles.heroTitle}>Minolux - {site.tagline.toLocaleLowerCase('vi')}</h1>
-      </header>
-
       <div className={styles.heroStage} data-hero-stage>
         <div className={styles.heroHalo} aria-hidden="true" />
         <div className={styles.heroOrbit} aria-hidden="true" />
@@ -209,6 +204,11 @@ export function HeroCarousel() {
           </div>
         </Swiper>
       </div>
+
+      <header className={styles.heroHeader}>
+        <p className={styles.heroEyebrow}>SẮC MÀU / CHẤT LIỆU / KHÔNG GIAN</p>
+        <h1 className={styles.heroTitle}>Minolux - {site.tagline.toLocaleLowerCase('vi')}</h1>
+      </header>
     </section>
   )
 }
