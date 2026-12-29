@@ -8,7 +8,7 @@ import { heroCategories, heroSlides } from '../../content/home-hero'
 import { site } from '../../content/site'
 import { imageInfo } from '../../content/catalog'
 import { Picture } from '../../components/content/Shared'
-import { bannerOptions } from './motion'
+import { bannerOptions, getTextTone } from './motion'
 import { heroBucketAtStep, heroStepForIndex } from './hero-sequence'
 import { usePageMotion } from '../../components/ui/motion-context'
 import styles from '../../pages/Home.module.css'
@@ -58,9 +58,11 @@ export function HeroCarousel() {
   const slide = heroSlides[active]
   const category = heroCategories[slide.category]
   const bucket = heroBucketAtStep(step)
+  const lightText = getTextTone(slide.background) === 'light'
   const heroStyle: CSSProperties & { '--hero-accent': string } = {
-    backgroundColor: category.background,
-    '--hero-accent': category.accent,
+    backgroundColor: slide.background,
+    color: lightText ? '#FFFFFF' : '#292B27',
+    '--hero-accent': lightText ? '#F9F3E2' : category.accent,
   }
 
   useEffect(() => {

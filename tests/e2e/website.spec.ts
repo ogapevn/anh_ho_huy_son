@@ -105,6 +105,8 @@ test('homepage cycles twelve spaces with the matching paint bucket and no footer
     if (step > 0) await hero.press('ArrowRight')
     await expect(hero).toHaveAttribute('data-hero-slide', String(index))
     await expect(hero).toHaveAttribute('data-hero-category', categoryId)
+    const background = slide.background.match(/[a-f\d]{2}/gi)?.map((hex) => parseInt(hex, 16))
+    await expect(hero).toHaveCSS('background-color', `rgb(${background?.join(', ')})`)
     const bucket = hero.getByRole('img', { name: /Thùng .* MINOLUX/ })
     const product = heroBucketAtStep(step)
     seenBuckets.add(product.image)
@@ -129,10 +131,10 @@ test('homepage cycles twelve spaces with the matching paint bucket and no footer
     expect(await hero.evaluate((element) => element.getBoundingClientRect().height)).toBeCloseTo(
       initialHeight,
     )
-    if ([0, 6, 9].includes(step)) {
+    if ([0, 1, 6, 9].includes(step)) {
       await mkdir('docs/screenshots', { recursive: true })
       await hero.screenshot({
-        path: `docs/screenshots/home-hero-${slide.category}-${info.project.name}.png`,
+        path: `docs/screenshots/home-hero-${step === 1 ? 'background' : slide.category}-${info.project.name}.png`,
       })
     }
   }
